@@ -1,5 +1,6 @@
 # Posted topics (newest first) — do not repeat a topic within 60 days
 
+- 2026-11-29 — Homebuyer rights under RERA 2016 (s.13 max 10% advance before registered agreement for sale; s.18 delay → refund with interest or monthly interest; s.14(3) structural defects reported within 5 yrs fixed free in 30 days; no advertising/sale of unregistered projects, check State RERA website; s.31 complaint to RERA)
 - 2026-11-28 — Workplace sexual harassment, POSH Act 2013 (Internal Committee for 10+ employees / district Local Committee otherwise, complaint within 3 months +3 extension, inquiry 90 days, employer acts in 60 days, interim relief transfer/leave up to 3 months, no monetary conciliation, SHe-Box shebox.wcd.gov.in, employer penalty up to ₹50,000)
 - 2026-11-27 — Road accident rights (Cashless Treatment of Road Accident Victims Scheme 2025: up to ₹1.5 lakh for 7 days; hit-and-run 2022 scheme ₹2 lakh death / ₹50,000 grievous hurt; Good Samaritan MV Act s.134A; MACT claim where accident occurred / claimant resides s.166(2); SC interim stay on 6-month limit; emergency 112)
 - 2026-11-26 — Rent agreements: registration & stamp duty (Registration Act s.17 lease >1 yr compulsorily registered, 11-month agreements, state stamp duty / unstamped not admissible till duty+penalty, keep rent receipts; Model Tenancy Act 2021 is model law: 2 months' deposit, 24 hrs' notice)

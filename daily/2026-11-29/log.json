@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "instagram_carousel": {"media_id": "18118250786523108"},
+  "instagram_story_post": {"media_id": "17920790187491877", "tag_applied": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); posted without tag"},
+  "instagram_reel": {"media_id": "18090868937321565"},
+  "instagram_story_reel": {"media_id": "18438383695148507", "tag_applied": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); posted without tag"},
+  "linkedin": {"urn": "urn:li:share:7532649744276418560", "account": "145473164"},
+  "facebook": {"skipped": "No Facebook Page connected in Windsor.ai"},
+  "x": {"skipped": "No Typefully social set for @advocatesetu"},
+  "palette": "sunset",
+  "comment_replies": 0,
+  "blog": "blog/rera-homebuyer-rights-india-advance-delay-refund-defects.md",
+  "notes": "get_data returned 0 comments in last 30 days. URL check via shell blocked by proxy (403); Instagram/LinkedIn fetched media successfully. Hook shortened after first render (emoji overlapped Hindi line on cover). Palette set to sunset (rotation gave electric, same as 2026-11-28). Facts verified from RERA Act text (Haryana RERA site: ss.13, 14(3), 18), PIB RERA factsheet, Bihar RERA promoter duties."
+}
