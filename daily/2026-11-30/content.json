@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-30",
+  "theme": "Domestic violence protection, Protection of Women from Domestic Violence Act 2005: domestic violence includes physical, sexual, verbal/emotional and economic abuse (s.3); right to reside in shared household irrespective of title, no eviction except by procedure established by law (s.17); woman, Protection Officer or anyone on her behalf can apply to Magistrate (s.12), first hearing ordinarily within 3 days, disposal endeavoured within 60 days; protection, residence, monetary relief and compensation orders (s.18–22); breach of protection order up to 1 year / ₹20,000 (s.31); Women Helpline 181, emergency 112",
+  "banner": {
+    "kicker": "Women's rights",
+    "headline": "Domestic violence isn't only hitting. The law protects you at home.",
+    "highlight": "protects you",
+    "hindi": "घरेलू हिंसा सिर्फ़ मारपीट नहीं, कानून आपके साथ है।",
+    "points": [
+      "Economic & emotional abuse count too",
+      "Right to live in the shared home",
+      "Women Helpline 181 · Emergency 112"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "palette": "electric",
+    "characters": {
+      "A": {
+        "name": "Ritu",
+        "skin": "medium",
+        "hair": "curly",
+        "hair_color": "brown",
+        "outfit": "#E63946",
+        "earrings": true
+      },
+      "B": {
+        "name": "Neighbour",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#3A86FF",
+        "glasses": true,
+        "bindi": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "POV: In-laws took her salary and said, “Leave this house”",
+    "hook_highlight": "Leave this house",
+    "hook_hi": "तनख़्वाह छीनी, घर छोड़ने को कहा?",
+    "hook_emoji": "😟",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "They took my salary card. Now they say I must leave.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "💳"
+      },
+      {
+        "who": "B",
+        "text": "That's not okay, beta. You don't have to stay silent.",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "But the house isn't in my name...",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🏠"
+      },
+      {
+        "who": "B",
+        "text": "Let's find out what the law really says.",
+        "react": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Economic and emotional abuse is domestic violence too",
+        "highlight": "Economic and emotional abuse",
+        "hi": "आर्थिक-भावनात्मक शोषण भी हिंसा है"
+      },
+      {
+        "text": "A woman can live in the shared household even without ownership",
+        "highlight": "shared household",
+        "hi": "मालिकाना हक़ न हो, फिर भी साझा घर में रहने का अधिकार"
+      },
+      {
+        "text": "Apply to a Magistrate; first hearing ordinarily within 3 days",
+        "highlight": "3 days",
+        "hi": "मजिस्ट्रेट को आवेदन, पहली सुनवाई आमतौर पर 3 दिन में"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "I'm not alone, and now I know my rights.",
+      "emoji": "💪"
+    },
+    "cta": "Know your rights at home",
+    "cta_highlight": "rights at home",
+    "cta_hi": "घर में भी आपके अधिकार हैं"
+  },
+  "caption_instagram": "Domestic violence isn't only about hitting. 🏠💬\n\n💸 Under the Domestic Violence Act, 2005, abuse includes physical, sexual, verbal & emotional and economic abuse — like taking away a woman's salary or money she needs\n🏡 A woman in a domestic relationship has the right to live in the shared household, even if she has no ownership in it, and can't be thrown out except by due legal process\n⚖️ She, a Protection Officer or anyone on her behalf can apply to a Magistrate — the first hearing is ordinarily within 3 days\n🛡️ The Magistrate can pass protection, residence, monetary relief and compensation orders; breaking a protection order is punishable with up to 1 year in jail and/or a fine up to ₹20,000\n📞 Women Helpline 181 · Emergency 112\n\nघरेलू हिंसा सिर्फ़ मारपीट नहीं — आर्थिक और भावनात्मक शोषण भी है। कानून आपके साथ है।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #WomensRights #DomesticViolenceAct #EndDomesticViolence #WomenEmpowerment #Helpline181 #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: In-laws took her salary and said “Leave this house.” 😟\n\n1️⃣ Economic & emotional abuse are domestic violence too\n2️⃣ Right to live in the shared household, even without ownership\n3️⃣ Apply to a Magistrate — first hearing ordinarily within 3 days\n\nघर में भी आपके अधिकार हैं। Women Helpline 181 · Emergency 112\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #WomensRights #DomesticViolenceAct #AdvocateSetu",
+  "caption_linkedin": "Domestic violence is often misunderstood as only physical harm. The Protection of Women from Domestic Violence Act, 2005 takes a much wider view — awareness that matters for families, employers and HR teams alike:\n\n• Wide definition (s.3): domestic violence includes physical, sexual, verbal and emotional, and economic abuse, such as depriving a woman of economic resources she is entitled to.\n• Right to residence (s.17): every woman in a domestic relationship has the right to reside in the shared household, whether or not she has any right, title or beneficial interest in it, and cannot be evicted except by the procedure established by law.\n• Access to the Magistrate (s.12): the aggrieved woman, a Protection Officer or any other person on her behalf may apply; the first hearing is ordinarily within 3 days, and the court endeavours to dispose of the application within 60 days.\n• Reliefs (s.18–22): protection orders, residence orders, monetary relief and compensation. Breach of a protection order is punishable with imprisonment up to 1 year and/or a fine up to ₹20,000 (s.31).\n• Help: Women Helpline 181; emergency 112.\n\nFor guidance on family matters, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#WomensRights #DomesticViolence #LegalAwareness #IndianLaw #GenderEquality",
+  "post_x": "Domestic violence isn't only hitting 🏠\n\n💸 Economic & emotional abuse count (DV Act 2005)\n🏡 Right to live in the shared home, even without ownership\n📞 Women Helpline 181 · 112\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#WomensRights #KnowYourRights"
+}
