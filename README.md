@@ -24,4 +24,5 @@ Public URL base: https://iampankaj0601.github.io/advocatesetu-social/
   - writes `voice_reel.mp4` (1080×1920, ~30–45 s: illustrated narrator with lip-sync, word-by-word captions, numbered point cards, soft original music ducked under the voice) and `voice_cover.jpg`
   - language rotates by date (hi → en → mix) unless `lang` is set
 - `tools/voice_tts.py` — offline TTS (Kokoro-82M via `kokoro-onnx`, Apache-2.0). Model (~120 MB) downloads once from GitHub releases to `~/.cache/advocatesetu-tts`. Voices: Hindi `hf_alpha`/`hf_beta` (female), `hm_omega`/`hm_psi` (male); these also read English with an Indian accent.
+- Two-character conversations: set `voice_reel.characters` {A, B} (name, gender, look) and `who` per script line; each gets its own voice and lip-synced avatar, with speaker name tags on captions. Example: `samples/2026-12-02-voice-duo/content.json`.
 - Captions for it go in `content.caption_voice_reel`.

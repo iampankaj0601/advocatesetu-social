@@ -43,11 +43,15 @@ def engine():
         _k = Kokoro(p["model"], p["voices"])
     return _k
 
-def pick_voice(lang, gender="female", voice=None):
+ALT = {"hf_alpha": "hf_beta", "hf_beta": "hf_alpha", "hm_omega": "hm_psi", "hm_psi": "hm_omega"}
+
+def pick_voice(lang, gender="female", voice=None, alt=False):
+    """alt=True gives the other voice of the same gender (for a second character of that gender)."""
     if voice:
         return voice
     f, m = DEFAULT_VOICES.get(lang, DEFAULT_VOICES["en"])
-    return m if gender == "male" else f
+    v = m if gender == "male" else f
+    return ALT.get(v, v) if alt else v
 
 def say(text, lang="en", voice="hf_alpha", speed=1.0):
     """Return mono float32 audio at 24 kHz."""

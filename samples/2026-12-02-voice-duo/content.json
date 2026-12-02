@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {"name": "Rahul", "gender": "male", "skin": "light", "hair": "short", "hair_color": "black", "outfit": "#FF006E", "beard": true},
+      "B": {"name": "Sunita", "gender": "female", "skin": "medium", "hair": "bun", "hair_color": "black", "outfit": "#3A86FF", "earrings": true, "bindi": true, "glasses": true}
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Mutual divorce: is the 6-month wait compulsory?",
+    "title_highlight": "6-month wait",
+    "source": "Supreme Court · Amardeep Singh v. Harveen Kaur (2017)",
+    "hook_emoji": "🤔",
+    "script": [
+      {"who": "A", "say": "सुनीता, आपसी सहमति से तलाक में क्या छह महीने रुकना ज़रूरी है?", "expr": "thinking", "react": "thinking"},
+      {"who": "B", "say": "पहले नियम समझो। पति-पत्नी कम से कम एक साल अलग रहें, फिर दोनों साथ में अर्ज़ी देते हैं।", "react": "thinking",
+       "card": {"text": "एक साल अलग रहने के बाद साथ में अर्ज़ी", "highlight": "एक साल"}},
+      {"who": "B", "say": "फिर दूसरा मोशन छह महीने बाद, और अठारह महीने के अंदर होता है।",
+       "card": {"text": "दूसरा मोशन: 6 महीने बाद, 18 महीने के अंदर", "highlight": "6 महीने बाद"}},
+      {"who": "A", "say": "यानी छह महीने का इंतज़ार तो करना ही पड़ेगा?", "expr": "worried", "react": "happy", "emoji": "😟"},
+      {"who": "B", "say": "ज़रूरी नहीं। सुप्रीम कोर्ट ने कहा है कि सही मामलों में कोर्ट यह इंतज़ार माफ़ कर सकता है।", "expr": "happy", "react": "shocked",
+       "card": {"text": "सुप्रीम कोर्ट: 6 महीने का इंतज़ार माफ़ हो सकता है", "highlight": "माफ़ हो सकता है"}, "emoji": "⚖️"},
+      {"who": "A", "say": "अच्छा! ऐसी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।", "expr": "happy", "emoji": "🙏"}
+    ],
+    "cta": "Know your rights before you file",
+    "cta_highlight": "Know your rights"
+  }
+}

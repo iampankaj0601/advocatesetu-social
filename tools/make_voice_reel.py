@@ -11,6 +11,11 @@ voice_reel = {
   "gender": "female|male",        (narrator voice; match the narrator's look) "voice": optional Kokoro voice id,
   "speed": 1.0,
   "narrator": {skin, hair, hair_color, outfit, glasses, beard, earrings, bindi, collar}  (fictional host, never an advocate),
+  OR, for a 2-character conversation (preferred):
+  "characters": {"A": {"name", "gender": "female|male", look keys..., optional "voice"},
+                 "B": {...}}   (fictional ordinary people, never an advocate/lawyer/judge)
+     and each script segment gets "who": "A"|"B". Each character gets its own voice
+     (two characters of the same gender get the two different voices of that gender).
   "kicker": "Supreme Court judgment" | "Know your rights" | "Did you know?",
   "title": "on-screen headline (<= 12 words)", "title_highlight": "2-3 words of title",
   "source": "small source line, e.g. 'Supreme Court · Amardeep Singh v. Harveen Kaur (2017)'" (optional),
@@ -18,7 +23,7 @@ voice_reel = {
      {"say": "what the narrator speaks (Devanagari for hi/mix; write numbers/sections as they should be read)",
       "show": "on-screen caption (optional, default = say; e.g. Roman Hinglish or English for mix)",
       "card": {"text": "point shown big on screen (<= 12 words)", "highlight": "key phrase"} (optional),
-      "emoji": "one emoji (optional)"} ...
+      "emoji": "one emoji (optional)", "who": "A"|"B" (with characters)} ...
   ],
   "cta": "on-screen closing line (<= 8 words)"
 }
@@ -66,8 +71,23 @@ class VoiceReel:
         if self.pname == sp:
             self.pname = names[(names.index(sp) + 1) % len(names)]
         self.p = PALETTES[self.pname]
-        self.look = self.v.get("narrator") or {"skin": "medium", "hair": "long", "hair_color": "black", "outfit": "#3A86FF", "earrings": True}
-        self.voice = voice_tts.pick_voice(self.lang, self.v.get("gender", "female"), self.v.get("voice"))
+        if self.v.get("characters"):
+            self.chars = self.v["characters"]
+        else:
+            look = dict(self.v.get("narrator") or {"skin": "medium", "hair": "long", "hair_color": "black", "outfit": "#3A86FF", "earrings": True})
+            look["gender"] = self.v.get("gender", "female")
+            if self.v.get("voice"):
+                look["voice"] = self.v["voice"]
+            self.chars = {"A": look}
+        self.voices, used = {}, set()
+        for k in sorted(self.chars):
+            ch = self.chars[k]
+            vo = voice_tts.pick_voice(self.lang, ch.get("gender", "female"), ch.get("voice"))
+            if vo in used and not ch.get("voice"):
+                vo = voice_tts.pick_voice(self.lang, ch.get("gender", "female"), alt=True)
+            used.add(vo); self.voices[k] = vo
+        self.voice = ",".join(self.voices[k] for k in sorted(self.voices))
+        self.duo = len(self.chars) > 1
         self.bgs = {}
 
     # ------------------------------------------------------------ audio + timeline
@@ -77,10 +97,11 @@ class VoiceReel:
         lead = np.zeros(int(0.45 * voice_tts.SR), np.float32)
         audio.append(lead)
         for i, s in enumerate(self.v["script"]):
-            a = voice_tts.say(s["say"], self.lang, self.voice, float(self.v.get("speed", 1.0)))
+            who = s.get("who", "A") if s.get("who") in self.chars else sorted(self.chars)[0]
+            a = voice_tts.say(s["say"], self.lang, self.voices[who], float(self.v.get("speed", 1.0)))
             dur = len(a) / voice_tts.SR
             gap = 0.32 if i < len(self.v["script"]) - 1 else 0.2
-            segs.append(dict(i=i, t0=t, t1=t + dur, seg=s))
+            segs.append(dict(i=i, t0=t, t1=t + dur, seg=s, who=who))
             audio.append(a); audio.append(np.zeros(int(gap * voice_tts.SR), np.float32))
             t += dur + gap
         self.tail = 2.2
@@ -209,6 +230,15 @@ class VoiceReel:
         y0 = 1190
         box_h = lh * len(page) + 44
         rr(img, [60, y0 - 22, RW - 60, y0 - 22 + box_h], 34, (0, 0, 0, 150))
+        if self.duo:
+            ch = self.chars[sg["who"]]
+            nm = ch.get("name", sg["who"])
+            fn = F("bold", 30)
+            col = self.p["a1"] if sg["who"] == sorted(self.chars)[0] else self.p["a2"]
+            tw_ = text_w(nm, fn)
+            nx = 84 if sg["who"] == sorted(self.chars)[0] else RW - 84 - tw_ - 40
+            rr(img, [nx, y0 - 62, nx + tw_ + 40, y0 - 14], 24, col + (255,))
+            ImageDraw.Draw(img).text((nx + 20, y0 - 58), nm, font=fn, fill=NAVY)
         d = ImageDraw.Draw(img)
         sp = d.textlength(" ", font=f)
         k = start
@@ -227,7 +257,47 @@ class VoiceReel:
                 d.text((x, y0 + li * lh), w, font=f, fill=col)
                 x += ww + sp; k += 1
 
+    def speaker(self, t):
+        cur = [s for s in self.segs if s["t0"] - 0.1 <= t <= s["t1"] + 0.3]
+        return cur[-1]["who"] if cur else None
+
+    def duo_cast(self, img, t):
+        lv = self.level(t)
+        spk = self.speaker(t)
+        end = t > self.segs[-1]["t1"]
+        keys = sorted(self.chars)[:2]
+        for j, k in enumerate(keys):
+            ch = {kk: vv for kk, vv in self.chars[k].items() if kk not in ("name", "gender", "voice")}
+            talking = (spk == k) and lv > 0.18 and not end
+            mouth = 1 if talking and (int(t * 14) % 2 == 0 or lv > 0.7) else 0
+            blink = int(t * 10 + j * 13) % 37 == 0
+            other_listening = spk is not None and spk != k
+            seg = [s for s in self.segs if s["who"] == spk and s["t0"] - 0.1 <= t <= s["t1"] + 0.3]
+            expr = "happy" if end else (self.chars[k].get("expr", "neutral") if not other_listening else
+                                        (seg[-1]["seg"].get("react", "neutral") if seg else "neutral"))
+            if (spk == k) and seg and seg[-1]["seg"].get("expr"):
+                expr = seg[-1]["seg"]["expr"]
+            cx = 280 if j == 0 else RW - 280
+            bob = math.sin(t * 2.2 + j * 1.7) * 6
+            cy = 1650 + bob
+            active = spk == k and not end
+            if active:
+                r = 190 + int(14 * min(1.0, lv))
+                col = self.p["a1"] if j == 0 else self.p["a2"]
+                rr(img, [cx - r, cy - r - 40, cx + r, cy + r - 40], r, col + (75,))
+            av = avatar(ch, expr, mouth=mouth, blink=blink, height=400)
+            sc = 1.0 if active or end or spk is None else 0.92
+            paste_scaled(img, av, cx, cy - 40 + (1 - sc) * 200, sc, 1.0 if sc == 1.0 else 0.85)
+        cur = [s for s in self.segs if s["t0"] <= t <= s["t1"] + 0.3 and s["seg"].get("emoji")]
+        if cur and self.cards and t >= self.cards[0][0]:
+            s = cur[-1]
+            k = back((t - s["t0"]) / 0.4)
+            ex = 480 if s["who"] == keys[0] else RW - 480
+            paste_scaled(img, emoji(s["seg"]["emoji"], 100), ex, 1450, k)
+
     def narrator(self, img, t):
+        if self.duo:
+            return self.duo_cast(img, t)
         lv = self.level(t)
         speaking = lv > 0.18
         mouth = 1 if speaking and (int(t * 14) % 2 == 0 or lv > 0.7) else 0
@@ -235,7 +305,8 @@ class VoiceReel:
         end = t > self.segs[-1]["t1"]
         expr = "happy" if end else "neutral"
         bob = math.sin(t * 2.2) * 6
-        av = avatar(self.look, expr, mouth=mouth, blink=blink, height=420)
+        look = {kk: vv for kk, vv in self.chars["A"].items() if kk not in ("name", "gender", "voice")}
+        av = avatar(look, expr, mouth=mouth, blink=blink, height=420)
         cx, cy = 290, 1655 + bob
         # glow ring
         r = 200 + int(16 * min(1.0, lv))
