@@ -16,8 +16,23 @@
   "story": {
     "palette": "punch",
     "characters": {
-      "A": {"name": "Neha", "skin": "medium", "hair": "bun", "hair_color": "black", "outfit": "#00B4D8", "glasses": true, "earrings": true},
-      "B": {"name": "Ritu", "skin": "deep", "hair": "curly", "hair_color": "brown", "outfit": "#FB5607", "collar": "none"}
+      "A": {
+        "name": "Neha",
+        "skin": "medium",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#00B4D8",
+        "glasses": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Ritu",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "brown",
+        "outfit": "#FB5607",
+        "collar": "none"
+      }
     },
     "kicker": "POV",
     "hook": "When you think mutual divorce happens in a week",
@@ -26,18 +41,56 @@
     "hook_emoji": "📅",
     "hook_expr": "thinking",
     "dialogue": [
-      {"who": "A", "text": "We both agreed to part ways. Papers done next week, right?", "expr": "thinking", "react": "worried", "emoji": "📄"},
-      {"who": "B", "text": "Next week? I heard there's a waiting period, even when both agree.", "expr": "thinking", "react": "shocked"},
-      {"who": "A", "text": "Waiting? But we've already lived apart for over a year!", "expr": "shocked", "react": "thinking", "emoji": "😮"},
-      {"who": "B", "text": "Let's see what the law actually says.", "react": "thinking", "emoji": "📱"}
+      {
+        "who": "A",
+        "text": "We both agreed to part ways. Papers done next week, right?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "📄"
+      },
+      {
+        "who": "B",
+        "text": "Next week? I heard there's a waiting period, even when both agree.",
+        "expr": "thinking",
+        "react": "shocked"
+      },
+      {
+        "who": "A",
+        "text": "Waiting? But we've already lived apart for over a year!",
+        "expr": "shocked",
+        "react": "thinking",
+        "emoji": "😮"
+      },
+      {
+        "who": "B",
+        "text": "Let's see what the law actually says.",
+        "react": "thinking",
+        "emoji": "📱"
+      }
     ],
     "reveal": "Here's what the law says",
     "facts": [
-      {"text": "Both file together after living separately for one year", "highlight": "one year", "hi": "एक साल अलग रहने के बाद दोनों साथ अर्ज़ी दें"},
-      {"text": "Second motion after 6 months, within 18 months", "highlight": "6 months", "hi": "दूसरा मोशन 6 महीने बाद, 18 महीने के अंदर"},
-      {"text": "Court can waive the 6 months; consent can be withdrawn", "highlight": "waive", "hi": "कोर्ट 6 महीने माफ़ कर सकता है"}
+      {
+        "text": "Both file together after living separately for one year",
+        "highlight": "one year",
+        "hi": "एक साल अलग रहने के बाद दोनों साथ अर्ज़ी दें"
+      },
+      {
+        "text": "Second motion after 6 months, within 18 months",
+        "highlight": "6 months",
+        "hi": "दूसरा मोशन 6 महीने बाद, 18 महीने के अंदर"
+      },
+      {
+        "text": "Court can waive the 6 months; consent can be withdrawn",
+        "highlight": "waive",
+        "hi": "कोर्ट 6 महीने माफ़ कर सकता है"
+      }
     ],
-    "ending": {"who": "A", "text": "Okay, we'll plan this calmly and properly.", "emoji": "🙏"},
+    "ending": {
+      "who": "A",
+      "text": "Okay, we'll plan this calmly and properly.",
+      "emoji": "🙏"
+    },
     "cta": "Know the process before you file",
     "cta_highlight": "before you file",
     "cta_hi": "अर्ज़ी से पहले प्रक्रिया जानें"
@@ -45,5 +98,70 @@
   "caption_instagram": "When you think mutual divorce happens in a week. 📅\n\n🤝 Under Section 13B of the Hindu Marriage Act, 1955, both spouses file one petition together in the district/family court\n🏠 You must have lived separately for one year or more, be unable to live together, and both agree the marriage should end\n⏳ The second motion is made not earlier than 6 months and not later than 18 months after filing\n⚖️ The Supreme Court has held the 6-month period is not mandatory — the court can waive it in suitable cases\n↩️ Either spouse can withdraw consent before the decree is passed\n📌 Generally, no divorce petition can be filed within one year of marriage (Section 14), except in exceptional hardship\n💍 Marriages under the Special Marriage Act have a similar route (Section 28)\n\nआपसी सहमति से तलाक में भी इंतज़ार की अवधि होती है — पहले प्रक्रिया जानें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #MutualDivorce #DivorceLaw #HinduMarriageAct #FamilyLaw #AdvocateSetu #कानूनी_जागरूकता",
   "caption_reel": "POV: You think mutual divorce happens in a week. 📅\n\n1️⃣ Live separately for one year, then file together\n2️⃣ Second motion after 6 months, within 18 months\n3️⃣ Court can waive the 6 months; consent can be withdrawn before the decree\n\nअर्ज़ी से पहले प्रक्रिया जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #MutualDivorce #FamilyLaw #AdvocateSetu",
   "caption_linkedin": "Divorce by mutual consent is often assumed to be a quick formality once both spouses agree. Under Section 13B of the Hindu Marriage Act, 1955, the process has defined stages:\n\n• Joint petition (s.13B(1)): both spouses file together in the district court on the ground that they have lived separately for one year or more, have not been able to live together, and have mutually agreed to dissolve the marriage.\n• Second motion (s.13B(2)): made not earlier than six months and not later than eighteen months after the petition is presented; the court then hears the parties and, if satisfied, passes the decree.\n• Waiver: in Amardeep Singh v. Harveen Kaur (2017), the Supreme Court held the six-month period is directory, and the court may waive it in suitable cases.\n• Consent until decree: either spouse may withdraw consent before the decree is passed.\n• Timing: Section 14 generally bars a divorce petition within one year of marriage, except in cases of exceptional hardship.\n• Marriages under the Special Marriage Act, 1954 have a similar route under Section 28.\n\nTo understand the process for your situation, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#FamilyLaw #MutualDivorce #LegalAwareness #IndianLaw #HinduMarriageAct",
-  "post_x": "Mutual divorce isn't a one-week job 📅\n\n🏠 Live apart 1 yr, file together\n⏳ 2nd motion after 6 months (within 18)\n⚖️ Court can waive the 6 months\n\n(HMA s.13B) General awareness, not legal advice.\nhttps://advocatesetu.com\n\n#FamilyLaw #KnowYourRights"
+  "post_x": "Mutual divorce isn't a one-week job 📅\n\n🏠 Live apart 1 yr, file together\n⏳ 2nd motion after 6 months (within 18)\n⚖️ Court can waive the 6 months\n\n(HMA s.13B) General awareness, not legal advice.\nhttps://advocatesetu.com\n\n#FamilyLaw #KnowYourRights",
+  "voice_reel": {
+    "lang": "mix",
+    "gender": "female",
+    "narrator": {
+      "skin": "tan",
+      "hair": "long",
+      "hair_color": "brown",
+      "outfit": "#8338EC",
+      "bindi": true,
+      "earrings": true
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Mutual divorce: is the 6-month wait compulsory?",
+    "title_highlight": "6-month wait",
+    "source": "Supreme Court · Amardeep Singh v. Harveen Kaur (2017)",
+    "script": [
+      {
+        "say": "क्या आप जानते हैं? म्यूचुअल डिवोर्स में भी सिक्स मंथ्स का वेटिंग पीरियड होता है।",
+        "show": "Kya aap jaante hain? Mutual divorce mein bhi 6 months ka waiting period hota hai.",
+        "emoji": "📅"
+      },
+      {
+        "say": "हिंदू मैरिज एक्ट के सेक्शन तेरह बी में, पति और पत्नी कम से कम एक साल अलग रहने के बाद, साथ में पिटीशन फाइल करते हैं।",
+        "show": "Hindu Marriage Act ke Section 13B mein, pati-patni kam se kam ek saal alag rehne ke baad saath mein petition file karte hain.",
+        "card": {
+          "text": "Live separately for 1 year, then file together",
+          "highlight": "1 year"
+        }
+      },
+      {
+        "say": "फिर सेकंड मोशन, फाइलिंग के छह महीने बाद और अठारह महीने के अंदर होता है।",
+        "show": "Phir second motion, filing ke 6 mahine baad aur 18 mahine ke andar hota hai.",
+        "card": {
+          "text": "Second motion: after 6 months, within 18 months",
+          "highlight": "after 6 months"
+        }
+      },
+      {
+        "say": "लेकिन सुप्रीम कोर्ट ने अमरदीप सिंह केस में कहा, कि यह छह महीने का इंतज़ार ज़रूरी नहीं है। सही केस में कोर्ट इसे वेव कर सकता है।",
+        "show": "Lekin Supreme Court ne Amardeep Singh case mein kaha ki yeh 6 mahine ka intezaar zaroori nahi hai. Sahi case mein court ise waive kar sakta hai.",
+        "card": {
+          "text": "Supreme Court: the 6-month wait can be waived",
+          "highlight": "can be waived"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "say": "और डिक्री से पहले, कोई भी पार्टनर अपनी सहमति वापस ले सकता है।",
+        "show": "Aur decree se pehle, koi bhi partner apni consent wapas le sakta hai.",
+        "card": {
+          "text": "Either spouse can withdraw consent before the decree",
+          "highlight": "withdraw consent"
+        }
+      },
+      {
+        "say": "ऐसी ही लीगल अवेयरनेस के लिए, एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी के लिए है, कानूनी सलाह नहीं।",
+        "show": "Aisi hi legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf jaankari ke liye hai, legal advice nahi.",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights before you file",
+    "cta_highlight": "Know your rights",
+    "hook_emoji": "🤔"
+  },
+  "caption_voice_reel": "Mutual divorce mein 6 months ka wait zaroori hai? 🤔🔊\n\n1️⃣ Section 13B, Hindu Marriage Act: live separately for 1 year, then file together\n2️⃣ Second motion after 6 months, within 18 months of filing\n3️⃣ Supreme Court (Amardeep Singh v. Harveen Kaur, 2017): the 6-month wait can be waived in suitable cases\n4️⃣ Either spouse can withdraw consent before the decree\n\nपूरी जानकारी के लिए वीडियो देखें और शेयर करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #SupremeCourt #MutualDivorce #FamilyLaw #AdvocateSetu"
 }
