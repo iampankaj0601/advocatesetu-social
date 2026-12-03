@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "theme": "Tax notice basics: how to check an income tax notice is genuine (incometax.gov.in 'Authenticate Notice/Order issued by ITD' quick link, no login, using DIN or PAN + mobile OTP; communications since 1 Oct 2019 carry a DIN, without DIN treated as invalid; the Department does not email asking for PIN/passwords; forward fake emails to webmanager@incometax.gov.in, copy incident@cert-in.org.in; cyber fraud helpline 1930)",
+  "banner": {
+    "kicker": "Tax notice check",
+    "headline": "Got an income tax notice? Check it's genuine before you respond.",
+    "highlight": "genuine",
+    "hindi": "इनकम टैक्स नोटिस मिला? पहले जांचें कि असली है या नहीं।",
+    "points": [
+      "Verify on incometax.gov.in, no login",
+      "Genuine notices carry a DIN",
+      "Never share PIN or passwords"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Kabir",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "beard": true
+      },
+      "B": {
+        "name": "Lata",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#FFBE0B",
+        "glasses": true,
+        "bindi": true,
+        "collar": "none"
+      }
+    },
+    "kicker": "POV",
+    "hook": "When a 'tax notice' email says: click here or pay penalty",
+    "hook_highlight": "click here",
+    "hook_hi": "टैक्स नोटिस वाला ईमेल? क्लिक करने से पहले रुकें!",
+    "hook_emoji": "📧",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Aunty, got a tax notice email! It says click the link today.",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "📧"
+      },
+      {
+        "who": "B",
+        "text": "Wait, beta. Don't click anything yet. Fake notices are very common.",
+        "expr": "thinking",
+        "react": "shocked"
+      },
+      {
+        "who": "A",
+        "text": "But it looks so official, logo and everything!",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Let's check it on the official portal first.",
+        "react": "thinking",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's how to check",
+    "facts": [
+      {
+        "text": "Check any notice on incometax.gov.in via 'Authenticate Notice'",
+        "highlight": "Authenticate Notice",
+        "hi": "पोर्टल पर नोटिस जांचें, लॉगिन ज़रूरी नहीं"
+      },
+      {
+        "text": "Genuine notices carry a DIN; without one, it's treated invalid",
+        "highlight": "DIN",
+        "hi": "असली नोटिस पर DIN नंबर होता है"
+      },
+      {
+        "text": "The Department never emails asking for PIN or passwords",
+        "highlight": "never",
+        "hi": "विभाग ईमेल पर PIN या पासवर्ड नहीं मांगता"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Phew! I'll verify first, then respond.",
+      "emoji": "🙏"
+    },
+    "cta": "Verify before you click or pay",
+    "cta_highlight": "Verify",
+    "cta_hi": "क्लिक या पेमेंट से पहले जांचें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Pooja",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#EF476F",
+        "earrings": true
+      },
+      "B": {
+        "name": "Imran",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#118AB2",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Packaged food: separate High Fat, Sugar, Salt warnings",
+    "title_highlight": "separate",
+    "source": "Supreme Court · 3S and Our Health Society v. Union of India (2026)",
+    "hook_emoji": "🍪",
+    "script": [
+      {
+        "who": "A",
+        "say": "इमरान, सुप्रीम कोर्ट ने पैकेट वाले खाने पर क्या फ़ैसला दिया है?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🍪"
+      },
+      {
+        "who": "B",
+        "say": "हाँ पूजा! छब्बीस नवंबर को कोर्ट ने कहा, ज़्यादा फैट, चीनी या नमक वाले पैकेट फ़ूड पर, सामने चेतावनी होगी।",
+        "react": "thinking",
+        "card": {
+          "text": "पैकेट के सामने चेतावनी लेबल",
+          "highlight": "चेतावनी"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "हर चीज़ की अलग चेतावनी, हाई फैट, हाई शुगर, हाई सॉल्ट।",
+        "show": "हर चीज़ की अलग चेतावनी: High Fat, High Sugar, High Salt।",
+        "card": {
+          "text": "अलग-अलग: High Fat, High Sugar, High Salt",
+          "highlight": "अलग-अलग"
+        }
+      },
+      {
+        "who": "A",
+        "say": "क्या सिर्फ़ ऊपर से मिलाई शुगर गिनी जाएगी?",
+        "expr": "thinking",
+        "react": "happy"
+      },
+      {
+        "who": "B",
+        "say": "नहीं। कुल शुगर और सैचुरेटेड फैट गिने जाएंगे।",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "कुल शुगर और सैचुरेटेड फैट गिने जाएंगे",
+          "highlight": "कुल शुगर"
+        }
+      },
+      {
+        "who": "B",
+        "say": "एफ़ एस एस ए आई को नियम बनाने का निर्देश है। तब तक पैकेट के पीछे की जानकारी पढ़ें।",
+        "show": "FSSAI को नियम बनाने का निर्देश है। तब तक पैकेट के पीछे की जानकारी पढ़ें।",
+        "card": {
+          "text": "FSSAI बनाएगा नियम, तब तक लेबल पढ़ें",
+          "highlight": "लेबल पढ़ें"
+        },
+        "emoji": "📦"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! ऐसी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Read the label before you buy",
+    "cta_highlight": "Read the label"
+  },
+  "caption_instagram": "Got a 'tax notice' email asking you to click a link? Stop and check first. 📧\n\n🔍 On incometax.gov.in, use the quick link 'Authenticate Notice/Order issued by ITD' — no login needed\n🔢 Check using the DIN, or your PAN + document details, with an OTP on your mobile\n✅ Communications issued since 1 Oct 2019 carry a DIN; one without a DIN is treated as invalid\n🚫 The Income Tax Department does not email you asking for PINs, passwords or card details — don't click links in suspicious mails\n📮 Forward fake 'tax' emails to webmanager@incometax.gov.in, with a copy to incident@cert-in.org.in\n☎️ Lost money to a fraud? Call 1930 or report on cybercrime.gov.in\n\nइनकम टैक्स नोटिस मिला? जवाब देने से पहले जांचें कि असली है या नहीं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #IncomeTax #TaxNotice #FakeNotice #CyberSafety #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: A 'tax notice' email says click here or pay a penalty. 📧\n\n1️⃣ Verify it on incometax.gov.in → 'Authenticate Notice/Order', no login\n2️⃣ Genuine notices carry a DIN; without one it's treated as invalid\n3️⃣ The Department never emails asking for PIN or passwords\n\nक्लिक या पेमेंट से पहले जांचें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IncomeTax #TaxNotice #AdvocateSetu",
+  "caption_voice_reel": "सुप्रीम कोर्ट ने पैकेट वाले खाने पर क्या फ़ैसला दिया है? 🍪🔊\n\n1️⃣ Supreme Court, 3S and Our Health Society v. Union of India (26 Nov 2026): packaged foods high in fat, sugar or salt must carry front-of-pack warnings\n2️⃣ Separate warnings — 'High Fat', 'High Sugar', 'High Salt' — each with a pictogram\n3️⃣ Total sugars and saturated fat (not just added sugar/fat) to be counted\n4️⃣ FSSAI has been directed to frame the rules; till then, read the nutrition panel on the pack\n\nखरीदने से पहले लेबल पढ़ें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #ConsumerRights #FoodLabelling #FSSAI #AdvocateSetu",
+  "caption_linkedin": "Fake 'income tax notices' sent by email and SMS continue to target taxpayers. A few simple checks help separate a genuine communication from a phishing attempt:\n\n• Authenticate it: the e-filing portal (incometax.gov.in) has a quick link, 'Authenticate Notice/Order issued by ITD'. No login is needed — verify using the DIN, or PAN with document type, year and date of issue, plus an OTP on your mobile.\n• Look for the DIN: communications issued on or after 1 October 2019 carry a computer-generated Document Identification Number; a communication without a DIN is treated as invalid.\n• Protect credentials: the Department does not send emails asking for PINs, passwords or similar access details. Avoid clicking links in suspicious messages.\n• Report: forward fake emails to webmanager@incometax.gov.in with a copy to incident@cert-in.org.in. If money has been lost, call the cyber fraud helpline 1930 or report on cybercrime.gov.in.\n\nFor help understanding a genuine notice, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#IncomeTax #TaxNotice #CyberSecurity #LegalAwareness #IndianLaw",
+  "post_x": "Got a 'tax notice' email? 📧 Check before you click:\n🔍 incometax.gov.in → Authenticate Notice/Order\n🔢 Genuine notices carry a DIN\n🚫 Dept never emails for PIN/passwords\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#IncomeTax #KnowYourRights"
+}
