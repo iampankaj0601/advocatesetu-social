@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-04",
+  "theme": "Employee rights: is your PF actually being deposited? (employee and employer each contribute 12% of basic wages + DA; employer must deposit by the 15th of the following month; check via UAN member portal passbook or SMS to 7738299899; complain on EPFiGMS epfigms.gov.in)",
+  "banner": {
+    "kicker": "Employee rights",
+    "headline": "PF cut from salary? Make sure it reaches your EPF account.",
+    "highlight": "EPF account",
+    "hindi": "सैलरी से PF कटा? देखें कि आपके खाते में जमा हुआ या नहीं।",
+    "points": [
+      "12% each from you and employer",
+      "Deposit due by 15th of next month",
+      "Complain on epfigms.gov.in"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Divya",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true
+      },
+      "B": {
+        "name": "Harish",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#3A86FF",
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "PF cut from salary, but passbook shows nothing",
+    "hook_highlight": "shows nothing",
+    "hook_hi": "PF कटा, पर पासबुक खाली?",
+    "hook_emoji": "😳",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Harish ji, my slip shows PF deducted, but my passbook hasn't updated in months!",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Hmm. Have you checked it yourself on the EPFO portal?",
+        "expr": "thinking",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "Only once, last year. I thought HR handled everything.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Let's see what the rules say first.",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "You and your employer each contribute 12% of basic wages + DA",
+        "highlight": "12%",
+        "hi": "आप और नियोक्ता, दोनों 12% योगदान देते हैं"
+      },
+      {
+        "text": "Employer must deposit it by the 15th of the next month",
+        "highlight": "15th",
+        "hi": "अगले महीने की 15 तारीख तक जमा करना ज़रूरी"
+      },
+      {
+        "text": "Not credited? Check your passbook, then complain on epfigms.gov.in",
+        "highlight": "epfigms.gov.in",
+        "hi": "पैसा नहीं दिखा? epfigms.gov.in पर शिकायत करें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "I'll check my passbook every month now!",
+      "emoji": "✅"
+    },
+    "cta": "Check your PF passbook every month",
+    "cta_highlight": "every month",
+    "cta_hi": "हर महीने अपनी PF पासबुक जांचें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Ritu",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#8338EC",
+        "bindi": true
+      },
+      "B": {
+        "name": "Sameer",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "beard": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Married daughter can claim road accident compensation",
+    "title_highlight": "can claim",
+    "source": "Delhi High Court · United India Insurance Co. v. Savita (2026)",
+    "hook_emoji": "🚗",
+    "script": [
+      {
+        "who": "A",
+        "say": "Sameer, someone told my friend that a married daughter can't claim road accident compensation. Is that true?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🚗"
+      },
+      {
+        "who": "B",
+        "say": "Not quite, Ritu. In November twenty twenty-six, the Delhi High Court said marriage alone does not shut her out.",
+        "show": "Not quite, Ritu. In November 2026, the Delhi High Court said marriage alone does not shut her out.",
+        "react": "thinking",
+        "card": {
+          "text": "Married daughter is not barred from claiming",
+          "highlight": "not barred"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "Legal representatives can claim under Section one sixty-six of the Motor Vehicles Act, without first proving dependency.",
+        "show": "Legal representatives can claim under Section 166 of the Motor Vehicles Act, without first proving dependency.",
+        "card": {
+          "text": "Legal representatives can claim without proving dependency",
+          "highlight": "without proving dependency"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Even if she earns and lives separately?",
+        "expr": "shocked",
+        "react": "happy"
+      },
+      {
+        "who": "B",
+        "say": "Yes. Being married, earning or living apart is not a bar by itself.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Earning or living apart is no bar by itself",
+          "highlight": "no bar"
+        }
+      },
+      {
+        "who": "B",
+        "say": "But dependency still affects how much compensation each person gets.",
+        "react": "thinking",
+        "card": {
+          "text": "Dependency affects the amount, not the right",
+          "highlight": "the amount"
+        },
+        "emoji": "📊"
+      },
+      {
+        "who": "A",
+        "say": "Good to know! Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "show": "Good to know! Follow AdvocateSetu for daily legal awareness. General awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know who can file a claim",
+    "cta_highlight": "who can file"
+  },
+  "caption_instagram": "PF cut from your salary every month — but is it actually reaching your EPF account? 💼\n\n💰 You and your employer each contribute 12% of basic wages + DA (part of the employer's share goes to the pension fund)\n📅 The employer must deposit the contribution by the 15th of the following month\n📲 Check it yourself: download your passbook on the EPFO member portal using your UAN, or SMS 7738299899 from your UAN-registered mobile\n📝 Contribution missing? Raise a grievance on EPFiGMS — epfigms.gov.in\n🗂️ Keep your salary slips: they show what was deducted\n\nसैलरी से PF कटा? हर महीने पासबुक में देखें कि पैसा जमा हुआ या नहीं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #EmployeeRights #EPF #ProvidentFund #EPFO #SalarySlip #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: PF cut from salary, but your passbook shows nothing. 😳\n\n1️⃣ You and your employer each contribute 12% of basic wages + DA\n2️⃣ Employer must deposit it by the 15th of the next month\n3️⃣ Not credited? Check your passbook, then complain on epfigms.gov.in\n\nहर महीने अपनी PF पासबुक जांचें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #EmployeeRights #EPF #AdvocateSetu",
+  "caption_voice_reel": "Can a married daughter claim road accident compensation? 🚗🔊\n\n1️⃣ Delhi High Court, United India Insurance Co. v. Savita (6 Nov 2026): a married daughter is not shut out of a motor accident claim just because she is married\n2️⃣ Legal representatives can claim under Section 166, Motor Vehicles Act, without first proving financial dependency\n3️⃣ Being married, earning or living separately is not a bar by itself\n4️⃣ Dependency still matters for how much compensation each claimant gets\n\nशादीशुदा बेटी भी सड़क दुर्घटना मुआवज़े का दावा कर सकती है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#DelhiHighCourt #LegalNews #KnowYourRights #MotorAccidentClaim #MACT #WomensRights #AdvocateSetu",
+  "caption_linkedin": "Provident fund deductions appear on every salary slip, but employees often don't check whether the money actually reaches their EPF account. A few basics worth knowing:\n\n• Contributions: the employee and the employer each contribute 12% of basic wages plus DA; part of the employer's share goes to the Employees' Pension Scheme.\n• Deadline: the employer is required to deposit the month's contributions by the 15th of the following month.\n• Verify: employees can download their passbook from the EPFO member portal using their UAN, or SMS 7738299899 from the UAN-registered mobile number.\n• Grievances: if contributions are missing, a complaint can be raised on EPFO's grievance portal, EPFiGMS (epfigms.gov.in). Keep salary slips as a record of deductions.\n\nFor help with a specific employment matter, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#EPF #EmployeeRights #ProvidentFund #LegalAwareness #IndianLaw",
+  "post_x": "PF cut from salary but not in your passbook? 💼\n💰 12% each: you + employer\n📅 Employer deposits by the 15th of next month\n📝 Missing? Complain on epfigms.gov.in\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#EPF #KnowYourRights"
+}
