@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "palette": "sunset",
+  "instagram_carousel": {"media_id": "17898168918654122"},
+  "instagram_story_post": {"media_id": "17900494995420720", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); first untagged attempt failed (media container not found), succeeded on retry with ?v=2"},
+  "instagram_reel": {"media_id": "18130747375851300"},
+  "instagram_story_reel": {"media_id": "18038506121670151", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18133982041855407", "lang": "en", "topic": "Delhi HC: married/earning daughter not barred from motor accident compensation, United India Insurance Co. v. Savita (2026)", "duration_s": 46.0, "thumb_offset_ms": 8536, "palette": "punch"},
+  "instagram_story_voice_reel": {"media_id": "18073402697789424", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7534463910012436480"},
+  "facebook": "skipped: no facebook_organic account connected in Windsor",
+  "x": "skipped: no Typefully social set connected",
+  "comment_replies": 0,
+  "blog": "blog/pf-deducted-not-deposited-check-epf-passbook-complaint-epfigms.md"
+}
