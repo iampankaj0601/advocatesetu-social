@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-05",
+  "theme": "Buying property: only a registered sale deed transfers ownership (Transfer of Property Act s.54: sale of immovable property worth ₹100 or more only by registered instrument; Registration Act s.23: present for registration within 4 months of execution; GPA / agreement to sell / will do not transfer title, Suraj Lamps v. State of Haryana, SC 2011; stamp duty set by each state; check encumbrance certificate)",
+  "banner": {
+    "kicker": "Property rights",
+    "headline": "Buying a home? Only a registered sale deed makes you the owner.",
+    "highlight": "registered sale deed",
+    "hindi": "घर खरीद रहे हैं? मालिकाना हक़ सिर्फ़ रजिस्टर्ड सेल डीड से मिलता है।",
+    "points": [
+      "Property sale needs a registered sale deed",
+      "Register within 4 months of signing",
+      "GPA or agreement alone gives no ownership"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Kunal",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#00B4D8",
+        "glasses": true
+      },
+      "B": {
+        "name": "Shopkeeper",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#F77F00",
+        "beard": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When the seller says “GPA is enough, skip registration”",
+    "hook_highlight": "skip registration",
+    "hook_hi": "रजिस्ट्री के बिना घर खरीदें?",
+    "hook_emoji": "🏠",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Why pay stamp duty? Take a GPA and agreement. Everyone does it.",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "But will the flat legally be in my name then?",
+        "expr": "worried",
+        "react": "neutral",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Paper is paper. You'll have the keys, na?",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "Keys aren't ownership. Let me check the law first.",
+        "expr": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "A property sale needs a registered sale deed",
+        "highlight": "registered sale deed",
+        "hi": "प्रॉपर्टी की बिक्री रजिस्टर्ड सेल डीड से ही"
+      },
+      {
+        "text": "Present the deed for registration within 4 months of signing",
+        "highlight": "4 months",
+        "hi": "साइन करने के 4 महीने के अंदर रजिस्ट्री"
+      },
+      {
+        "text": "GPA or agreement to sell doesn't transfer ownership",
+        "highlight": "doesn't transfer ownership",
+        "hi": "GPA या एग्रीमेंट से मालिकाना हक़ नहीं"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Registered sale deed, or no deal!",
+      "emoji": "✅"
+    },
+    "cta": "Know the rules before you buy property",
+    "cta_highlight": "before you buy",
+    "cta_hi": "प्रॉपर्टी खरीदने से पहले नियम जानें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Farhan",
+        "gender": "male",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#2A9D8F",
+        "beard": true
+      },
+      "B": {
+        "name": "Pooja",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#E63946",
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Office lost your file? Pension can't be denied for that",
+    "title_highlight": "can't be denied",
+    "source": "Supreme Court · DDA v. Krishan Kant Sharma (2026)",
+    "hook_emoji": "👴",
+    "script": [
+      {
+        "who": "A",
+        "say": "पूजा, दादाजी का पेंशन रुका है। ऑफिस कहता है फ़ाइल मिल नहीं रही। क्या ऐसे पेंशन रोक सकते हैं?",
+        "show": "Pooja, Dadaji ki pension ruki hai. Office kehta hai file mil nahi rahi. Kya aise pension rok sakte hain?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "👴"
+      },
+      {
+        "who": "B",
+        "say": "फ़रहान, सुप्रीम कोर्ट ने अभी नवंबर में कहा, सर्विस रिकॉर्ड संभालना एम्प्लॉयर की ज़िम्मेदारी है।",
+        "show": "Farhan, Supreme Court ne abhi November mein kaha, service record sambhalna employer ki zimmedari hai.",
+        "react": "shocked",
+        "card": {
+          "text": "Service records sambhalna employer ki zimmedari",
+          "highlight": "employer ki zimmedari"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "अपनी फ़ाइल न मिलने पर डी डी ए, रिटायर्ड कर्मचारी का पेंशन नहीं रोक सकता था।",
+        "show": "Apni file na milne par DDA, retired karmchari ki pension nahi rok sakta tha.",
+        "card": {
+          "text": "File missing? Pension rokne ka bahana nahi",
+          "highlight": "bahana nahi"
+        }
+      },
+      {
+        "who": "A",
+        "say": "और पुराना बकाया? सिर्फ़ तीन साल का?",
+        "show": "Aur purana bakaya? Sirf teen saal ka?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "नहीं। इस केस में कोर्ट ने कहा, पूरा बकाया ड्यू डेट से मिलेगा, सिर्फ़ तीन साल का नहीं।",
+        "show": "Nahi. Is case mein court ne kaha, poora bakaya due date se milega, sirf teen saal ka nahi.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Poora bakaya due date se, sirf 3 saal nahi",
+          "highlight": "due date se"
+        }
+      },
+      {
+        "who": "B",
+        "say": "और डी डी ए पर एक लाख रुपये की कॉस्ट लगी, जो ज़िम्मेदार अफ़सरों से वसूली जाएगी।",
+        "show": "Aur DDA par ₹1 lakh ki cost lagi, jo zimmedar afsaron se vasooli jayegi.",
+        "react": "happy",
+        "card": {
+          "text": "DDA par ₹1 lakh costs, afsaron se vasooli",
+          "highlight": "₹1 lakh"
+        },
+        "emoji": "💰"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! रोज़ ऐसी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "show": "Badhiya! Daily legal awareness ke liye AdvocateSetu follow karein. General awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your pension rights",
+    "cta_highlight": "pension rights"
+  },
+  "caption_instagram": "Paying for a flat with just a GPA and an agreement? That may not make you the owner. 🏠\n\n📜 Sale of immovable property worth ₹100 or more must be by a registered instrument — a registered sale deed (Transfer of Property Act, s.54)\n⏳ A deed must be presented for registration within 4 months of signing (Registration Act, s.23)\n🚫 GPA, agreement to sell or a will does not transfer ownership — Supreme Court, Suraj Lamps v. State of Haryana (2011)\n💰 Stamp duty and registration fees are set by each state — check your state's rates\n🔍 Before paying, check the encumbrance certificate for loans or mortgages on the property\n\nघर खरीद रहे हैं? मालिकाना हक़ सिर्फ़ रजिस्टर्ड सेल डीड से मिलता है।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #PropertyRights #SaleDeed #PropertyRegistration #HomeBuyers #RealEstateIndia #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: The seller says “GPA is enough, skip registration.” 🏠\n\n1️⃣ A property sale needs a registered sale deed\n2️⃣ Present it for registration within 4 months of signing\n3️⃣ GPA or agreement to sell doesn't transfer ownership\n\nप्रॉपर्टी खरीदने से पहले नियम जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #PropertyRights #SaleDeed #AdvocateSetu",
+  "caption_voice_reel": "Office ne file kho di, toh pension rok sakte hain? 🔊\n\n1️⃣ Supreme Court, DDA v. Krishan Kant Sharma (order of 27 Nov 2026): keeping an employee's service records is the employer's duty\n2️⃣ DDA could not deny a retired employee's pension because it couldn't trace his file\n3️⃣ In this case, full pension arrears are due from the due date — the Court rejected limiting them to 3 years\n4️⃣ ₹1 lakh costs on DDA, to be recovered from the officers responsible\n\nफ़ाइल गुम होना पेंशन रोकने का बहाना नहीं।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #Pension #SeniorCitizens #EmployeeRights #AdvocateSetu",
+  "caption_linkedin": "Many property buyers in India still pay for a home on the strength of a General Power of Attorney (GPA), an agreement to sell or a will. The law is clear on what actually transfers ownership:\n\n• Registered sale deed: under Section 54 of the Transfer of Property Act, 1882, a sale of tangible immovable property worth ₹100 or more can be made only by a registered instrument.\n• Time limit: under Section 23 of the Registration Act, 1908, a document (other than a will) must be presented for registration within four months of its execution.\n• GPA sales: in Suraj Lamps & Industries v. State of Haryana (2011), the Supreme Court held that GPA, agreement to sell or will transactions do not transfer title; only a registered conveyance does.\n• Stamp duty and registration fees are fixed by each state, and buyers should check the encumbrance certificate for existing loans or mortgages before paying.\n\nFor guidance on a property purchase, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#PropertyLaw #RealEstate #HomeBuyers #LegalAwareness #IndianLaw",
+  "post_x": "Buying a home with just a GPA + agreement? 🏠\n📜 Sale needs a registered sale deed\n⏳ Register within 4 months of signing\n🚫 GPA/agreement doesn't transfer ownership (SC, 2011)\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#PropertyRights #KnowYourRights"
+}
