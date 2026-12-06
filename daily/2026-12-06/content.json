@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-06",
+  "theme": "Resigned or removed? Final wages within 2 working days (Code on Wages 2019, in force 21 Nov 2025: s.17(2) wages paid within two working days of removal, dismissal, retrenchment, resignation or closure; s.17(1) monthly wages by the 7th of the next month; s.45 claim before the authority within 3 years, compensation up to 10x the claim; gratuity etc. not 'wages')",
+  "banner": {
+    "kicker": "Employee rights",
+    "headline": "Resigned or let go? Your final wages are due in 2 working days",
+    "highlight": "2 working days",
+    "hindi": "नौकरी छोड़ी या निकाले गए? बकाया वेतन 2 कामकाजी दिनों में।",
+    "points": [
+      "Applies on resignation, removal or retrenchment",
+      "Monthly wages due by the 7th",
+      "Unpaid wages? Claim within 3 years"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Meera",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "HR",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#FB5607",
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When HR says “Your last salary comes after 45 days”",
+    "hook_highlight": "after 45 days",
+    "hook_hi": "आख़िरी सैलरी 45 दिन बाद?",
+    "hook_emoji": "💼",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Your last salary will come with full & final, after 45 days.",
+        "react": "shocked"
+      },
+      {
+        "who": "A",
+        "text": "45 days? I need that money for rent!",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "That's our policy for everyone who resigns.",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "Policy or law? Let me check the Code on Wages.",
+        "expr": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Resigned or removed? Wages due within 2 working days",
+        "highlight": "2 working days",
+        "hi": "इस्तीफ़ा या बर्ख़ास्तगी? वेतन 2 कामकाजी दिनों में"
+      },
+      {
+        "text": "Monthly wages must be paid by the 7th of next month",
+        "highlight": "by the 7th",
+        "hi": "मासिक वेतन अगले महीने की 7 तारीख तक"
+      },
+      {
+        "text": "Unpaid wages? Claim before the wage authority within 3 years",
+        "highlight": "within 3 years",
+        "hi": "बकाया वेतन का दावा 3 साल के अंदर"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Law first, policy second. Talking to HR again!",
+      "emoji": "✅"
+    },
+    "cta": "Know your salary rights before you resign",
+    "cta_highlight": "salary rights",
+    "cta_hi": "इस्तीफ़े से पहले वेतन के अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Mohan",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#06D6A0",
+        "glasses": true
+      },
+      "B": {
+        "name": "Anjali",
+        "gender": "female",
+        "skin": "tan",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true,
+        "bindi": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Retired a day before your increment? It can't be denied",
+    "title_highlight": "can't be denied",
+    "source": "Uttarakhand High Court · order of 27 Nov 2026",
+    "hook_emoji": "👴",
+    "script": [
+      {
+        "who": "A",
+        "say": "अंजलि, इंक्रीमेंट एक जनवरी को हो और कोई इकतीस दिसंबर को रिटायर हो जाए, तो क्या इंक्रीमेंट मिलता है?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "👴"
+      },
+      {
+        "who": "B",
+        "say": "मोहन जी, उत्तराखंड हाई कोर्ट ने सत्ताईस नवंबर को ऐसे ही मामले में फ़ैसला दिया।",
+        "react": "shocked",
+        "card": {
+          "text": "उत्तराखंड हाई कोर्ट, 27 नवंबर 2026",
+          "highlight": "27 नवंबर 2026"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, इंक्रीमेंट पूरे साल की बेदाग़ सर्विस से कमाया जाता है।",
+        "card": {
+          "text": "इंक्रीमेंट पूरे साल की बेदाग़ सर्विस से कमाया जाता है",
+          "highlight": "बेदाग़ सर्विस"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर वह तो रिटायरमेंट के अगले दिन देय था?",
+        "expr": "worried",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "सिर्फ़ इस वजह से इनकार नहीं हो सकता। कोर्ट ने सरकार को यह लाभ देने को कहा।",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "अगले दिन देय होने से इंक्रीमेंट से इनकार नहीं",
+          "highlight": "इनकार नहीं"
+        }
+      },
+      {
+        "who": "B",
+        "say": "यह सुप्रीम कोर्ट के दो हज़ार तेईस के मुंडिनमणि फ़ैसले के अनुसार है।",
+        "react": "happy",
+        "card": {
+          "text": "आधार: सुप्रीम कोर्ट, KPTCL बनाम मुंडिनमणि (2023)",
+          "highlight": "सुप्रीम कोर्ट"
+        },
+        "emoji": "📜"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! रोज़ ऐसी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सामान्य जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your service rights",
+    "cta_highlight": "service rights",
+    "speed": 1.07
+  },
+  "caption_instagram": "HR says your last salary comes after 45 days? Know what the Code on Wages says. 💼\n\n⏱️ If you resign, or are removed, dismissed or retrenched, or the establishment closes, wages due must be paid within 2 working days (Code on Wages 2019, s.17(2))\n📅 Monthly wages must be paid before the 7th of the following month ends (s.17(1))\n📝 Wages not paid? A claim can be filed before the wage authority within 3 years (s.45); compensation can go up to 10 times the claim\nℹ️ “Wages” covers basic pay, DA and retaining allowance; gratuity and some other dues follow their own rules\n\nनौकरी छोड़ी या निकाले गए? बकाया वेतन 2 कामकाजी दिनों में मिलना चाहिए।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #EmployeeRights #CodeOnWages #LabourCodes #FullAndFinal #SalaryRights #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: HR says “Your last salary comes after 45 days.” 💼\n\n1️⃣ Resigned or removed? Wages due within 2 working days\n2️⃣ Monthly wages by the 7th of next month\n3️⃣ Unpaid wages? Claim within 3 years\n\nइस्तीफ़े से पहले वेतन के अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #EmployeeRights #CodeOnWages #AdvocateSetu",
+  "caption_voice_reel": "रिटायरमेंट के अगले दिन इंक्रीमेंट देय था, तो क्या मिलेगा? 🔊\n\n1️⃣ Uttarakhand High Court (order of 27 Nov 2026): an annual increment is earned by completing a year of unblemished service\n2️⃣ It can't be denied merely because it falls due a day after retirement (here: retired 31 Dec 2021, increment due 1 Jan 2022)\n3️⃣ The State was directed to extend the increment benefit to the retired employee\n4️⃣ The Court followed the Supreme Court's view in KPTCL v. C.P. Mundinamani (2023)\n\nसाल भर की सेवा का इंक्रीमेंट, रिटायरमेंट के बाद भी हक़।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #Pension #Retirement #EmployeeRights #AdvocateSetu",
+  "caption_linkedin": "When an employee resigns or is let go, final wages are often held back for weeks under a \"full and final\" policy. The Code on Wages, 2019 (in force since 21 November 2025) sets clear timelines:\n\n• Section 17(2): where an employee is removed, dismissed, retrenched, resigns, or becomes unemployed due to closure of the establishment, wages payable must be paid within two working days.\n• Section 17(1): monthly wages must be paid before the expiry of the seventh day of the following month.\n• Section 45: a claim for unpaid wages can be filed before the appointed authority within three years of the claim arising; the authority may award compensation of up to ten times the claim.\n• \"Wages\" under the Code covers basic pay, dearness allowance and retaining allowance; gratuity and certain other payments are governed separately.\n\nEmployers may want to review their exit-payment timelines. For guidance on a specific situation, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#EmployeeRights #LabourCodes #CodeOnWages #HR #LegalAwareness",
+  "post_x": "Resigned or let go? 💼\n⏱️ Final wages due within 2 working days (Code on Wages s.17)\n📅 Monthly wages by the 7th\n📝 Unpaid? Claim within 3 years\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#EmployeeRights #KnowYourRights"
+}
