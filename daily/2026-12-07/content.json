@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-07",
+  "theme": "Maternity benefit at work, Code on Social Security 2020 (in force 21 Nov 2025): s.60 26 weeks' paid leave for women with fewer than two surviving children (max 8 weeks before delivery), 12 weeks with two or more; 80 days worked in 12 months before expected delivery; adoptive/commissioning mother 12 weeks; s.68 dismissal or notice during maternity absence unlawful, appeal within 60 days; s.67 creche for 50+ employees",
+  "banner": {
+    "kicker": "Women's rights at work",
+    "headline": "Expecting a baby? Know your 26 weeks of paid maternity leave",
+    "highlight": "26 weeks",
+    "hindi": "माँ बनने वाली हैं? 26 हफ़्ते की सवेतन मातृत्व छुट्टी आपका हक़।",
+    "points": [
+      "26 weeks if fewer than two children",
+      "Worked 80 days in last 12 months",
+      "No dismissal during maternity leave"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Farah",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "brown",
+        "outfit": "#00B4D8",
+        "earrings": true
+      },
+      "B": {
+        "name": "Manager",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "Pregnancy news at work, and the boss says resign",
+    "hook_highlight": "says resign",
+    "hook_hi": "प्रेग्नेंसी की खबर और बॉस बोले इस्तीफ़ा?",
+    "hook_emoji": "🤰",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Congrats! But maybe resign? We can't hold your seat for months.",
+        "react": "shocked"
+      },
+      {
+        "who": "A",
+        "text": "Resign? I've worked here for two years!",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Paid leave that long isn't our policy.",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "Policy or law? Let me check the Social Security Code.",
+        "expr": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "26 weeks' paid leave if you have fewer than two surviving children",
+        "highlight": "26 weeks'",
+        "hi": "दो से कम जीवित बच्चे? 26 हफ़्ते की सवेतन छुट्टी"
+      },
+      {
+        "text": "Eligible after working 80 days in the 12 months before delivery",
+        "highlight": "80 days",
+        "hi": "डिलीवरी से पहले 12 महीनों में 80 दिन काम ज़रूरी"
+      },
+      {
+        "text": "Dismissal or notice during maternity leave is unlawful",
+        "highlight": "unlawful",
+        "hi": "मातृत्व अवकाश के दौरान बर्ख़ास्तगी गैरकानूनी"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Law first, policy second. No resignation!",
+      "emoji": "✅"
+    },
+    "cta": "Know your maternity rights at work",
+    "cta_highlight": "maternity rights",
+    "cta_hi": "नौकरी में मातृत्व अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Sanjay",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      },
+      "B": {
+        "name": "Lata",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#FB5607",
+        "glasses": true,
+        "earrings": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Loan recovery: police and agents can't use force",
+    "title_highlight": "can't use force",
+    "source": "Allahabad High Court · Jagveer Singh v. State of U.P. (2026)",
+    "hook_emoji": "📞",
+    "script": [
+      {
+        "who": "A",
+        "say": "Lata ji, recovery agents and even a policeman keep calling me about my loan instalment. Is that allowed?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "📞"
+      },
+      {
+        "who": "B",
+        "say": "Sanjay, on December third, the Allahabad High Court dealt with a case just like this.",
+        "react": "shocked",
+        "card": {
+          "text": "Allahabad High Court, order of 3 Dec 2026",
+          "highlight": "3 Dec 2026"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "The court said police getting involved in private loan recovery is unacceptable.",
+        "card": {
+          "text": "Police can't act as loan recovery agents",
+          "highlight": "can't"
+        }
+      },
+      {
+        "who": "B",
+        "say": "And it stopped the finance company's agents from using violence to recover the loan.",
+        "react": "happy",
+        "card": {
+          "text": "No violent or forced recovery",
+          "highlight": "No violent"
+        }
+      },
+      {
+        "who": "A",
+        "say": "So the lender can't recover the money at all?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "It can, but only by law. In October, the same court said a financed vehicle can't be seized by force.",
+        "expr": "happy",
+        "card": {
+          "text": "Lenders can recover, but only through lawful process",
+          "highlight": "lawful process"
+        },
+        "emoji": "📜"
+      },
+      {
+        "who": "A",
+        "say": "Good to know! Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a borrower",
+    "cta_highlight": "borrower"
+  },
+  "caption_instagram": "Pregnant, and your boss is talking about resignation? Know what the law says. 🤰\n\n🗓️ 26 weeks' paid maternity leave if you have fewer than two surviving children (up to 8 weeks before delivery); 12 weeks if you have two or more (Code on Social Security 2020, s.60)\n✅ Eligibility: worked at least 80 days in the 12 months before the expected delivery\n🚫 Dismissal or a notice of discharge during maternity leave is unlawful; service conditions can't be changed to your disadvantage (s.68)\n👶 Adoptive and commissioning mothers: 12 weeks from the date the child is handed over\n🏢 Establishments with 50+ employees must provide a creche (s.67)\n\nमाँ बनने वाली हैं? 26 हफ़्ते की सवेतन मातृत्व छुट्टी आपका हक़।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #MaternityLeave #WomenAtWork #WorkingMothers #EmployeeRights #LabourCodes #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: Pregnancy news at work, and the boss says resign. 🤰\n\n1️⃣ 26 weeks' paid leave if fewer than two surviving children\n2️⃣ Eligible after 80 days' work in the last 12 months\n3️⃣ Dismissal during maternity leave is unlawful\n\nनौकरी में मातृत्व अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #MaternityLeave #WomenAtWork #AdvocateSetu",
+  "caption_voice_reel": "Recovery agents calling, and even the police? Here's what a High Court said. 🔊\n\n1️⃣ Allahabad High Court, Jagveer Singh v. State of U.P. (interim order, 3 Dec 2026): police involvement in private loan recovery is unacceptable\n2️⃣ The Court restrained the finance company's agents from any violent enforcement of recovery\n3️⃣ Lenders can still recover dues, but only through lawful means\n4️⃣ In Sadab Ahmad v. HDB Financial Services (Oct 2026), the same Court said a financed vehicle must be repossessed through a court, arbitrator or other legal forum, not by force\n\nकर्ज़ वसूली कानून से होगी, ज़बरदस्ती से नहीं।\n\nIf you are threatened, call 112.\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #LoanRecovery #BorrowerRights #ConsumerRights #AdvocateSetu",
+  "caption_linkedin": "Maternity benefit is now governed by Chapter VI of the Code on Social Security, 2020, in force since 21 November 2025. Key points for employees and HR teams:\n\n• Section 60: a woman with fewer than two surviving children is entitled to up to 26 weeks of maternity benefit, of which not more than 8 weeks may precede the expected delivery; with two or more surviving children, 12 weeks.\n• Eligibility: she must have actually worked for at least 80 days in the 12 months immediately preceding the expected delivery.\n• Adoptive and commissioning mothers are entitled to 12 weeks from the date the child is handed over.\n• Section 68: it is unlawful to discharge or dismiss a woman during or on account of her maternity absence, to give notice expiring during it, or to vary her service conditions to her disadvantage.\n• Section 67: establishments with 50 or more employees must provide a creche facility.\n\nEmployers may want to review their leave policies against the Code. For guidance on a specific situation, you can consult a Bar Council-verified advocate online on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#MaternityBenefit #WomenAtWork #LabourCodes #HR #EmployeeRights #LegalAwareness",
+  "post_x": "Expecting a baby? 🤰\n🗓️ 26 weeks' paid maternity leave (fewer than 2 surviving children)\n✅ Need 80 days' work in last 12 months\n🚫 Dismissal during maternity leave is unlawful\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n\n#MaternityLeave #KnowYourRights"
+}
