@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-08",
+  "theme": "How to verify an advocate's Bar Council enrolment (Advocates Act 1961: s.17 every State Bar Council maintains a roll of advocates; s.29/s.33 only enrolled advocates entitled to practise in courts; s.45 practising when not entitled punishable with imprisonment up to 6 months; enrolment number + Bar Council ID card, check with State Bar Council website/office; BCI Rule 36 advocates may not advertise or solicit)",
+  "banner": {
+    "kicker": "Know before you hire",
+    "headline": "Is your lawyer really enrolled? Check before you pay",
+    "highlight": "really enrolled",
+    "hindi": "आपका वकील सच में नामांकित है? पैसे देने से पहले जाँचें।",
+    "points": [
+      "Ask for the enrolment number",
+      "Check it with the State Bar Council",
+      "Fake practice: up to 6 months' jail"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Rohit",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#8338EC"
+      },
+      "B": {
+        "name": "Pooja",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "earrings": true,
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When an online 'lawyer' wants full payment upfront",
+    "hook_highlight": "full payment",
+    "hook_hi": "ऑनलाइन 'वकील' पहले ही पूरा पैसा माँगे?",
+    "hook_emoji": "💸",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Found a 'lawyer' on Instagram. He wants full payment on UPI today!",
+        "expr": "happy",
+        "react": "worried",
+        "emoji": "📱"
+      },
+      {
+        "who": "B",
+        "text": "Wait. Is he actually enrolled with a State Bar Council?",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "Enrolled? He wears a black coat in his profile photo!",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😅"
+      },
+      {
+        "who": "B",
+        "text": "A coat isn't proof. Ask for his enrolment number first.",
+        "expr": "thinking",
+        "react": "thinking"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Only advocates enrolled with a State Bar Council can practise in court",
+        "highlight": "State Bar Council",
+        "hi": "कोर्ट में सिर्फ़ नामांकित एडवोकेट ही वकालत कर सकते हैं"
+      },
+      {
+        "text": "Ask for the enrolment number; verify it with the Bar Council",
+        "highlight": "enrolment number",
+        "hi": "एनरोलमेंट नंबर माँगें और जाँचें"
+      },
+      {
+        "text": "Practising without being entitled can mean jail up to 6 months",
+        "highlight": "6 months",
+        "hi": "बिना हक़ के वकालत करने पर 6 महीने तक की जेल"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Checking the Bar Council roll before I pay!",
+      "emoji": "✅"
+    },
+    "cta": "Verify before you trust or pay",
+    "cta_highlight": "Verify",
+    "cta_hi": "भरोसा या भुगतान से पहले जाँच करें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Deepak",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "beard": true
+      },
+      "B": {
+        "name": "Nazia",
+        "gender": "female",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "auburn",
+        "outfit": "#FF006E",
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Expired cheque: can you just change the date?",
+    "title_highlight": "change the date",
+    "source": "Supreme Court · RMH Control System v. Indo Swiss Electricals (2026)",
+    "hook_emoji": "🧾",
+    "script": [
+      {
+        "who": "A",
+        "say": "नाज़िया, कस्टमर का चेक तीन महीने से पुराना हो गया। क्या डेट बदलकर बैंक में डाल दूँ?",
+        "show": "Nazia, customer ka cheque 3 mahine se purana ho gaya. Kya date badalkar bank mein daal doon?",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "🧾"
+      },
+      {
+        "who": "B",
+        "say": "रुको! सुप्रीम कोर्ट ने सात दिसंबर को इसी पर फ़ैसला दिया।",
+        "show": "Ruko! Supreme Court ne 7 December ko isi par faisla diya.",
+        "react": "thinking",
+        "card": {
+          "text": "Supreme Court judgment, 7 December 2026",
+          "highlight": "7 December 2026"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "चेक अपनी डेट से सिर्फ़ तीन महीने तक वैलिड रहता है।",
+        "show": "Cheque apni date se sirf 3 mahine tak valid rehta hai.",
+        "card": {
+          "text": "A cheque is valid for 3 months from its date",
+          "highlight": "3 months"
+        }
+      },
+      {
+        "who": "B",
+        "say": "उसके बाद होल्डर अकेले डेट बदलकर उसे वैलिड नहीं कर सकता। बिना कंसेंट ऐसा बदलाव ड्रॉअर के ख़िलाफ़ चेक को वॉइड कर देता है।",
+        "show": "Uske baad holder akele date badalkar use valid nahi kar sakta. Bina consent aisa badlav drawer ke khilaaf cheque ko void kar deta hai.",
+        "react": "shocked",
+        "card": {
+          "text": "Holder can't change the date alone to revive it",
+          "highlight": "can't change"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो पुराना चेक दोबारा वैलिड हो ही नहीं सकता?",
+        "show": "Toh purana cheque dobara valid ho hi nahi sakta?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "हो सकता है, अगर चेक देने वाला ख़ुद अपनी मर्ज़ी से उसे रीवैलिडेट करे।",
+        "show": "Ho sakta hai, agar cheque dene wala khud apni marzi se use revalidate kare.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Only the drawer can voluntarily revalidate it",
+          "highlight": "drawer"
+        },
+        "emoji": "✍️"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! डेली लीगल अवेयरनेस के लिए एडवोकेट सेतु फॉलो करें। यह सिर्फ़ जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "show": "Badhiya! Daily legal awareness ke liye AdvocateSetu follow karein. Yeh sirf general awareness hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know cheque rules before you deposit",
+    "cta_highlight": "cheque rules"
+  },
+  "caption_instagram": "Found a 'lawyer' online? Check this before you pay. 🔍\n\n⚖️ Only advocates enrolled with a State Bar Council can practise in courts (Advocates Act 1961, s.29 & s.33)\n🪪 Ask for the enrolment number and Bar Council ID card, then check the name with the State Bar Council (its website or office), which keeps the roll of advocates (s.17)\n🚫 Practising in a court when not entitled to is punishable with jail up to 6 months (s.45)\n📵 Advocates in India may not advertise or solicit work (BCI Rule 36), so be careful with ads promising a 'guaranteed win'\n✅ Every advocate on AdvocateSetu is Bar Council-verified\n\nआपका वकील सच में नामांकित है? पैसे देने से पहले जाँचें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #BarCouncil #FakeLawyer #ScamAlert #VerifyBeforeYouPay #AdvocatesAct #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: An online 'lawyer' wants full payment upfront. 💸\n\n1️⃣ Only advocates enrolled with a State Bar Council can practise in court\n2️⃣ Ask for the enrolment number and check it with the State Bar Council\n3️⃣ Practising when not entitled: jail up to 6 months\n\nभरोसा या भुगतान से पहले जाँच करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #BarCouncil #ScamAlert #AdvocateSetu",
+  "caption_voice_reel": "Purane cheque ki date badal ke bank mein daal sakte hain? Supreme Court ne jawab diya. 🔊\n\n1️⃣ Supreme Court, RMH Control System v. Indo Swiss Electricals (judgment of 7 Dec 2026)\n2️⃣ A cheque must be presented within 3 months of its date\n3️⃣ After that, the holder can't unilaterally change the date to revalidate it; such an alteration without the drawer's consent makes the cheque void against the drawer\n4️⃣ The drawer can voluntarily revalidate it. In this case the Court restored the acquittal\n\nपुराने चेक की तारीख़ अकेले बदलना मान्य नहीं।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #ChequeBounce #NIAct #Section138 #AdvocateSetu",
+  "caption_linkedin": "Before engaging legal help found online, it is worth checking one basic fact: is the person enrolled as an advocate?\n\n• Under the Advocates Act, 1961 (s.29 and s.33), only advocates enrolled under the Act are entitled to practise in courts.\n• Every State Bar Council maintains a roll of advocates (s.17). You can ask for the enrolment number and Bar Council identity card and check them with the State Bar Council, through its website or office.\n• A person who practises in a court or before an authority where they are not entitled to is punishable with imprisonment of up to six months (s.45).\n• Bar Council of India Rule 36 prohibits advocates from advertising or soliciting work, so claims such as a 'guaranteed win' in online ads are a warning sign.\n\nOn AdvocateSetu, every advocate's Bar Council enrolment is verified, and consultations happen online and securely: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #BarCouncil #AdvocatesAct #ConsumerAwareness #LegalTech #AdvocateSetu",
+  "post_x": "Found a 'lawyer' online? 🔍\n⚖️ Only Bar Council-enrolled advocates can practise in court\n🪪 Ask for the enrolment number & verify it\n🚫 Illegal practice: up to 6 months' jail\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n#KnowYourRights #ScamAlert"
+}
