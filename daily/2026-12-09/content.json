@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-09",
+  "theme": "Daughters' equal right in ancestral (coparcenary) property, Hindu Succession Act 1956 s.6 as amended in 2005 (daughter a coparcener by birth with same rights and liabilities as a son; Vineeta Sharma v. Rakesh Sharma SC 2020: applies even if father died before 9 Sep 2005; partitions/dispositions before 20 Dec 2004 saved; marriage doesn't end her right; applies to Hindus, Sikhs, Jains, Buddhists)",
+  "banner": {
+    "kicker": "Know your rights",
+    "headline": "Daughters get an equal share in ancestral property, married or not",
+    "highlight": "equal share",
+    "hindi": "पैतृक संपत्ति में बेटी का हक़ बेटे के बराबर है।",
+    "points": [
+      "Coparcener by birth, same as a son",
+      "Father's death before 2005 doesn't matter",
+      "Marriage doesn't end her right"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Kavya",
+        "skin": "deep",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true,
+        "bindi": true
+      },
+      "B": {
+        "name": "Rahul",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#3A86FF",
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "Cousin says married daughters get no property?",
+    "hook_highlight": "no property",
+    "hook_hi": "शादीशुदा बेटी का कोई हक़ नहीं?",
+    "hook_emoji": "🏡",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Kavya, you're married now. The family land goes to the sons.",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "🌾"
+      },
+      {
+        "who": "A",
+        "text": "Says who? Dadaji's land is ancestral property, right?",
+        "expr": "thinking",
+        "react": "worried"
+      },
+      {
+        "who": "B",
+        "text": "But your papa passed away before 2005. So no share!",
+        "expr": "happy",
+        "react": "thinking",
+        "emoji": "🤷"
+      },
+      {
+        "who": "A",
+        "text": "I read the Supreme Court settled this. Let me check the law.",
+        "expr": "happy",
+        "react": "worried",
+        "emoji": "📖"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Since 2005, daughters are coparceners by birth, just like sons",
+        "highlight": "by birth",
+        "hi": "2005 से बेटी जन्म से सहदायिक, बेटे के बराबर"
+      },
+      {
+        "text": "Applies even if the father died before 9 Sept 2005",
+        "highlight": "9 Sept 2005",
+        "hi": "पिता 2005 से पहले गुज़रे हों, तब भी लागू"
+      },
+      {
+        "text": "Marriage doesn't end her share in ancestral property",
+        "highlight": "Marriage",
+        "hi": "शादी के बाद भी पैतृक संपत्ति में हक़ रहता है"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Equal right by birth. Noted, cousin!",
+      "emoji": "✅"
+    },
+    "cta": "Know your inheritance rights",
+    "cta_highlight": "inheritance rights",
+    "cta_hi": "अपने उत्तराधिकार के हक़ जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Arvind",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#FB5607",
+        "beard": true
+      },
+      "B": {
+        "name": "Meenakshi",
+        "gender": "female",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "earrings": true,
+        "bindi": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Living will: your choice on life support",
+    "title_highlight": "Living will",
+    "source": "Supreme Court · Common Cause v. Union of India (2018, 2023)",
+    "hook_emoji": "📝",
+    "script": [
+      {
+        "who": "A",
+        "say": "मीनाक्षी, पापा कहते हैं, लाइलाज बीमारी में उन्हें मशीनों पर न रखा जाए। क्या ऐसा पहले से लिखा जा सकता है?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "हाँ! इसे लिविंग विल कहते हैं। सुप्रीम कोर्ट ने इसे मान्यता दी है।",
+        "react": "happy",
+        "card": {
+          "text": "Supreme Court recognised the living will (2018)",
+          "highlight": "living will"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "सम्मान से मरने का अधिकार, अनुच्छेद इक्कीस का हिस्सा है।",
+        "react": "thinking",
+        "card": {
+          "text": "Dying with dignity is part of Article 21",
+          "highlight": "Article 21"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर क्या मजिस्ट्रेट के चक्कर लगेंगे?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "नहीं। दो हज़ार तेईस में नियम आसान हुए। दो गवाहों के सामने साइन करें, नोटरी या गैज़ेटेड ऑफ़िसर अटेस्ट करें।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Sign before 2 witnesses; notary or gazetted officer attests",
+          "highlight": "2 witnesses"
+        },
+        "emoji": "✍️"
+      },
+      {
+        "who": "B",
+        "say": "मजिस्ट्रेट की मंज़ूरी अब ज़रूरी नहीं।",
+        "react": "happy",
+        "card": {
+          "text": "Magistrate approval no longer needed (2023)",
+          "highlight": "no longer needed"
+        }
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु फ़ॉलो करें। यह सामान्य जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your right to a living will",
+    "cta_highlight": "living will",
+    "speed": 1.08
+  },
+  "caption_instagram": "Think married daughters lose their share in ancestral property? The law says otherwise. 🏡\n\n👧 Since the 2005 amendment to the Hindu Succession Act (s.6), a daughter is a coparcener by birth, with the same rights and liabilities as a son\n📅 Supreme Court, Vineeta Sharma v. Rakesh Sharma (2020): this applies even if the father died before 9 September 2005\n💍 Marriage doesn't end a daughter's share in ancestral (coparcenary) property\n📜 Partitions, sales or wills made before 20 December 2004 are not reopened\n🕉️ Applies to Hindus, Sikhs, Jains and Buddhists\n\nपैतृक संपत्ति में बेटी का हक़ बेटे के बराबर है।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #DaughtersRights #PropertyRights #HinduSuccessionAct #WomenRights #Inheritance #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: Your cousin says married daughters get no ancestral property. 🏡\n\n1️⃣ Since 2005, daughters are coparceners by birth, just like sons\n2️⃣ Applies even if the father died before 9 Sept 2005 (SC, 2020)\n3️⃣ Marriage doesn't end her share\n\nपैतृक संपत्ति में बेटी का हक़ बेटे के बराबर है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #DaughtersRights #PropertyRights #AdvocateSetu",
+  "caption_voice_reel": "क्या आप जानते हैं? लाइलाज बीमारी में मशीनों पर रहना है या नहीं, यह पहले से लिखा जा सकता है। 🔊\n\n1️⃣ Supreme Court, Common Cause v. Union of India (2018): the right to die with dignity is part of Article 21, and a living will (advance directive) is recognised\n2️⃣ Common Cause (2023, Constitution Bench) simplified the process: sign before two attesting witnesses, attested by a notary or gazetted officer\n3️⃣ A magistrate's approval is no longer needed; medical boards of doctors examine the case\n\nलिविंग विल: अपनी इच्छा पहले से लिखने का हक़।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #LivingWill #Article21 #AdvocateSetu",
+  "caption_linkedin": "A common misconception in Indian families: that a married daughter has no share in ancestral property.\n\n• Since the Hindu Succession (Amendment) Act, 2005, section 6 makes a daughter a coparcener by birth, with the same rights and liabilities in coparcenary property as a son.\n• In Vineeta Sharma v. Rakesh Sharma (2020), a three-judge bench of the Supreme Court held that this right arises by birth, so it does not depend on the father being alive on 9 September 2005.\n• Marriage does not take away a daughter's status as a coparcener.\n• Partitions, alienations and testamentary dispositions made before 20 December 2004 are saved.\n\nFor questions about a specific family property, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #WomenRights #PropertyLaw #Inheritance #AdvocateSetu",
+  "post_x": "Married daughters lose ancestral property rights? No. 🏡\n👧 Since 2005, daughters are coparceners by birth, like sons\n📅 SC (2020): applies even if father died before 9 Sep 2005\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n#KnowYourRights #DaughtersRights"
+}
