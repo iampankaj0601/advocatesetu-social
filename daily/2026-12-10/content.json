@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-10",
+  "theme": "Insurance claim rejected? Insurance Ombudsman, Insurance Ombudsman Rules 2017 (r.14: first write to insurer, complain if rejected/unsatisfied/no reply in one month, within 1 year; claims up to ₹50 lakh; no fee; online at cioins.co.in; r.17: award within 3 months of receiving all requirements, binding on insurer, comply within 30 days; not if same matter before court/consumer forum/arbitrator)",
+  "banner": {
+    "kicker": "Know your rights",
+    "headline": "Insurance claim rejected? Approach the Insurance Ombudsman, free of cost",
+    "highlight": "Insurance Ombudsman",
+    "hindi": "बीमा क्लेम रिजेक्ट? बीमा लोकपाल में मुफ़्त शिकायत करें।",
+    "points": [
+      "Write to your insurer first",
+      "File within 1 year, up to ₹50 lakh",
+      "No fee; award binds the insurer"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Imran",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "beard": true
+      },
+      "B": {
+        "name": "Sneha",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "brown",
+        "outfit": "#FFBE0B",
+        "earrings": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When your insurer rejects the claim and stops replying",
+    "hook_highlight": "rejects the claim",
+    "hook_hi": "बीमा क्लेम रिजेक्ट हो गया, अब क्या?",
+    "hook_emoji": "📄",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Imran, did your hospital bill claim finally come through?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🏥"
+      },
+      {
+        "who": "A",
+        "text": "Rejected! I wrote to the insurer over a month ago. No reply.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "😤"
+      },
+      {
+        "who": "B",
+        "text": "So is court the only option? Sounds slow and costly.",
+        "expr": "thinking",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "Wait, there's an Insurance Ombudsman. Let me check how it works.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "Write to insurer first; rejected or no reply in a month? Ombudsman",
+        "highlight": "a month",
+        "hi": "पहले कंपनी को लिखें, फिर लोकपाल"
+      },
+      {
+        "text": "Complain within 1 year; claims up to ₹50 lakh; no fee",
+        "highlight": "no fee",
+        "hi": "1 साल में शिकायत, ₹50 लाख तक, फ़ीस नहीं"
+      },
+      {
+        "text": "Award due in 3 months; insurer must comply within 30 days",
+        "highlight": "30 days",
+        "hi": "3 महीने में फ़ैसला, 30 दिन में पालन"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "One year, no fee. Noted!",
+      "emoji": "✅"
+    },
+    "cta": "Know your rights as a policyholder",
+    "cta_highlight": "policyholder",
+    "cta_hi": "पॉलिसीधारक के रूप में अपने हक़ जानें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Ritu",
+        "gender": "female",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF5400",
+        "earrings": true
+      },
+      "B": {
+        "name": "Manoj",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#00B4D8",
+        "glasses": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Bigger tyres on your car? Insurance claim can be rejected",
+    "title_highlight": "can be rejected",
+    "source": "Kerala HC · C.A. Mohammed Rafeek v. Insurance Ombudsman (2026)",
+    "hook_emoji": "🚗",
+    "script": [
+      {
+        "who": "A",
+        "say": "Manoj, I want to fit bigger tyres on my car. Did you know that could affect my insurance?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "Yes! The Kerala High Court just upheld an insurer's rejection of a car damage claim over oversized tyres.",
+        "react": "shocked",
+        "card": {
+          "text": "Kerala HC upheld claim rejection over oversized tyres",
+          "highlight": "oversized tyres"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "The tyres were bigger than the maker's specification. The court said that breaks section fifty-two of the Motor Vehicles Act.",
+        "react": "worried",
+        "card": {
+          "text": "Altering maker's specifications breaches MV Act section 52",
+          "highlight": "section 52"
+        }
+      },
+      {
+        "who": "A",
+        "say": "So the insurer didn't have to pay?",
+        "expr": "shocked",
+        "react": "thinking",
+        "emoji": "😮"
+      },
+      {
+        "who": "B",
+        "say": "Right. The court held the insurer was not liable. The Insurance Ombudsman had also refused relief.",
+        "react": "worried",
+        "card": {
+          "text": "Insurer not liable; Ombudsman had also denied relief",
+          "highlight": "not liable"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Good to know. I'll check the maker's specifications first!",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Check manufacturer specs before any modification",
+          "highlight": "manufacturer specs"
+        },
+        "emoji": "🛞"
+      },
+      {
+        "who": "A",
+        "say": "Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know the law before you modify",
+    "cta_highlight": "before you modify",
+    "speed": 1.06
+  },
+  "caption_instagram": "Insurance claim rejected and the insurer isn't replying? There's a free forum for that. 📄\n\n✍️ First write to your insurer. If it rejects your complaint, you're unhappy with the reply, or there's no reply within one month, you can approach the Insurance Ombudsman (Insurance Ombudsman Rules, 2017)\n📅 Complain within 1 year of the insurer's reply (or of the one month ending without one)\n💰 Covers complaints up to ₹50 lakh, and there's no fee\n💻 File by letter, email or online at cioins.co.in\n⚖️ The Ombudsman passes an award within 3 months of getting all requirements; it binds the insurer, who must comply within 30 days\n🚫 Not available if the same matter is already before a court, consumer forum or arbitrator\n\nबीमा क्लेम रिजेक्ट? बीमा लोकपाल में मुफ़्त शिकायत करें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #InsuranceOmbudsman #InsuranceClaim #HealthInsurance #ConsumerRights #Policyholder #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: Your insurer rejects the claim and stops replying. 📄\n\n1️⃣ Write to the insurer first; rejected or no reply in a month? Approach the Insurance Ombudsman\n2️⃣ Complain within 1 year, claims up to ₹50 lakh, no fee\n3️⃣ Award within 3 months; insurer must comply within 30 days\n\nबीमा क्लेम रिजेक्ट? बीमा लोकपाल में मुफ़्त शिकायत करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #InsuranceOmbudsman #InsuranceClaim #AdvocateSetu",
+  "caption_voice_reel": "Did you know bigger tyres on your car can cost you an insurance claim? 🔊\n\n1️⃣ Kerala High Court, C.A. Mohammed Rafeek v. Insurance Ombudsman (2026), upheld an insurer's rejection of a car damage claim where larger-than-specified tyres had been fitted\n2️⃣ Altering the manufacturer's specifications was held to breach section 52 of the Motor Vehicles Act and the policy conditions\n3️⃣ The court held the insurer was not liable; the Insurance Ombudsman had also denied relief\n\nगाड़ी में बदलाव से पहले कंपनी की स्पेसिफिकेशन देखें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#KeralaHighCourt #LegalNews #KnowYourRights #CarInsurance #MotorVehiclesAct #AdvocateSetu",
+  "caption_linkedin": "When an insurance claim is rejected, many policyholders assume the only route left is a long court case. The Insurance Ombudsman Rules, 2017 offer a free, quicker forum.\n\n• First make a written complaint to the insurer. If it is rejected, the reply is unsatisfactory, or there is no reply within one month, the policyholder can approach the Insurance Ombudsman.\n• The complaint must be filed within one year, for claims of up to ₹50 lakh, and no fee is charged. It can be filed online at cioins.co.in.\n• The Ombudsman is to pass an award within three months of receiving all requirements; the award binds the insurer, which must comply within 30 days.\n• The route is not available if the same matter is pending before, or decided by, a court, consumer forum or arbitrator.\n\nFor questions about a specific claim, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #Insurance #ConsumerRights #InsuranceOmbudsman #AdvocateSetu",
+  "post_x": "Insurance claim rejected? 📄\n✍️ Write to insurer first; no reply in 1 month → Insurance Ombudsman\n📅 Within 1 year, claims up to ₹50 lakh, no fee\n⚖️ Award binds insurer\n\nGeneral awareness, not legal advice.\nhttps://advocatesetu.com\n#KnowYourRights #InsuranceClaim"
+}
