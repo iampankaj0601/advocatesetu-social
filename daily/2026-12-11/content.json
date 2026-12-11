@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-11",
+  "theme": "Small business basics: delayed payments to micro & small suppliers, MSMED Act 2006 (buyer pays within agreed period, max 45 days from acceptance/deemed acceptance; late payment → compound interest with monthly rests at 3x RBI bank rate, despite any agreement; disputes to Micro and Small Enterprise Facilitation Council (MSEFC), decide within 90 days; MSME Samadhaan delayed-payment portal; Udyam registration free, Aadhaar-based, on udyamregistration.gov.in, beware fake sites; micro = investment up to ₹2.5 cr & turnover up to ₹10 cr from 1 Apr 2025)",
+  "banner": {
+    "kicker": "Small business rights",
+    "headline": "Small supplier? Buyers must pay you within 45 days under MSME law",
+    "highlight": "within 45 days",
+    "hindi": "छोटे सप्लायर? MSME कानून में 45 दिन में भुगतान ज़रूरी।",
+    "points": [
+      "Agreed time, max 45 days from acceptance",
+      "Late? Interest at 3x RBI bank rate",
+      "Udyam registration is free, Aadhaar-based"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Sandeep",
+        "skin": "light",
+        "hair": "bald",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "beard": true,
+        "glasses": true
+      },
+      "B": {
+        "name": "Nisha",
+        "skin": "deep",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "earrings": true,
+        "bindi": true
+      }
+    },
+    "kicker": "Nobody tells you",
+    "hook": "Nobody tells small suppliers about the 45-day payment rule",
+    "hook_highlight": "45-day payment rule",
+    "hook_hi": "छोटे सप्लायर, 45 दिन का पेमेंट नियम जानिए",
+    "hook_emoji": "🧾",
+    "hook_expr": "thinking",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Sandeep, did that big client pay for the print order yet?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🖨️"
+      },
+      {
+        "who": "A",
+        "text": "Three months now! They keep saying 'next week'. My cash is stuck.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "😤"
+      },
+      {
+        "who": "B",
+        "text": "Is your unit on Udyam? Micro and small suppliers have protection.",
+        "expr": "thinking",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "Registered last year, free of cost. Let me check the law!",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Buyer must pay micro or small supplier within agreed time, max 45 days",
+        "highlight": "45 days",
+        "hi": "ख़रीदार 45 दिन के अंदर भुगतान करे"
+      },
+      {
+        "text": "Paid late? Compound interest at three times the RBI bank rate",
+        "highlight": "three times",
+        "hi": "देरी पर बैंक रेट का तीन गुना ब्याज"
+      },
+      {
+        "text": "Still unpaid? Approach the MSE Facilitation Council via MSME Samadhaan",
+        "highlight": "MSME Samadhaan",
+        "hi": "MSME समाधान पोर्टल पर आवेदन करें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Invoices and delivery proofs, saved safely!",
+      "emoji": "✅"
+    },
+    "cta": "Know your rights before you supply",
+    "cta_highlight": "Know your rights",
+    "cta_hi": "सप्लाई से पहले अपने हक़ जानें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Kavita",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "curly",
+        "hair_color": "brown",
+        "outfit": "#06D6A0",
+        "earrings": true
+      },
+      "B": {
+        "name": "Arun",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#EF476F",
+        "glasses": true
+      }
+    },
+    "kicker": "Supreme Court order",
+    "title": "Digital arrest fraud: banks must release frozen money in 48 hours",
+    "title_highlight": "48 hours",
+    "source": "Supreme Court · In re: Victims of Digital Arrest (2026)",
+    "hook_emoji": "📵",
+    "script": [
+      {
+        "who": "A",
+        "say": "अरुण, सुप्रीम कोर्ट ने डिजिटल अरेस्ट फ्रॉड के रिफंड पर बैंकों से क्या कहा?",
+        "show": "Arun, Supreme Court ne digital arrest fraud refund par banks se kya kaha?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "पहले समझो, फ्रॉड का पैसा अक्सर बैंक में फ्रीज़ या लियन पर रखा जाता है।",
+        "show": "Pehle samjho, fraud ka paisa aksar bank mein freeze ya lien par rakha jaata hai.",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "अब कोर्ट ने कहा, रिफंड का ऑर्डर मिलने के अड़तालीस घंटे में बैंक पैसा रिलीज़ करे।",
+        "show": "Ab court ne kaha, refund order milne ke 48 ghante mein bank paisa release kare.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Refund order ke 48 ghante mein paisa release",
+          "highlight": "48 ghante"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "A",
+        "say": "और अगर बैंक देर करे तो?",
+        "show": "Aur agar bank der kare toh?",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "देरी सिर्फ़ खास वजह से हो सकती है, और वो वजह लिखकर बतानी होगी।",
+        "show": "Deri sirf khaas wajah se ho sakti hai, aur woh wajah likhkar batani hogi.",
+        "card": {
+          "text": "Deri? Wajah likhit mein batani hogi",
+          "highlight": "likhit mein"
+        }
+      },
+      {
+        "who": "B",
+        "say": "और फ्रॉड हो तो तुरंत उन्नीस सौ तीस पर कॉल करो, या साइबर क्राइम डॉट जीओवी डॉट इन पर शिकायत करो।",
+        "show": "Aur fraud ho toh turant 1930 par call karo, ya cybercrime.gov.in par complaint karo.",
+        "react": "happy",
+        "card": {
+          "text": "Fraud? Turant 1930 ya cybercrime.gov.in",
+          "highlight": "1930"
+        },
+        "emoji": "📞"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! डेली लीगल अवेयरनेस के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "show": "Badhiya! Daily legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf general awareness hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights against cyber fraud",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Small supplier waiting months for payment? The MSME law sets a 45-day limit. 🧾\n\n📅 A buyer must pay a micro or small supplier within the agreed period, and in any case within 45 days of accepting the goods or services (MSMED Act, 2006)\n💸 Paid late? The buyer owes compound interest (monthly rests) at three times the RBI bank rate, whatever the contract says\n🏛️ Dues still unpaid? A micro or small enterprise can approach the Micro and Small Enterprise Facilitation Council, online via the MSME Samadhaan portal\n🆓 Udyam registration is free and Aadhaar-based on udyamregistration.gov.in — beware of fake sites charging fees\n📊 Micro enterprise: investment up to ₹2.5 crore and turnover up to ₹10 crore (limits from 1 April 2025)\n\nछोटे सप्लायर? MSME कानून में 45 दिन में भुगतान ज़रूरी।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #MSME #SmallBusiness #Udyam #DelayedPayments #StartupIndia #AdvocateSetu #कानूनी_जागरूकता",
+  "caption_reel": "POV: Your client hasn't paid for 3 months and keeps saying \"next week\". 🧾\n\n1️⃣ Micro/small suppliers must be paid within the agreed time, max 45 days of acceptance\n2️⃣ Late payment attracts compound interest at 3x the RBI bank rate\n3️⃣ Still unpaid? Approach the MSE Facilitation Council via MSME Samadhaan\n\nछोटे सप्लायर, 45 दिन का पेमेंट नियम जानिए।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #MSME #SmallBusiness #AdvocateSetu",
+  "caption_voice_reel": "Supreme Court ne digital arrest fraud refund par banks se kya kaha? 🔊\n\n1️⃣ Supreme Court, In re: Victims of Digital Arrest (suo motu case, order reported 30 Nov 2026): banks must comply with orders to refund amounts frozen or marked as lien in cyber fraud cases within 48 hours of the order being communicated\n2️⃣ A bank can defer release only for specific reasons recorded in writing and communicated\n3️⃣ The Court also asked the RBI to consider safeguards such as identifying suspicious transactions and velocity checks\n4️⃣ Cyber fraud? Call 1930 or report at cybercrime.gov.in right away\n\nसाइबर फ्रॉड हो तो तुरंत 1930 पर कॉल करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #DigitalArrest #CyberFraud #CyberSafety #AdvocateSetu",
+  "caption_linkedin": "Delayed payments are one of the biggest cash-flow problems for small businesses. The Micro, Small and Medium Enterprises Development Act, 2006 gives micro and small suppliers specific protection.\n\n• A buyer must pay a micro or small supplier within the agreed period, and in any case within 45 days of acceptance (or deemed acceptance) of the goods or services.\n• If payment is late, the buyer is liable to pay compound interest with monthly rests at three times the bank rate notified by the RBI, notwithstanding any agreement.\n• Disputes can be referred to the Micro and Small Enterprise Facilitation Council; applications can be filed online through the MSME Samadhaan portal.\n• Udyam registration is free, paperless and Aadhaar-based on the government portal udyamregistration.gov.in. From 1 April 2025, a micro enterprise has investment up to ₹2.5 crore and turnover up to ₹10 crore.\n\nFor questions about a specific contract or dispute, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #MSME #SmallBusiness #Startups #AdvocateSetu",
+  "post_x": "Small supplier, payment stuck? 🧾\n📅 Buyer must pay micro/small suppliers within 45 days of acceptance\n💸 Late = compound interest at 3x RBI bank rate\n🏛️ Then: MSE Facilitation Council\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#MSME #KnowYourRights"
+}
