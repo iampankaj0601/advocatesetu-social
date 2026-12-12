@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-12",
+  "theme": "Consumer rights: restaurant & hotel service charge is voluntary (CCPA Guidelines 4 Jul 2022: no service charge added automatically/by default, not under any other name, can't force or refuse entry/service, no GST on service charge added to food bill; upheld by Delhi HC, National Restaurant Association v. Union of India, 28 Mar 2025, tips voluntary; remedies: ask to remove, National Consumer Helpline 1915 / NCH app, Consumer Commission online via e-Jagriti, District Collector / CCPA com-ccpa@nic.in)",
+  "banner": {
+    "kicker": "Consumer rights",
+    "headline": "Restaurant service charge is voluntary, not compulsory. Know the rules",
+    "highlight": "is voluntary",
+    "hindi": "सर्विस चार्ज देना आपकी मर्ज़ी है, ज़रूरी नहीं।",
+    "points": [
+      "Can't be added to bill by default",
+      "No refusing entry for not paying it",
+      "Complain on 1915 or NCH app"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Meera",
+        "skin": "tan",
+        "hair": "long",
+        "hair_color": "auburn",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "Jatin",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#FFBE0B",
+        "beard": true,
+        "collar": "none"
+      }
+    },
+    "kicker": "POV",
+    "hook": "When the restaurant bill quietly adds a 'service charge'",
+    "hook_highlight": "service charge",
+    "hook_hi": "बिल में 'सर्विस चार्ज' जुड़ा है? नियम जानिए",
+    "hook_emoji": "🧾",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Great dinner! Wait, why is there a 10% service charge on the bill?",
+        "expr": "shocked",
+        "react": "thinking",
+        "emoji": "🧾"
+      },
+      {
+        "who": "A",
+        "text": "The waiter says it's compulsory. Is that even allowed?",
+        "expr": "worried",
+        "react": "worried",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Service was nice, but I'd rather tip what I choose.",
+        "expr": "thinking",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "Let's check the rules before we pay.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "Service charge can't be added to your bill by default",
+        "highlight": "by default",
+        "hi": "सर्विस चार्ज अपने-आप नहीं जुड़ सकता"
+      },
+      {
+        "text": "Delhi High Court (2025) upheld these CCPA rules; tips stay voluntary",
+        "highlight": "voluntary",
+        "hi": "हाई कोर्ट: टिप देना आपकी मर्ज़ी"
+      },
+      {
+        "text": "Charged anyway? Ask them to remove it, or call helpline 1915",
+        "highlight": "1915",
+        "hi": "हटवाएँ या 1915 पर शिकायत करें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Charge removed, and we tipped the staff ourselves!",
+      "emoji": "😊"
+    },
+    "cta": "Know your rights before you pay",
+    "cta_highlight": "Know your rights",
+    "cta_hi": "भुगतान से पहले अपने हक़ जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Shankar",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#118AB2",
+        "glasses": true,
+        "beard": true
+      },
+      "B": {
+        "name": "Pooja",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true,
+        "bindi": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Bank retirees: Supreme Court orders pension update on RBI lines",
+    "title_highlight": "pension update",
+    "source": "Supreme Court · M.C. Singla v. Union of India (2026)",
+    "hook_emoji": "🏦",
+    "script": [
+      {
+        "who": "A",
+        "say": "पूजा, सुना है सुप्रीम कोर्ट ने बैंक पेंशनर्स के बारे में कुछ बड़ा कहा है?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "हाँ चाचा जी, एम सी सिंगला केस में फ़ैसला आया है।",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "जो बैंक उन्नीस सौ तिरानवे में आई बी ए के मेंबर थे, उन्हें पेंशन आर बी आई की तरह अपडेट करनी होगी।",
+        "show": "जो बैंक 1993 में IBA के मेंबर थे, उन्हें पेंशन RBI की तरह अपडेट करनी होगी।",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "1993 के IBA मेंबर बैंक: पेंशन RBI की तरह अपडेट",
+          "highlight": "RBI की तरह"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "A",
+        "say": "पर बैंक कहते थे कि इसके नियम ही नहीं बने।",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, उन्नीस सौ तिरानवे का समझौता बैंकों पर लागू है, नियम न बनाने से हक़ कम नहीं होता।",
+        "show": "कोर्ट ने कहा, 1993 का समझौता बैंकों पर लागू है, नियम न बनाने से हक़ कम नहीं होता।",
+        "card": {
+          "text": "1993 का समझौता बैंकों पर लागू",
+          "highlight": "लागू"
+        }
+      },
+      {
+        "who": "B",
+        "say": "बैंकों को यह प्रक्रिया तीन महीने में पूरी करनी है।",
+        "react": "happy",
+        "card": {
+          "text": "बैंक तीन महीने में प्रक्रिया पूरी करें",
+          "highlight": "तीन महीने"
+        },
+        "emoji": "📅"
+      },
+      {
+        "who": "A",
+        "say": "बढ़िया! रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "show": "बढ़िया! रोज़ कानूनी जानकारी के लिए AdvocateSetu को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a pensioner",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Restaurant bill has a 'service charge'? You don't have to pay it. 🧾\n\n🚫 No hotel or restaurant can add service charge to your bill automatically or by default, or collect it under any other name (CCPA Guidelines, 4 July 2022)\n🙅 You can't be forced to pay it, and entry or service can't be refused if you don't\n💸 Service charge can't be added to the food bill with GST charged on the total\n⚖️ The Delhi High Court upheld these guidelines in March 2025: tips are voluntary, at the customer's choice\n📞 Charged anyway? Ask the restaurant to remove it, call the National Consumer Helpline 1915 (or use the NCH app), file with the Consumer Commission on e-Jagriti, or complain to the District Collector / CCPA (com-ccpa@nic.in)\n\nसर्विस चार्ज देना आपकी मर्ज़ी है, ज़रूरी नहीं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #ServiceCharge #RestaurantBill #JagoGrahakJago #ConsumerAwareness #AdvocateSetu",
+  "caption_reel": "POV: The restaurant bill quietly adds a 'service charge' and the waiter says it's compulsory. 🧾\n\n1️⃣ Service charge can't be added automatically or by default (CCPA Guidelines 2022)\n2️⃣ Delhi High Court upheld the rules in 2025, tips are voluntary\n3️⃣ Charged anyway? Ask to remove it or call helpline 1915\n\nसर्विस चार्ज देना आपकी मर्ज़ी है, ज़रूरी नहीं।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #ServiceCharge #AdvocateSetu",
+  "caption_voice_reel": "सुप्रीम कोर्ट ने बैंक पेंशनर्स के बारे में क्या कहा? 🔊\n\n1️⃣ Supreme Court, M.C. Singla v. Union of India (judgment of 11 Dec 2026): banks that were Indian Banks' Association (IBA) members in 1993 must update eligible retirees' pensions on the lines of the RBI pension updation formula\n2️⃣ The Court held the 1993 Bipartite Settlement binds those banks; failing to frame rules can't dilute it\n3️⃣ Banks must complete the required process within three months; for the appellant PNB retirees, revised pension and arrears are payable from 1 March 2019\n4️⃣ The Court clarified this flows from the specific settlement, not an automatic right of every pension scheme to mirror another\n\nबैंक पेंशनर्स: अपने अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #BankPensioners #Pension #SeniorCitizens #AdvocateSetu",
+  "caption_linkedin": "Is a restaurant service charge compulsory? Under the Central Consumer Protection Authority's guidelines of 4 July 2022, it is not.\n\n• No hotel or restaurant may add a service charge to the bill automatically or by default, or collect it under any other name.\n• Consumers must be told that service charge is voluntary and at their discretion; entry or service cannot be refused for not paying it.\n• Service charge cannot be added to the food bill with GST levied on the total.\n• In March 2025, the Delhi High Court (National Restaurant Association v. Union of India) upheld these guidelines, holding that tips are voluntary and cannot be added to bills by default.\n• Remedies: ask the establishment to remove the charge, call the National Consumer Helpline 1915 or use the NCH app, file a complaint with the Consumer Commission on e-Jagriti, or approach the District Collector / CCPA (com-ccpa@nic.in).\n\nFor questions about a specific consumer dispute, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #LegalAwareness #ServiceCharge #IndianLaw #AdvocateSetu",
+  "post_x": "Restaurant added a 'service charge'? 🧾\n🚫 Can't be added by default (CCPA 2022)\n⚖️ Delhi HC upheld it: tips are voluntary\n📞 Charged anyway? Ask to remove it or call 1915\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #KnowYourRights"
+}
