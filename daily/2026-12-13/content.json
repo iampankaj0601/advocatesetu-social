@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-13",
+  "theme": "Lost or stolen phone? Block it on Sanchar Saathi / CEIR (file police complaint and keep copy; get duplicate SIM first for OTP; ID proof, invoice optional; block on sancharsaathi.gov.in, CEIR or Sanchar Saathi app; keep Request ID; blocked on Indian networks within 24 hours; if used, traceability report shared with police; unblock with Request ID after recovery; TAFCOP check connections in your name; money lost → 1930 / cybercrime.gov.in)",
+  "banner": {
+    "kicker": "Know your rights",
+    "headline": "Lost your phone? Block it on Sanchar Saathi before anyone misuses it",
+    "highlight": "Block it",
+    "hindi": "फ़ोन खो गया? संचार साथी पर तुरंत ब्लॉक करें।",
+    "points": [
+      "File a police complaint, keep a copy",
+      "Get a duplicate SIM for the OTP",
+      "Block on sancharsaathi.gov.in, save Request ID"
+    ],
+    "cta": "Learn more on AdvocateSetu"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Arjun",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "collar": "none"
+      },
+      "B": {
+        "name": "Nisha",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#EF476F",
+        "glasses": true,
+        "earrings": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When your phone vanishes on a crowded train",
+    "hook_highlight": "phone vanishes",
+    "hook_hi": "फ़ोन चोरी हो गया? घबराइए मत",
+    "hook_emoji": "📱",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Nisha, my phone is gone! All my apps and photos are on it.",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😱"
+      },
+      {
+        "who": "B",
+        "text": "Did you lock your SIM and accounts yet?",
+        "expr": "thinking",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "Not yet. Can I stop someone from using the phone itself?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "I read there's a government portal for this. Let's check.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what to do",
+    "facts": [
+      {
+        "text": "File a police complaint and get a duplicate SIM for OTP",
+        "highlight": "police complaint",
+        "hi": "पुलिस शिकायत करें, डुप्लिकेट सिम लें"
+      },
+      {
+        "text": "Block it on sancharsaathi.gov.in; done within 24 hours",
+        "highlight": "24 hours",
+        "hi": "संचार साथी पर 24 घंटे में ब्लॉक"
+      },
+      {
+        "text": "Save the Request ID to unblock it once recovered",
+        "highlight": "Request ID",
+        "hi": "रिक्वेस्ट ID संभालकर रखें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Complaint filed and phone blocked. Phew!",
+      "emoji": "😮‍💨"
+    },
+    "cta": "Act fast when your phone goes missing",
+    "cta_highlight": "Act fast",
+    "cta_hi": "फ़ोन खोने पर तुरंत कदम उठाएँ"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Farida",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FFD166",
+        "earrings": true
+      },
+      "B": {
+        "name": "Harish",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#3A86FF",
+        "glasses": true,
+        "beard": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Tax refund interest delayed for years? Supreme Court says courts can compensate",
+    "title_highlight": "can compensate",
+    "source": "Supreme Court · Union of India v. Kanhaiya Lal (2026)",
+    "hook_emoji": "💰",
+    "script": [
+      {
+        "who": "A",
+        "say": "Harish, did you know the Supreme Court just spoke about delayed income tax refunds?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "Yes! The case is Union of India versus Kanhaiya Lal, decided on December fourth, twenty twenty-six.",
+        "show": "Yes! The case is Union of India v. Kanhaiya Lal, decided on 4 December 2026.",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "Normally, a taxpayer cannot claim interest on the interest payable on a refund.",
+        "card": {
+          "text": "Normally, no interest on refund interest",
+          "highlight": "Normally"
+        }
+      },
+      {
+        "who": "A",
+        "say": "So if the department pays late, there is nothing extra?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "Not always. The Court said that when refund interest is withheld for an unreasonably long time, courts can compensate the taxpayer.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Inordinate delay? Courts can award compensation",
+          "highlight": "compensation"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "In this case, the interest was held back for almost two decades, so the compound interest awarded was upheld.",
+        "card": {
+          "text": "Nearly 20-year delay: compound interest upheld",
+          "highlight": "compound interest"
+        },
+        "emoji": "📅"
+      },
+      {
+        "who": "A",
+        "say": "Good to know! Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a taxpayer",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Phone lost or stolen? Block it before anyone misuses it. 📱\n\n👮 File a police complaint about the loss or theft and keep a copy\n📶 Get a duplicate SIM for your number from your telecom operator (the OTP comes on it)\n🪪 Keep an ID proof ready; the purchase invoice is optional\n🚫 Block the handset on sancharsaathi.gov.in (CEIR) or the Sanchar Saathi app; the site says it's blocked on Indian networks within 24 hours\n🔎 If someone uses it, a traceability report goes to the police handling your case\n🔑 Save your Request ID: you need it to check status and to unblock the phone once recovered\n💸 Money taken from your accounts? Call 1930 or report on cybercrime.gov.in\n\nफ़ोन खो गया? संचार साथी पर तुरंत ब्लॉक करें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #SancharSaathi #LostPhone #StolenPhone #CEIR #CyberSafety #DigitalIndia #AdvocateSetu",
+  "caption_reel": "POV: Your phone vanishes on a crowded train. 📱\n\n1️⃣ File a police complaint and get a duplicate SIM for the OTP\n2️⃣ Block it on sancharsaathi.gov.in (CEIR), done within 24 hours\n3️⃣ Save the Request ID to unblock it once recovered\n\nफ़ोन चोरी हो गया? घबराइए मत, तुरंत ब्लॉक करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #SancharSaathi #LostPhone #AdvocateSetu",
+  "caption_voice_reel": "Did you know the Supreme Court just spoke about delayed income tax refunds? 🔊\n\n1️⃣ Supreme Court, Union of India v. Kanhaiya Lal (judgment of 4 December 2026)\n2️⃣ Normally, a taxpayer cannot claim interest on the statutory interest payable on a refund\n3️⃣ But where refund interest is withheld for an unreasonably long time, courts can compensate the taxpayer, for example through compound interest or a fixed sum\n4️⃣ Here the interest was held back for almost two decades, so the Court dismissed the Revenue's appeal and upheld the compound interest awarded\n\nटैक्स रिफंड में बरसों की देरी? सुप्रीम कोर्ट ने कहा, अदालतें मुआवज़ा दिला सकती हैं।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #IncomeTax #TaxRefund #Taxpayers #AdvocateSetu",
+  "caption_linkedin": "Lost or stolen mobile phone? Blocking the handset quickly helps prevent misuse. The Department of Telecommunications' Sanchar Saathi portal (CEIR) sets out the process:\n\n• File a police complaint about the loss or theft and keep a copy.\n• Obtain a duplicate SIM for the lost number from your telecom operator, since the OTP is sent to it.\n• Keep an ID proof ready; the purchase invoice is optional.\n• Submit the blocking request on sancharsaathi.gov.in or the Sanchar Saathi app. The portal states the handset is blocked on Indian networks within 24 hours.\n• If the blocked phone is used, a traceability report is generated and shared with the police station handling the case.\n• Keep the Request ID: it is needed to check status and to unblock the handset after recovery.\n• If money has been taken from your accounts, call the cyber crime helpline 1930 or report on cybercrime.gov.in.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#SancharSaathi #CyberSafety #DigitalIndia #LegalAwareness #AdvocateSetu",
+  "post_x": "Phone lost or stolen? 📱\n👮 File a police complaint\n📶 Get a duplicate SIM (for OTP)\n🚫 Block it on sancharsaathi.gov.in, done within 24 hrs\n🔑 Save the Request ID to unblock later\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#SancharSaathi #KnowYourRights"
+}
