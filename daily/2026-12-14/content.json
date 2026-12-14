@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-14",
+  "theme": "New RBI digital banking fraud rules from 1 Jan 2027 (Commercial Banks (Responsible Business Conduct) Third Amendment Directions 2026, issued 24 Jun 2026: report to bank and 1930 / cybercrime.gov.in within 5 calendar days; third-party breach reported within 5 days → zero liability; bank negligence → zero liability whenever reported; small-value fraud up to ₹50,000 with customer negligence → 85% of net loss capped ₹25,000, once in a lifetime, for frauds in 2027; bank must establish customer liability; complaints resolved in 45 days domestic / 60 cross-border; never share OTP/PIN)",
+  "banner": {
+    "kicker": "New RBI rule",
+    "headline": "Online bank fraud from 1 January 2027? Report within 5 days",
+    "highlight": "within 5 days",
+    "hindi": "ऑनलाइन बैंक फ्रॉड? 5 दिन के अंदर बैंक और 1930 को बताएँ।",
+    "points": [
+      "Tell your bank and 1930 within 5 days",
+      "Bank's lapse? Your liability is zero",
+      "Small frauds: up to ₹25,000 back"
+    ],
+    "cta": "Know your rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Pooja",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true
+      },
+      "B": {
+        "name": "Vikram",
+        "skin": "light",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#3A86FF",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When a strange debit SMS pops up at midnight",
+    "hook_highlight": "debit SMS",
+    "hook_hi": "रात को अनजान डेबिट का SMS? देर मत कीजिए",
+    "hook_emoji": "💸",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Vikram bhaiya, ₹18,000 just left my account. I didn't pay anyone!",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😱"
+      },
+      {
+        "who": "B",
+        "text": "Did you share an OTP or click a link?",
+        "expr": "thinking",
+        "react": "worried"
+      },
+      {
+        "who": "A",
+        "text": "I don't think so. Should I wait till morning to tell the bank?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "No waiting! RBI has new rules on this. Let's read them.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "📲"
+      }
+    ],
+    "reveal": "Here's what RBI says",
+    "facts": [
+      {
+        "text": "From 1 Jan 2027, report to your bank and 1930 within 5 days",
+        "highlight": "within 5 days",
+        "hi": "5 दिन के अंदर बैंक और 1930 को बताएँ"
+      },
+      {
+        "text": "Fraud due to the bank's lapse? Your liability is zero",
+        "highlight": "zero",
+        "hi": "बैंक की चूक से फ्रॉड? आपकी ज़िम्मेदारी शून्य"
+      },
+      {
+        "text": "Lost up to ₹50,000? Get 85% back, max ₹25,000, once",
+        "highlight": "₹25,000",
+        "hi": "₹50,000 तक के नुकसान पर 85%, अधिकतम ₹25,000"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Bank told, 1930 called. Reported right away!",
+      "emoji": "✅"
+    },
+    "cta": "Report bank fraud fast, never share OTPs",
+    "cta_highlight": "Report bank fraud fast",
+    "cta_hi": "फ्रॉड हो तो तुरंत रिपोर्ट करें, OTP कभी न बताएँ"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Shabnam",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "bun",
+        "hair_color": "auburn",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "Gurpreet",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "beard": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Maintenance ke liye shaadi ka strict proof zaroori nahi",
+    "title_highlight": "strict proof",
+    "source": "Allahabad High Court (Lucknow Bench) · s.125 CrPC revision (2026)",
+    "hook_emoji": "⚖️",
+    "script": [
+      {
+        "who": "A",
+        "say": "गुरप्रीत, क्या हाई कोर्ट ने मेंटेनेंस और शादी के सबूत पर कुछ कहा है?",
+        "show": "Gurpreet, kya High Court ne maintenance aur shaadi ke saboot par kuch kaha hai?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "हाँ! इलाहाबाद हाई कोर्ट की लखनऊ बेंच ने, ग्यारह दिसंबर को।",
+        "show": "Haan! Allahabad High Court ki Lucknow bench ne, 11 December ko.",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, सेक्शन एक सौ पच्चीस में मेंटेनेंस माँगने के लिए शादी का सख़्त सबूत ज़रूरी नहीं।",
+        "show": "Court ne kaha, Section 125 mein maintenance maangne ke liye shaadi ka strict proof zaroori nahi.",
+        "card": {
+          "text": "Maintenance ke liye shaadi ka strict proof zaroori nahi",
+          "highlight": "strict proof"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो कोर्ट कैसे देखेगा कि शादी हुई थी?",
+        "show": "Toh court kaise dekhega ki shaadi hui thi?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "अगर दोनों लंबे समय तक पति-पत्नी की तरह साथ रहे, तो शादी का अनुमान लगाया जा सकता है। दूसरा पक्ष इसे गलत साबित कर सकता है।",
+        "show": "Agar dono lambe samay tak pati-patni ki tarah saath rahe, toh shaadi ka anumaan lag sakta hai. Doosra paksh ise galat saabit kar sakta hai.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Lambe samay tak saath rahe? Shaadi ka anumaan ho sakta hai",
+          "highlight": "anumaan"
+        },
+        "emoji": "🏠"
+      },
+      {
+        "who": "B",
+        "say": "इस केस में राशन कार्ड और बच्चों के स्कूल रिकॉर्ड जैसे कागज़ काम आए।",
+        "show": "Is case mein ration card aur bachchon ke school records jaise kaagaz kaam aaye.",
+        "card": {
+          "text": "Ration card, school records jaise documents bane saboot",
+          "highlight": "school records"
+        },
+        "emoji": "📄"
+      },
+      {
+        "who": "A",
+        "say": "रोज़ लीगल अवेयरनेस के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, लीगल एडवाइस नहीं।",
+        "show": "Roz legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf jaankari hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights in family matters",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Money vanished from your account online? Every day counts. 💸\n\nRBI's new rules for commercial banks apply to electronic banking transactions from 1 January 2027:\n\n⏱️ Report the fraud to your bank AND to 1930 / cybercrime.gov.in within 5 calendar days\n🛡️ Fraud caused by the bank's own lapse: zero customer liability, whenever reported\n🔗 Fraud through a third-party breach (app, gateway, telecom), reported within 5 days: zero liability\n💰 Small frauds up to ₹50,000, even if you were careless: 85% of the net loss back, capped at ₹25,000, once in a lifetime (for frauds during 2027)\n📋 The bank must establish your liability and resolve domestic complaints within 45 days\n🔐 Never share your OTP, PIN or password with anyone\n\nऑनलाइन बैंक फ्रॉड? 5 दिन के अंदर बैंक और 1930 को बताएँ।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #RBI #BankFraud #CyberFraud #DigitalPayments #UPI #ConsumerRights #AdvocateSetu",
+  "caption_reel": "POV: A strange debit SMS pops up at midnight. 💸\n\n1️⃣ From 1 Jan 2027, report to your bank and 1930 within 5 days\n2️⃣ Fraud due to the bank's lapse? Your liability is zero\n3️⃣ Lost up to ₹50,000? 85% back, max ₹25,000, once in a lifetime\n\nफ्रॉड हो तो तुरंत रिपोर्ट करें, OTP कभी न बताएँ।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #RBI #BankFraud #AdvocateSetu",
+  "caption_voice_reel": "High Court ne kaha: maintenance ke liye shaadi ka strict proof zaroori nahi! 🔊\n\n1️⃣ Allahabad High Court, Lucknow Bench (order of 11 December 2026), in a revision against a family court maintenance order under Section 125 CrPC\n2️⃣ A woman need not give strict proof of marriage to claim maintenance\n3️⃣ If the couple lived together as husband and wife for a long time, a presumption of marriage can be drawn; the other side can rebut it\n4️⃣ Here, a family register, ration card and the children's school records supported her claim, and the family court's order was upheld\n\nमेंटेनेंस के लिए शादी का सख़्त सबूत ज़रूरी नहीं: हाई कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #Maintenance #WomensRights #FamilyLaw #AdvocateSetu",
+  "caption_linkedin": "RBI's revised framework on customer liability in fraudulent electronic banking transactions takes effect on 1 January 2027 for commercial banks (Commercial Banks – Responsible Business Conduct – Third Amendment Directions, 2026, issued 24 June 2026). Key points for customers:\n\n• Report a fraudulent transaction to your bank and to the National Cyber Crime Reporting Portal (cybercrime.gov.in) or helpline 1930 within five calendar days.\n• Where the fraud results from the bank's negligence or deficiency, the customer's liability is zero, regardless of when it is reported.\n• Where it results from a third-party breach and is reported within five calendar days, the customer's liability is zero.\n• A new compensation scheme for small-value frauds involving customer negligence: for losses up to ₹50,000, 85% of the net loss, capped at ₹25,000, available once in a lifetime, for frauds during the first year.\n• Banks must establish customer liability and resolve domestic fraud complaints within 45 calendar days (60 for cross-border).\n\nThe simplest protection remains unchanged: never share an OTP, PIN or password, and report immediately.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#RBI #DigitalBanking #CyberFraud #ConsumerRights #LegalAwareness #AdvocateSetu",
+  "post_x": "Online bank fraud? New RBI rules from 1 Jan 2027 💸\n⏱️ Report to bank + 1930 within 5 days\n🛡️ Bank's lapse = zero liability\n💰 Small frauds: 85% back, max ₹25,000, once\n🔐 Never share OTPs\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#RBI #KnowYourRights"
+}
