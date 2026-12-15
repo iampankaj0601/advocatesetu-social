@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "theme": "Up to 4 nominees in bank accounts (Banking Laws (Amendment) Act 2025, nomination provisions ss.10–13 in force 1 Nov 2025 by S.O. 4789(E) of 22 Oct 2025: up to four nominees for deposit accounts, safe custody articles and lockers; deposits: simultaneous (shares/percentages totalling 100%) or successive; lockers & safe custody: successive only; successive nominee operative only on death of the one ranked above)",
+  "banner": {
+    "kicker": "Banking rule",
+    "headline": "Your bank account can now have up to 4 nominees",
+    "highlight": "up to 4 nominees",
+    "hindi": "अब बैंक खाते में 4 नॉमिनी तक जोड़ सकते हैं।",
+    "points": [
+      "In force from 1 November 2025",
+      "Deposits: fix shares or name in order",
+      "Lockers: nominees in order only"
+    ],
+    "cta": "Update your nomination"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Kavya",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "earrings": true
+      },
+      "B": {
+        "name": "Harish",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#7B2CBF",
+        "glasses": true
+      }
+    },
+    "kicker": "Did you know?",
+    "hook": "Nobody tells you a bank account can have 4 nominees",
+    "hook_highlight": "4 nominees",
+    "hook_hi": "बैंक खाते में अब 4 नॉमिनी तक हो सकते हैं",
+    "hook_emoji": "🏦",
+    "hook_expr": "thinking",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Papa, your FD form has just one nominee. Who did you write?",
+        "expr": "thinking",
+        "react": "neutral"
+      },
+      {
+        "who": "B",
+        "text": "Your mother. But I want you and your brother included too.",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "A",
+        "text": "Can one bank account even have more than one nominee?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Let's read the new banking rules before we visit the branch.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "📄"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "From 1 Nov 2025, bank deposits can have up to 4 nominees",
+        "highlight": "up to 4 nominees",
+        "hi": "1 नवंबर 2025 से बैंक जमा में 4 नॉमिनी तक"
+      },
+      {
+        "text": "Fix each nominee's share, totalling 100%, or name them in order",
+        "highlight": "100%",
+        "hi": "हर नॉमिनी का हिस्सा तय करें (कुल 100%) या क्रम से नाम दें"
+      },
+      {
+        "text": "Lockers and safe custody: nominees only in order",
+        "highlight": "only in order",
+        "hi": "लॉकर और सेफ कस्टडी: नॉमिनी सिर्फ़ क्रम से"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Nomination updated for the whole family!",
+      "emoji": "✅"
+    },
+    "cta": "Check your bank nominees today",
+    "cta_highlight": "bank nominees",
+    "cta_hi": "आज ही अपने बैंक नॉमिनी चेक करें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Lakshmi",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#E63946",
+        "glasses": true,
+        "bindi": true
+      },
+      "B": {
+        "name": "Arjun",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FFBE0B"
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "सीनियर सिटीज़न हेल्थ प्रीमियम: साल में 10% तक",
+    "title_highlight": "10% तक",
+    "source": "Bombay High Court · Universal Sompo v. K. Narsimhan Rao (2026)",
+    "hook_emoji": "🏥",
+    "script": [
+      {
+        "who": "A",
+        "say": "अर्जुन, मेरा हेल्थ बीमा प्रीमियम बहुत बढ़ गया। क्या कोई सीमा है?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "हाँ! बॉम्बे हाई कोर्ट का ताज़ा फ़ैसला सुनो।",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "इरडाई के नियम से, साठ साल से ऊपर वालों की इंडेम्निटी हेल्थ पॉलिसी का प्रीमियम, बिना इरडाई से सलाह लिए, साल में दस प्रतिशत से ज़्यादा नहीं बढ़ सकता।",
+        "card": {
+          "text": "60+ की हेल्थ पॉलिसी: प्रीमियम साल में 10% से ज़्यादा नहीं",
+          "highlight": "10%"
+        }
+      },
+      {
+        "who": "A",
+        "say": "उस केस में क्या हुआ था?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "कंपनी ने एक बुज़ुर्ग का प्रीमियम पचहत्तर प्रतिशत बढ़ाया। कोर्ट ने ज़्यादा रकम नौ प्रतिशत ब्याज के साथ लौटाने को कहा।",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "75% बढ़ोतरी: ज़्यादा रकम 9% ब्याज के साथ वापस",
+          "highlight": "9% ब्याज"
+        },
+        "emoji": "💰"
+      },
+      {
+        "who": "B",
+        "say": "और कंपनी पर एक लाख रुपये की कॉस्ट भी लगाई।",
+        "card": {
+          "text": "बीमा कंपनी पर ₹1 लाख की कॉस्ट",
+          "highlight": "₹1 लाख"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "A",
+        "say": "बहुत काम की बात! रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a policyholder",
+    "cta_highlight": "Know your rights",
+    "speed": 1.05
+  },
+  "caption_instagram": "Your bank account can now have up to 4 nominees. Have you updated yours? 🏦\n\nUnder the Banking Laws (Amendment) Act, 2025, new nomination rules apply from 1 November 2025:\n\n👨‍👩‍👧‍👦 Name up to four nominees for a bank deposit account\n📊 Simultaneous nomination: give each nominee a share or percentage, totalling 100%\n🔢 Successive nomination: name them in order; the next one comes in only if the one above has died\n🔐 Lockers and safe custody articles: up to four nominees, but only in order (successive)\n📝 Ask your bank for its nomination form to add or change nominees\n\nअब बैंक खाते में 4 नॉमिनी तक जोड़ सकते हैं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #BankNominee #Nomination #Banking #FinancialPlanning #BankLocker #FamilyFirst #AdvocateSetu",
+  "caption_reel": "POV: You find out your FD has just one nominee. 🏦\n\n1️⃣ From 1 Nov 2025, bank deposits can have up to 4 nominees\n2️⃣ Fix each nominee's share (total 100%) or name them in order\n3️⃣ Lockers & safe custody: nominees only in order\n\nआज ही अपने बैंक नॉमिनी चेक करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #BankNominee #Banking #AdvocateSetu",
+  "caption_voice_reel": "सीनियर सिटीज़न का हेल्थ प्रीमियम साल में 10% से ज़्यादा नहीं बढ़ सकता? 🔊\n\n1️⃣ Bombay High Court, Universal Sompo General Insurance v. K. Narsimhan Rao (judgment of 27 November 2026), dismissed the insurer's challenge to an Insurance Ombudsman refund order\n2️⃣ IRDAI's circular of 30 January 2025: for senior citizens (60+), premiums of individual indemnity health policies can't be raised by more than 10% a year without prior consultation with IRDAI\n3️⃣ The insurer had raised the renewal premium by 75%; it must refund the excess with 9% annual interest and pay ₹1 lakh in costs\n4️⃣ IRDAI to circulate the judgment to insurers; RBI to issue an advisory to banks that sell health insurance\n\nसीनियर सिटीज़न: हेल्थ प्रीमियम की 10% सीमा जानिए।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #HealthInsurance #SeniorCitizens #IRDAI #AdvocateSetu",
+  "caption_linkedin": "Bank nomination has changed. Under the Banking Laws (Amendment) Act, 2025, the nomination provisions came into force on 1 November 2025 (Notification S.O. 4789(E) dated 22 October 2025). Key points for depositors and families:\n\n• A depositor can name up to four nominees for a deposit account, and up to four for safe custody articles and lockers.\n• For deposit accounts, nomination may be simultaneous (each nominee gets a specified share or percentage, totalling 100%) or successive (nominees in order of priority).\n• For safe custody articles and safety lockers, only successive nomination is permitted.\n• In a successive nomination, the next nominee becomes operative only on the death of the nominee placed above.\n\nA quick review of the nominations on savings accounts, fixed deposits and lockers can spare families avoidable difficulty later.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#Banking #Nomination #FinancialPlanning #LegalAwareness #AdvocateSetu",
+  "post_x": "Your bank account can now have up to 4 nominees 🏦\n📊 Deposits: fix shares (total 100%) or name in order\n🔐 Lockers: nominees in order only\n📅 In force from 1 Nov 2025\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#Banking #KnowYourRights"
+}
