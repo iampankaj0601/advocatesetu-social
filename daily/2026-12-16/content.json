@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-16",
+  "theme": "Dark patterns in online shopping, consumer rights (CCPA Guidelines for Prevention and Regulation of Dark Patterns 2023, issued 30 Nov 2023 under s.18 Consumer Protection Act 2019: 13 specified dark patterns incl. false urgency, basket sneaking, confirm shaming, forced action, subscription trap, interface interference, bait and switch, drip pricing, disguised ads, nagging, trick wording, SaaS billing, rogue malwares; apply to platforms, advertisers and sellers; 'No person, including any platform, shall engage in any dark pattern practice'; CCPA advisory 5 Jun 2025: e-commerce self-audit within 3 months; complain on National Consumer Helpline 1915 / NCH app, e-Jagriti)",
+  "banner": {
+    "kicker": "Consumer rights",
+    "headline": "Fake timers and sneaky add-ons are banned dark patterns",
+    "highlight": "dark patterns",
+    "hindi": "ऑनलाइन शॉपिंग के 'डार्क पैटर्न' पहचानें।",
+    "points": [
+      "CCPA guidelines name 13 dark patterns",
+      "No items sneaked into your cart",
+      "Complain: helpline 1915 or NCH app"
+    ],
+    "cta": "Check before you pay"
+  },
+  "story": {
+    "characters": {
+      "A": {"name": "Aditya", "skin": "deep", "hair": "short", "hair_color": "black", "outfit": "#FF006E", "glasses": true},
+      "B": {"name": "Neha", "skin": "light", "hair": "long", "hair_color": "auburn", "outfit": "#3A86FF", "earrings": true}
+    },
+    "kicker": "Story time",
+    "hook": "When the checkout total is more than what you added",
+    "hook_highlight": "checkout total",
+    "hook_hi": "चेकआउट पर रकम आपके सामान से ज़्यादा?",
+    "hook_emoji": "🛒",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {"who": "A", "text": "I added a ₹999 shirt. Why is checkout showing ₹1,299?", "expr": "shocked", "react": "thinking", "emoji": "😳"},
+      {"who": "B", "text": "Look closely. A donation and a protection plan got added on their own.", "expr": "thinking", "react": "worried"},
+      {"who": "A", "text": "And the timer says 'only 1 left'. Every single time!", "expr": "worried", "react": "thinking", "emoji": "⏳"},
+      {"who": "B", "text": "Let's check what the consumer rules say about these tricks.", "expr": "happy", "react": "happy", "emoji": "🔍"}
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {"text": "CCPA guidelines (2023) name 13 dark patterns in online shopping", "highlight": "13 dark patterns", "hi": "CCPA के 2023 के नियम 13 डार्क पैटर्न बताते हैं"},
+      {"text": "Fake 'only 1 left' urgency and items sneaked into your cart", "highlight": "sneaked into your cart", "hi": "झूठी जल्दबाज़ी और बिना पूछे कार्ट में सामान जोड़ना"},
+      {"text": "Complain on National Consumer Helpline 1915 or the NCH app", "highlight": "1915", "hi": "शिकायत: नेशनल कंज़्यूमर हेल्पलाइन 1915 या NCH ऐप"}
+    ],
+    "ending": {"who": "A", "text": "Extras removed. Paying only for my shirt!", "emoji": "✅"},
+    "cta": "Check the cart before you pay",
+    "cta_highlight": "before you pay",
+    "cta_hi": "पेमेंट से पहले कार्ट ज़रूर देखें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {"name": "Sunita", "gender": "female", "skin": "medium", "hair": "bun", "hair_color": "brown", "outfit": "#FB5607", "earrings": true, "bindi": true},
+      "B": {"name": "Vikram", "gender": "male", "skin": "tan", "hair": "bald", "hair_color": "black", "outfit": "#2EC4B6", "beard": true}
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Can an office ban you for filing RTI applications?",
+    "title_highlight": "RTI applications",
+    "source": "Supreme Court · Sagar Hanumanta Daunde v. MCGM (2026)",
+    "hook_emoji": "📄",
+    "script": [
+      {"who": "A", "say": "Vikram, can a government office really ban someone for filing too many RTI applications?", "expr": "worried", "react": "thinking", "emoji": "🤔"},
+      {"who": "B", "say": "Funny you ask! The Supreme Court just answered that.", "react": "thinking"},
+      {"who": "B", "say": "Mumbai's civic body had declared four RTI applicants persona non grata, for filing repeated applications and complaints.", "card": {"text": "Civic body labelled 4 RTI applicants 'persona non grata'", "highlight": "persona non grata"}, "react": "shocked"},
+      {"who": "A", "say": "So what did the court say?", "expr": "thinking", "react": "happy"},
+      {"who": "B", "say": "It set those circulars aside. They went against the scheme of the RTI Act, and were issued without notice or a hearing.", "expr": "happy", "react": "happy", "card": {"text": "Set aside: against the RTI Act, no notice or hearing", "highlight": "Set aside"}, "emoji": "⚖️"},
+      {"who": "B", "say": "Their requests must now be decided on merits. Information officers can still apply the Act's exemptions, case by case.", "card": {"text": "Requests decided on merits; exemptions apply case by case", "highlight": "on merits"}, "emoji": "📋"},
+      {"who": "A", "say": "Good to know! Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.", "expr": "happy", "emoji": "🙏"}
+    ],
+    "cta": "Know your right to information",
+    "cta_highlight": "right to information"
+  },
+  "caption_instagram": "Your checkout total is more than what you added? It could be a dark pattern. 🛒\n\nThe Central Consumer Protection Authority (CCPA) issued the Guidelines for Prevention and Regulation of Dark Patterns on 30 November 2023, under the Consumer Protection Act, 2019:\n\n🚫 13 dark patterns are specified, and no person, including any platform, may use them\n⏳ False urgency: fake 'only 1 left' or scarcity claims to rush you\n🛍️ Basket sneaking: products, services or donations added at checkout without your consent\n💸 Drip pricing: price elements not shown upfront\n🔁 Subscription trap: cancelling made impossible or too complex\n📞 Complain on the National Consumer Helpline 1915 or the NCH app\n\nपेमेंट से पहले कार्ट ज़रूर देखें — डार्क पैटर्न पहचानें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #DarkPatterns #OnlineShopping #ConsumerAwareness #Ecommerce #JaagoGrahakJaago #AdvocateSetu",
+  "caption_reel": "POV: You added a ₹999 shirt, checkout says ₹1,299. 🛒\n\n1️⃣ CCPA guidelines (2023) name 13 dark patterns\n2️⃣ Fake urgency & items sneaked into your cart are among them\n3️⃣ Complain on National Consumer Helpline 1915 or the NCH app\n\nपेमेंट से पहले कार्ट ज़रूर देखें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #DarkPatterns #AdvocateSetu",
+  "caption_voice_reel": "Can a government office ban you for filing too many RTI applications? 🔊\n\n1️⃣ Supreme Court, Sagar Hanumanta Daunde v. Municipal Corporation of Greater Mumbai (December 2026)\n2️⃣ BMC circulars of 2021 had declared four RTI applicants 'persona non grata' for repeated applications and complaints\n3️⃣ The Court set the circulars aside: contrary to the scheme of the RTI Act and issued without notice or hearing\n4️⃣ Their requests, appeals and complaints must be decided on merits; PIOs can still apply the Act's exemptions case by case\n\nRTI आपका अधिकार है — सुप्रीम कोर्ट का ताज़ा फ़ैसला जानिए।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #RTI #RightToInformation #AdvocateSetu",
+  "caption_linkedin": "Dark patterns in online shopping are not just poor design; in India they are regulated. The Central Consumer Protection Authority issued the Guidelines for Prevention and Regulation of Dark Patterns, 2023 on 30 November 2023 under Section 18 of the Consumer Protection Act, 2019.\n\n• The guidelines specify 13 dark patterns, including false urgency, basket sneaking, confirm shaming, forced action, subscription trap, interface interference, bait and switch, drip pricing, disguised advertisements, nagging, trick wording, SaaS billing and rogue malwares.\n• They apply to platforms offering goods or services in India, as well as advertisers and sellers: no person, including any platform, shall engage in any dark pattern practice.\n• In June 2025, the CCPA advised e-commerce platforms to conduct self-audits for dark patterns within three months.\n• Consumers can raise grievances through the National Consumer Helpline (1915) or the NCH app.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #DarkPatterns #Ecommerce #LegalAwareness #AdvocateSetu",
+  "post_x": "Checkout total more than what you added? 🛒\nCCPA's 2023 guidelines ban 13 dark patterns: fake urgency, items sneaked into your cart & more.\n📞 Complain: helpline 1915 / NCH app\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #DarkPatterns"
+}
