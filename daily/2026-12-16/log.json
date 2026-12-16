@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "palette": {"story": "sunset", "voice_reel": "punch"},
+  "instagram_carousel": {"media_id": "18235770235327365"},
+  "instagram_story_post": {"media_id": "18133729843872993", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18393334933227239"},
+  "instagram_story_reel": {"media_id": "18108533528391553", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18085319336710881", "lang": "en", "topic": "SC, Sagar Hanumanta Daunde v. Municipal Corporation of Greater Mumbai (SLP(C) 5244/2025, Dec 2026): BMC 2021 circulars declaring four RTI applicants 'persona non grata' set aside as contrary to the scheme of the RTI Act and issued without notice/hearing; requests to be decided on merits, PIOs may still apply exemptions case by case", "thumb_offset_ms": 11512, "duration_s": 47.4},
+  "instagram_story_voice_reel": {"media_id": "18401949721203754", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7538812832604295168", "account": "145473164"},
+  "facebook": {"skipped": "no facebook_organic Page connected in Windsor"},
+  "x": {"skipped": "no Typefully social set for @advocatesetu"},
+  "comment_replies": 0,
+  "comment_note": "get_data returned no comments in last 30 days",
+  "blog": "blog/dark-patterns-online-shopping-india-ccpa-guidelines-complaint.md"
+}
