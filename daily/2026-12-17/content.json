@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-17",
+  "theme": "Startup legal basics: DPIIT startup recognition (DPIIT notification G.S.R. 108(E) of 4 Feb 2026, superseding G.S.R. 127(E) of 2019: entity up to 10 years from incorporation/registration; turnover not above ₹200 crore in any financial year (was ₹100 crore); deep tech startups 20 years / ₹300 crore; eligible: private limited company, registered partnership firm, LLP, multi-state or State/UT cooperative society; must work on innovation/improvement or scalable model with employment/wealth creation potential; not formed by splitting up or reconstructing an existing business; apply online via National Single Window System nsws.gov.in; DPIIT charges no fee, apply directly without agents; s.80-IAC tax certification separate via Inter-Ministerial Board)",
+  "banner": {
+    "kicker": "Startup legal basics",
+    "headline": "Is your business a 'startup'? Check DPIIT's 2026 rules",
+    "highlight": "DPIIT's 2026 rules",
+    "hindi": "स्टार्टअप पहचान के नियम जानें, मुफ़्त में आवेदन करें।",
+    "points": [
+      "Up to 10 years from incorporation",
+      "Turnover limit now ₹200 crore",
+      "Apply free on nsws.gov.in"
+    ],
+    "cta": "Know the rules first"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Kavya",
+        "skin": "medium",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "Imran",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When someone asks ₹15,000 to get you 'startup recognition'",
+    "hook_highlight": "startup recognition",
+    "hook_hi": "स्टार्टअप पहचान के लिए पैसे माँगे जा रहे हैं?",
+    "hook_emoji": "🚀",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "An agent wants ₹15,000 to get my app 'startup recognised'. Is that the fee?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "💸"
+      },
+      {
+        "who": "B",
+        "text": "Wait. Isn't that a government application you can file yourself?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "And my company is already six years old. Am I too late?",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "text": "Let's check the DPIIT rules updated in 2026.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "Startup status: up to 10 years from incorporation or registration",
+        "highlight": "10 years",
+        "hi": "निगमन/रजिस्ट्रेशन से 10 साल तक स्टार्टअप"
+      },
+      {
+        "text": "₹200 crore: max turnover in any financial year",
+        "highlight": "₹200 crore",
+        "hi": "किसी भी वित्त वर्ष में टर्नओवर ₹200 करोड़ तक"
+      },
+      {
+        "text": "Apply online on nsws.gov.in; DPIIT charges no fee",
+        "highlight": "no fee",
+        "hi": "nsws.gov.in पर ऑनलाइन आवेदन, DPIIT कोई फ़ीस नहीं लेता"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Applying myself today. No agent needed!",
+      "emoji": "✅"
+    },
+    "cta": "Know the rules before you pay anyone",
+    "cta_highlight": "before you pay",
+    "cta_hi": "किसी को पैसे देने से पहले नियम जानें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Pooja",
+        "gender": "female",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "earrings": true
+      },
+      "B": {
+        "name": "Harish",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#EF233C",
+        "glasses": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Bus ne peeche se scooter ko maara: galti kiski?",
+    "title_highlight": "galti kiski",
+    "source": "Supreme Court · Padmaraju S.L. v. MD, BMTC (2026)",
+    "hook_emoji": "🛵",
+    "script": [
+      {
+        "who": "A",
+        "say": "हरीश, सुप्रीम कोर्ट ने बस और स्कूटर एक्सीडेंट पर अभी क्या कहा?",
+        "show": "Harish, Supreme Court ne bus aur scooter accident par abhi kya kaha?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "बेंगलुरु में बस ने पीछे से स्कूटर को टक्कर मारी। हाई कोर्ट ने स्कूटर वाली को चालीस परसेंट ज़िम्मेदार माना।",
+        "show": "Bengaluru mein bus ne peeche se scooter ko takkar maari. High Court ne scooter rider ko 40% zimmedaar maana.",
+        "react": "worried",
+        "card": {
+          "text": "High Court ne scooter rider ko 40% zimmedaar maana",
+          "highlight": "40%"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर वो तो ओवरटेक करने की कोशिश कर रही थी ना?",
+        "show": "Par woh toh overtake karne ki koshish kar rahi thi na?",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "सुप्रीम कोर्ट ने कहा, सिर्फ़ ओवरटेक की कोशिश लापरवाही नहीं, जब तक पक्का सबूत न हो।",
+        "show": "Supreme Court ne kaha, sirf overtake ki koshish laaparwahi nahi, jab tak pakka saboot na ho.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Sirf overtake ki koshish laaparwahi nahi",
+          "highlight": "laaparwahi nahi"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "भारी गाड़ी पीछे से टू-व्हीलर को मारे, तो पूरी लापरवाही उसकी मानना ठीक है, पर ये केस के तथ्यों पर निर्भर है।",
+        "show": "Heavy vehicle peeche se two-wheeler ko maare, toh poori laaparwahi uski maanna theek hai, par yeh case ke facts par nirbhar hai.",
+        "card": {
+          "text": "Peeche se takkar: heavy vehicle ki poori laaparwahi",
+          "highlight": "heavy vehicle"
+        },
+        "emoji": "🚌"
+      },
+      {
+        "who": "B",
+        "say": "ट्रिब्यूनल का पूरा मुआवज़ा, ब्याज के साथ, बहाल हुआ।",
+        "show": "Tribunal ka poora muaavza, interest ke saath, bahaal hua.",
+        "card": {
+          "text": "Tribunal ka poora muaavza interest ke saath bahaal",
+          "highlight": "poora muaavza"
+        },
+        "react": "happy"
+      },
+      {
+        "who": "A",
+        "say": "रोज़ लीगल अवेयरनेस के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, लीगल एडवाइस नहीं।",
+        "show": "Roz legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf jaankari hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Road safety: know your rights",
+    "cta_highlight": "know your rights"
+  },
+  "caption_instagram": "Someone asking money to get your business 'startup recognised'? Read this first. 🚀\n\nDPIIT updated the startup definition by notification G.S.R. 108(E) of 4 February 2026:\n\n📅 An entity can be a startup for up to 10 years from incorporation or registration\n💰 Turnover must not exceed ₹200 crore in any financial year (earlier ₹100 crore)\n🔬 Deep tech startups: up to 20 years and ₹300 crore\n🏢 Private limited company, registered partnership firm, LLP and now cooperative societies can apply\n🚫 A business formed by splitting up or reconstructing an existing one doesn't qualify\n🌐 Apply online on nsws.gov.in; DPIIT charges no fee and asks you to apply directly, without agents\n\nकिसी को पैसे देने से पहले स्टार्टअप पहचान के नियम जानें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #StartupIndia #DPIIT #Startups #Entrepreneurs #StartupLaw #MSME #AdvocateSetu",
+  "caption_reel": "POV: Someone wants ₹15,000 to get you 'startup recognition'. 🚀\n\n1️⃣ Startup status: up to 10 years from incorporation\n2️⃣ Turnover limit now ₹200 crore in any financial year\n3️⃣ Apply online on nsws.gov.in; DPIIT charges no fee\n\nकिसी को पैसे देने से पहले नियम जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #StartupIndia #DPIIT #AdvocateSetu",
+  "caption_voice_reel": "Bus ne peeche se scooter ko maara: galti kiski? Supreme Court ka faisla 🔊\n\n1️⃣ Supreme Court, Padmaraju S.L. v. Managing Director, BMTC (judgment of 9 December 2026)\n2️⃣ The Karnataka High Court had held the scooter rider 40% negligent; the Supreme Court set this aside\n3️⃣ A mere attempt to overtake is not rashness or negligence without positive evidence\n4️⃣ When a heavy vehicle hits a two-wheeler from behind, attributing total negligence to the heavy vehicle is reasonable — a rebuttable presumption that depends on the facts; the Tribunal's award was restored with 6% interest\n\nपीछे से टक्कर मारने वाली भारी गाड़ी की लापरवाही: सुप्रीम कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #RoadSafety #MotorAccidentClaims #AdvocateSetu",
+  "caption_linkedin": "Founders: before paying anyone to get your business 'startup recognised', check the updated DPIIT rules.\n\nBy notification G.S.R. 108(E) dated 4 February 2026 (superseding the 2019 notification), DPIIT revised the definition of a startup:\n\n• An entity is treated as a startup for up to 10 years from its incorporation or registration.\n• Its turnover must not have exceeded ₹200 crore in any financial year (earlier ₹100 crore).\n• A new deep tech category allows up to 20 years and ₹300 crore.\n• Eligible entities: private limited companies, registered partnership firms, LLPs, and now multi-state and State/UT cooperative societies.\n• The entity must work on innovation or improvement of products, processes or services, or have a scalable model with high potential for employment or wealth creation; one formed by splitting up or reconstructing an existing business does not qualify.\n• Applications are filed online through the National Single Window System (nsws.gov.in). DPIIT charges no fee and advises applicants to apply directly, without agents.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#StartupIndia #DPIIT #Startups #Entrepreneurship #LegalAwareness #AdvocateSetu",
+  "post_x": "Startup founder? 🚀 DPIIT's 2026 rules:\n📅 up to 10 yrs from incorporation\n💰 turnover ≤ ₹200 crore in any year\n🌐 apply free on nsws.gov.in, no agent needed\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#StartupIndia #DPIIT"
+}
