@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "palette": {"story": "mint", "voice_reel": "electric"},
+  "instagram_carousel": {"media_id": null, "status": "published", "note": "execute_action timed out (180 s) but Windsor action history shows create_carousel_post succeeded at 2026-12-17T03:48:35Z; media id not returned, not retried"},
+  "instagram_story_post": {"media_id": "18094011827269119", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18107772275415132"},
+  "instagram_story_reel": {"media_id": "17961767361298399", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18004346109040243", "lang": "mix", "topic": "SC, Padmaraju S.L. v. Managing Director, BMTC (2026 INSC 1338, 9 Dec 2026): Karnataka HC's 40% contributory negligence on scooter rider set aside; mere attempt to overtake not negligence without positive evidence; heavy vehicle hitting two-wheeler from behind: reasonable to attribute total negligence (rebuttable, fact-dependent); MACT award restored with 6% interest", "thumb_offset_ms": 6004, "duration_s": 46.5},
+  "instagram_story_voice_reel": {"media_id": "18121209449016202", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7539176158588715008", "account": "145473164"},
+  "facebook": {"skipped": "no facebook_organic Page connected in Windsor"},
+  "x": {"skipped": "no Typefully social set for @advocatesetu"},
+  "comment_replies": 0,
+  "comment_note": "get_data returned no comments in last 30 days",
+  "blog": "blog/dpiit-startup-recognition-eligibility-2026-india-apply-free.md"
+}
