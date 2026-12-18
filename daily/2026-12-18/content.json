@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-18",
+  "theme": "Air ticket refund rules, consumer rights (DGCA revised CAR on refund of airline tickets, issued 24 Feb 2026: within 48 hours of booking directly on the airline website, cancel or amend without additional charge (amendment: only prevailing fare difference) if departure is at least 7 days away for domestic / 15 days for international flights; name correction for the same person free if pointed out within 24 hours of booking (direct website bookings); tickets via travel agents/portals: airline responsible, refund within 14 working days; grievances on AirSewa portal/app; consumer complaint via e-Jagriti)",
+  "banner": {
+    "kicker": "Air travel rights",
+    "headline": "Booked a flight? You may cancel free within 48 hours",
+    "highlight": "within 48 hours",
+    "hindi": "फ़्लाइट टिकट: 48 घंटे में मुफ़्त कैंसिल, नियम जानें।",
+    "points": [
+      "Direct airline booking, flight 7+ days away",
+      "Free name correction within 24 hours",
+      "Agent bookings: refund in 14 working days"
+    ],
+    "cta": "Know your flyer rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Ritika",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#FB5607",
+        "earrings": true
+      },
+      "B": {
+        "name": "Arjun",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "You booked the wrong flight date and panic about fees",
+    "hook_highlight": "wrong flight date",
+    "hook_hi": "ग़लत तारीख़ की फ़्लाइट बुक हो गई?",
+    "hook_emoji": "✈️",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "I booked my Goa flight for 21 January instead of 12! Huge fees now?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😱"
+      },
+      {
+        "who": "B",
+        "text": "When did you book? And was it on the airline's own website?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "Two hours ago, on the website. And my surname is misspelt too!",
+        "expr": "worried",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "text": "Then check the new DGCA refund rules first.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "🔍"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "Free cancel or change within 48 hours, if flight is 7+ days away",
+        "highlight": "48 hours",
+        "hi": "48 घंटे में मुफ़्त कैंसिल/बदलाव, अगर फ़्लाइट 7+ दिन दूर हो"
+      },
+      {
+        "text": "Name spelling corrected free if reported within 24 hours",
+        "highlight": "24 hours",
+        "hi": "बुकिंग के 24 घंटे में नाम सुधार मुफ़्त"
+      },
+      {
+        "text": "Booked via an agent? Airline must refund within 14 working days",
+        "highlight": "14 working days",
+        "hi": "एजेंट से बुकिंग? एयरलाइन 14 कार्य दिवस में रिफ़ंड दे"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Date and name fixed, no change fee!",
+      "emoji": "✅"
+    },
+    "cta": "Know the rules before you pay fees",
+    "cta_highlight": "Know the rules",
+    "cta_hi": "फ़ीस देने से पहले नियम जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Mohan",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "beard": true
+      },
+      "B": {
+        "name": "Shabnam",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "सालों से दिहाड़ी पर? सुप्रीम कोर्ट का बड़ा फ़ैसला",
+    "title_highlight": "बड़ा फ़ैसला",
+    "source": "Supreme Court · Popatbhai Kanabhai Makwana v. Gujarat (2026)",
+    "hook_emoji": "👷",
+    "script": [
+      {
+        "who": "A",
+        "say": "शबनम, दिहाड़ी कर्मचारियों पर सुप्रीम कोर्ट ने क्या कहा?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "गुजरात के एक बोर्ड में तेरह दिहाड़ी कर्मचारी दशकों से काम कर रहे थे। हाई कोर्ट ने उन्हें पक्का नहीं किया।",
+        "react": "worried",
+        "card": {
+          "text": "13 दिहाड़ी कर्मचारी, दशकों तक काम, फिर भी अस्थायी",
+          "highlight": "दशकों तक"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो क्या उन्हें हमेशा अस्थायी रखा जा सकता है?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "सुप्रीम कोर्ट ने कहा, अस्थायी दर्जा अंतहीन शोषण का बहाना नहीं हो सकता।",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "अस्थायी दर्जा, अंतहीन शोषण का बहाना नहीं",
+          "highlight": "बहाना नहीं"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "अनियमित नियुक्ति के साथ दस साल लगातार सेवा हो, तो नियमितीकरण हो सकता है।",
+        "card": {
+          "text": "10 साल लगातार सेवा: नियमितीकरण का रास्ता",
+          "highlight": "10 साल"
+        }
+      },
+      {
+        "who": "B",
+        "say": "रिटायर कर्मचारियों को पेंशन, ग्रेच्युटी मिलेगी, और गुज़र चुके कर्मचारियों के परिवार को भी।",
+        "card": {
+          "text": "पक्का दर्जा, पेंशन, ग्रेच्युटी; परिवार को भी लाभ",
+          "highlight": "पेंशन, ग्रेच्युटी"
+        },
+        "react": "happy"
+      },
+      {
+        "who": "A",
+        "say": "रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Workers: know your rights",
+    "cta_highlight": "know your rights"
+  },
+  "caption_instagram": "Booked the wrong flight date or misspelt your name? Read this before paying any fee. ✈️\n\nDGCA revised its rules on refund of airline tickets in February 2026:\n\n⏱️ Within 48 hours of booking directly on the airline's website, you can cancel or change the ticket without extra charge (for a change, you pay only the fare difference)\n📅 This applies if the flight departs at least 7 days after booking (domestic) or 15 days (international)\n✍️ Name correction for the same person is free if you point it out within 24 hours of booking (direct website bookings)\n🧾 Booked through a travel agent or portal? The airline remains responsible and must complete the refund within 14 working days\n📲 Not resolved? Raise a grievance on the AirSewa portal or app\n\nफ़्लाइट टिकट पर फ़ीस देने से पहले DGCA के नियम ज़रूर जानें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #DGCA #FlightRefund #AirTravel #TravelIndia #AdvocateSetu",
+  "caption_reel": "POV: You booked the wrong flight date and panic about fees. ✈️\n\n1️⃣ Direct airline booking: free cancel or change within 48 hours, if the flight is 7+ days away (15+ for international)\n2️⃣ Name correction free if reported within 24 hours of booking\n3️⃣ Booked via an agent? The airline must refund within 14 working days\n\nफ़ीस देने से पहले नियम जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #FlightRefund #AdvocateSetu",
+  "caption_voice_reel": "सालों से दिहाड़ी पर? सुप्रीम कोर्ट का बड़ा फ़ैसला 🔊\n\n1️⃣ Supreme Court, Popatbhai Kanabhai Makwana v. Secretary, Education Department, State of Gujarat (judgment of 10 December 2026)\n2️⃣ 13 daily-wage Class-IV workers of the Gujarat Secondary Education Board, engaged in 1986–87, had worked for decades; the Gujarat High Court had denied regularisation\n3️⃣ The Supreme Court set this aside: temporary status cannot justify indefinite exploitation. Umadevi bars back-door entrants, not irregular appointees with 10+ years of continuous service\n4️⃣ Retired workers get permanent status from completing 10 years of service, with recalculated pension and gratuity; legal heirs of deceased workers get the benefits (no back wages for periods not worked)\n\nअस्थायी दर्जा, अंतहीन शोषण का बहाना नहीं: सुप्रीम कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #EmployeeRights #DailyWageWorkers #AdvocateSetu",
+  "caption_linkedin": "Flying this holiday season? DGCA's revised rules on refund of airline tickets (February 2026) give passengers some useful protections:\n\n• 48-hour look-in option: for tickets booked directly on the airline's website, passengers can cancel or amend within 48 hours of booking without additional charge (for amendments, only the prevailing fare difference applies). It is available when departure is at least 7 days away for domestic flights and 15 days for international flights.\n• Name correction for the same person is free if pointed out within 24 hours of booking (direct website bookings).\n• For tickets bought through travel agents or portals, the airline remains responsible for the refund, which must be completed within 14 working days.\n• Unresolved grievances can be raised on the Ministry of Civil Aviation's AirSewa portal and app.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #DGCA #AirTravel #LegalAwareness #AdvocateSetu",
+  "post_x": "Wrong flight booked? ✈️ DGCA rules:\n⏱️ direct airline booking: free cancel/change within 48 hrs (flight 7+ days out)\n✍️ free name fix within 24 hrs\n🧾 agent bookings: refund in 14 working days\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #DGCA"
+}
