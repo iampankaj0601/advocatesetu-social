@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19",
+  "palette": {"story": "electric", "voice_reel": "mint"},
+  "instagram_carousel": {"media_id": "18162120928510919"},
+  "instagram_story_post": {"media_id": "17891688213691120", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18394953754235486", "duration_s": 27.2},
+  "instagram_story_reel": {"media_id": "18448655356199302", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18390896896239820", "lang": "en", "topic": "SC NHAI v. Sugandha Sawhney (18 Dec 2026): only one toll plaza within 60 km on same section & direction; toll untenable on unfinished/broken stretch", "duration_s": 45.2, "thumb_offset_ms": 6561, "voices": "hm_omega,hf_alpha"},
+  "instagram_story_voice_reel": {"media_id": "18115007504212293", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7539899368230027264"},
+  "facebook": "skipped: no Facebook Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data paused twice (Free plan allows 1 account; 3 connected)",
+  "blog": "blog/stridhan-meaning-woman-absolute-property-rights-india.md"
+}
