@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-19",
+  "theme": "Stridhan is a woman's absolute property, women's rights (SC Maya Gopinathan v. Anoop S.B., 24 Apr 2024: gifts to a woman before, at or after marriage are her stridhan and absolute property; husband has no control or title, may use it in distress but has a moral obligation to restore it or its value; civil standard preponderance of probabilities; Dowry Prohibition Act 1961 s.6: dowry received by anyone other than the woman must be transferred to her within 3 months, held in trust till then; failure punishable 6 months–2 years and/or fine ₹5,000–₹10,000)",
+  "banner": {
+    "kicker": "Women's rights",
+    "headline": "Wedding gifts and jewellery are her stridhan, her own property",
+    "highlight": "her own property",
+    "hindi": "शादी के गहने और तोहफ़े स्त्रीधन हैं, सिर्फ़ उसकी संपत्ति।",
+    "points": [
+      "Gifts before, at or after marriage",
+      "Husband has no ownership or control",
+      "Dowry held by others: return in 3 months"
+    ],
+    "cta": "Know your stridhan rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Nandini",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "earrings": true,
+        "bindi": true
+      },
+      "B": {
+        "name": "Lata",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#FF006E",
+        "glasses": true
+      }
+    },
+    "kicker": "Nobody tells you",
+    "hook": "Nobody tells you whose wedding jewellery it really is",
+    "hook_highlight": "wedding jewellery",
+    "hook_hi": "शादी के गहने असल में किसके हैं?",
+    "hook_emoji": "💍",
+    "hook_expr": "thinking",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "My in-laws kept my wedding jewellery 'for safekeeping'. Now they won't return it.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Were these gifts from your parents and relatives at the wedding?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "Yes! They say it's family property now.",
+        "expr": "shocked",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "text": "Read what the Supreme Court said about stridhan first.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "📖"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Gifts before, at or after marriage are her stridhan",
+        "highlight": "stridhan",
+        "hi": "शादी से पहले, शादी पर या बाद के तोहफ़े स्त्रीधन हैं"
+      },
+      {
+        "text": "Her absolute property: husband has no ownership or control",
+        "highlight": "absolute property",
+        "hi": "यह उसकी पूर्ण संपत्ति है, पति का मालिकाना हक़ नहीं"
+      },
+      {
+        "text": "Dowry held by anyone else: hand it to her within 3 months",
+        "highlight": "3 months",
+        "hi": "दहेज किसी और के पास हो तो 3 महीने में उसे लौटाना होगा"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "So it's mine. Good to know!",
+      "emoji": "💪"
+    },
+    "cta": "Know your rights over your stridhan",
+    "cta_highlight": "your stridhan",
+    "cta_hi": "अपने स्त्रीधन के अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Gurpreet",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "beard": true
+      },
+      "B": {
+        "name": "Ananya",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "brown",
+        "outfit": "#3A86FF",
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Toll plazas every few km? Supreme Court says no",
+    "title_highlight": "Supreme Court says no",
+    "source": "Supreme Court · NHAI v. Sugandha Sawhney (2026)",
+    "hook_emoji": "🛣️",
+    "script": [
+      {
+        "who": "A",
+        "say": "Ananya, did you hear what the Supreme Court said about highway toll plazas?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "Yes! On eighteenth December, it ruled on an NHAI appeal about toll plazas in Jammu and Kashmir.",
+        "react": "thinking",
+        "card": {
+          "text": "Supreme Court ruling: 18 December 2026",
+          "highlight": "18 December 2026"
+        }
+      },
+      {
+        "who": "B",
+        "say": "The rules allow only one toll plaza within sixty kilometres, on the same section and in the same direction.",
+        "card": {
+          "text": "One toll plaza within 60 km, same section and direction",
+          "highlight": "60 km"
+        }
+      },
+      {
+        "who": "A",
+        "say": "But can't NHAI approve more plazas whenever it wants?",
+        "expr": "worried",
+        "react": "happy",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "No. The court said the exception needs written reasons, and it cannot dilute the main rule.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Exception needs written reasons, can't dilute the rule",
+          "highlight": "written reasons"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "It also said toll on an unfinished or broken highway section becomes untenable.",
+        "card": {
+          "text": "Broken or unfinished stretch: toll becomes untenable",
+          "highlight": "untenable"
+        },
+        "react": "happy"
+      },
+      {
+        "who": "A",
+        "say": "Good to know! Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Drivers: know your rights on highways",
+    "cta_highlight": "know your rights"
+  },
+  "caption_instagram": "Whose wedding jewellery is it, really? 💍 Most families never talk about this.\n\nWhat the law says about stridhan:\n\n🎁 Gifts given to a woman before marriage, at the wedding, at her farewell or later are her stridhan\n👑 The Supreme Court (Maya Gopinathan v. Anoop S.B., 2024) reiterated it is her absolute property; it does not become joint property\n🚫 The husband has no title or control over it; even if he uses it in distress, he has a moral obligation to restore it or its value\n⏳ Under Section 6 of the Dowry Prohibition Act, 1961, dowry received by anyone other than the woman must be transferred to her within 3 months, and is held in trust for her until then\n\nशादी के गहने और तोहफ़े स्त्रीधन हैं, यह सिर्फ़ उसकी संपत्ति है।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #WomensRights #Stridhan #MarriageRights #DowryProhibitionAct #WomenEmpowerment #AdvocateSetu",
+  "caption_reel": "Nobody tells you whose wedding jewellery it really is. 💍\n\n1️⃣ Gifts before, at or after marriage are a woman's stridhan\n2️⃣ It is her absolute property; the husband has no ownership or control (Supreme Court, 2024)\n3️⃣ Dowry held by anyone else must be handed to her within 3 months (Dowry Prohibition Act, s.6)\n\nअपने स्त्रीधन के अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #WomensRights #Stridhan #AdvocateSetu",
+  "caption_voice_reel": "Toll plazas every few km? The Supreme Court says no. 🔊\n\n1️⃣ Supreme Court, National Highways Authority of India v. Sugandha Sawhney (judgment of 18 December 2026), dismissing NHAI's appeal on toll plazas on the Pathankot–Udhampur stretch of NH-44\n2️⃣ Rule 8(2) of the National Highways Fee Rules, 2008: only one toll plaza within 60 km on the same section and in the same direction\n3️⃣ The exception (another plaza only if necessary, with reasons recorded in writing) cannot dilute the main rule; NHAI, as a 'State', cannot act arbitrarily\n4️⃣ A toll is a fee for a road properly built and maintained; on an unfinished or broken section, levying toll becomes untenable. The High Court's 80% cut in toll at Lakhanpur and Bann plazas until the stretch is complete was upheld\n\nसुप्रीम कोर्ट: 60 किलोमीटर में एक ही टोल प्लाज़ा, यही नियम है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #TollPlaza #NHAI #RoadTravel #AdvocateSetu",
+  "caption_linkedin": "Stridhan: a woman's property rights that every family should understand.\n\n• Property gifted to a woman before marriage, at the wedding, at her farewell or later is her stridhan. In Maya Gopinathan v. Anoop S.B. (2024), the Supreme Court reiterated that it is her absolute property and does not become joint property of the couple.\n• The husband has no title or independent control over it. He may use it in times of distress, but has a moral obligation to restore it or its value to his wife.\n• In civil matrimonial disputes, such claims are decided on the preponderance of probabilities, not proof beyond reasonable doubt.\n• Under Section 6 of the Dowry Prohibition Act, 1961, any dowry received by a person other than the woman must be transferred to her within three months and held in trust for her until then; failure to do so is an offence.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#WomensRights #Stridhan #FamilyLaw #LegalAwareness #AdvocateSetu",
+  "post_x": "Whose wedding jewellery is it? 💍\n🎁 Gifts before/at/after marriage = her stridhan\n👑 Her absolute property, husband has no control (SC 2024)\n⏳ Dowry held by others: give to her in 3 months\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#WomensRights #Stridhan"
+}
