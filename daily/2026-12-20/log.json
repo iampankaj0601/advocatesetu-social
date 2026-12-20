@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20",
+  "palette": {"story": "sunset", "voice_reel": "punch"},
+  "instagram_carousel": {"media_id": "18085847033776498"},
+  "instagram_story_post": {"media_id": "18104176877089169", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18178077052476082", "duration_s": 27.5},
+  "instagram_story_reel": {"media_id": "18149938906595168", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18202376068394274", "lang": "mix", "topic": "SC B.N. Singh v. Hindustan Antibiotic Ltd. (8 Dec 2026): retirement during litigation doesn't bar notional reinstatement with continuity of service and pension; accepting compensation no waiver without conscious waiver", "duration_s": 45.0, "thumb_offset_ms": 7022, "voices": "hf_beta,hm_psi"},
+  "instagram_story_voice_reel": {"media_id": "18156566782544017", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7540262650207862784"},
+  "facebook": "skipped: no Facebook Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data paused twice (Free plan allows 1 account; 3 connected)",
+  "blog": "blog/rbi-loan-recovery-agent-rules-2027-calling-hours-borrower-rights.md"
+}
