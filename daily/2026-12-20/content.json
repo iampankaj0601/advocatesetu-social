@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-20",
+  "theme": "Loan recovery agents: new RBI rules from 1 Jan 2027, borrower rights (RBI Amendment Directions 'Conduct of Regulated Entities in Recovery of Loans and Engagement of Recovery Agents', issued 6 Aug 2026, effective 1 Jan 2027: banks, NBFCs, HFCs, co-op banks; recovery calls/visits only 8 am–7 pm unless borrower asks; no abusive/threatening language, anonymous calls, intimidation, public humiliation or posting personal details on social media; at least one day's notice of the agency before first in-person visit; agent carries ID card, authorisation letter and notice; calls recorded, kept 6 months; lender stays responsible; grievance officer details on recovery communications; RBI Integrated Ombudsman after 30 days / unsatisfactory reply, cms.rbi.org.in, free)",
+  "banner": {
+    "kicker": "Borrower rights",
+    "headline": "New RBI rules: no loan recovery calls before 8 am or after 7 pm",
+    "highlight": "after 7 pm",
+    "hindi": "नए RBI नियम: सुबह 8 से पहले या शाम 7 के बाद रिकवरी कॉल नहीं",
+    "points": [
+      "From 1 January 2027: banks and NBFCs",
+      "No threats, abuse or social media shaming",
+      "Agent must show ID and authorisation letter"
+    ],
+    "cta": "Know your borrower rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Farhan",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#8338EC",
+        "glasses": true
+      },
+      "B": {
+        "name": "Rekha",
+        "skin": "tan",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "earrings": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When the loan agent calls at 10 pm and threatens you",
+    "hook_highlight": "10 pm",
+    "hook_hi": "जब लोन एजेंट रात 10 बजे कॉल करके धमकाए",
+    "hook_emoji": "📞",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "I missed two EMIs. Now a recovery agent calls me at 10 pm daily.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "At 10 pm? What does he say?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "He says he'll message my office and post my photo online!",
+        "expr": "shocked",
+        "react": "shocked",
+        "emoji": "😨"
+      },
+      {
+        "who": "B",
+        "text": "Dues must be paid, yes. But read RBI's new recovery rules first.",
+        "expr": "happy",
+        "react": "thinking",
+        "emoji": "📖"
+      }
+    ],
+    "reveal": "Here's what RBI's rules say",
+    "facts": [
+      {
+        "text": "From 1 Jan 2027: calls, visits only 8 am–7 pm",
+        "highlight": "8 am–7 pm",
+        "hi": "1 जनवरी 2027 से: कॉल व विज़िट सुबह 8 से शाम 7 तक"
+      },
+      {
+        "text": "No threats, abuse or shaming on social media",
+        "highlight": "No threats",
+        "hi": "धमकी, गाली या सोशल मीडिया पर बदनामी नहीं"
+      },
+      {
+        "text": "Agent must carry an ID card and authorisation letter",
+        "highlight": "ID card",
+        "hi": "एजेंट के पास पहचान पत्र और अधिकार पत्र होना ज़रूरी"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "I'll pay my dues, but no harassment!",
+      "emoji": "💪"
+    },
+    "cta": "Know your rights as a borrower",
+    "cta_highlight": "your rights",
+    "cta_hi": "कर्ज़दार के रूप में अपने अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Lakshmi",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "bindi": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Arjun",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "beard": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Galat termination, case mein retirement: pension milegi?",
+    "title_highlight": "pension milegi",
+    "source": "Supreme Court · B.N. Singh v. Hindustan Antibiotic Ltd. (2026)",
+    "hook_emoji": "👴",
+    "script": [
+      {
+        "who": "A",
+        "say": "अर्जुन, सुप्रीम कोर्ट ने गलत तरीके से निकाले गए एम्प्लॉई की पेंशन पर क्या कहा?",
+        "show": "Arjun, Supreme Court ne galat tarike se nikaale gaye employee ki pension par kya kaha?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "एक एम्प्लॉई को एक ही आरोप पर दो बार निकाला गया। लेबर कोर्ट ने टर्मिनेशन गैरकानूनी माना।",
+        "show": "Ek employee ko ek hi aarop par do baar nikaala gaya. Labour Court ne termination gair-kaanooni maana.",
+        "react": "worried",
+        "card": {
+          "text": "Labour Court: termination gair-kaanooni",
+          "highlight": "gair-kaanooni"
+        }
+      },
+      {
+        "who": "B",
+        "say": "हाई कोर्ट ने बहाली की जगह मुआवज़ा दिया, और केस के दौरान वो रिटायर हो गए।",
+        "show": "High Court ne bahaali ki jagah muaavza diya, aur case ke dauraan woh retire ho gaye.",
+        "card": {
+          "text": "High Court: bahaali ki jagah muaavza",
+          "highlight": "muaavza"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो अब पेंशन नहीं मिलेगी?",
+        "show": "Toh ab pension nahi milegi?",
+        "expr": "worried",
+        "react": "happy",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "सुप्रीम कोर्ट ने कहा, केस के दौरान रिटायरमेंट से नोशनल बहाली नहीं रुकती, पेंशन मिलेगी।",
+        "show": "Supreme Court ne kaha, case ke dauraan retirement se notional bahaali nahi rukti, pension milegi.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "Retirement se notional bahaali nahi rukti, pension milegi",
+          "highlight": "pension milegi"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "और मुआवज़ा लेने से पेंशन का हक़ नहीं छूटता, जब तक सोच-समझकर छोड़ा न जाए।",
+        "show": "Aur muaavza lene se pension ka haq nahi chhootta, jab tak soch-samajhkar chhoda na jaaye.",
+        "card": {
+          "text": "Muaavza lene se pension ka haq nahi chhootta",
+          "highlight": "pension ka haq"
+        },
+        "react": "happy"
+      },
+      {
+        "who": "A",
+        "say": "रोज़ लीगल अवेयरनेस के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, लीगल एडवाइस नहीं।",
+        "show": "Roz legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf jaankari hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Employees: know your retirement rights",
+    "cta_highlight": "retirement rights"
+  },
+  "caption_instagram": "Loan recovery agent calling at 10 pm and threatening you? 📞 New RBI rules start 1 January 2027.\n\nWhat RBI's recovery rules say:\n\n⏰ Recovery calls and visits only between 8 am and 7 pm, unless you have asked for contact at another time\n🚫 No abusive or threatening language, anonymous calls, intimidation or public humiliation, and no posting your personal details, photos or recordings on social media\n🪪 The agent must carry an ID card, the lender's authorisation letter and the notice, and you must be told the agency's details at least one day before the first in-person visit\n🏦 Applies to banks, NBFCs, housing finance companies and co-operative banks; the lender stays responsible for its agents, and recovery calls are recorded\n📝 Complain first to the lender's grievance redressal officer; if a bank or covered NBFC doesn't reply in 30 days or you're not satisfied, approach the RBI Ombudsman free at cms.rbi.org.in\n\nDues still have to be paid. These rules are about how recovery is done.\n\nनए RBI नियम: सुबह 8 से पहले या शाम 7 के बाद रिकवरी कॉल नहीं, धमकी और बदनामी मना।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #RBI #LoanRecovery #BorrowerRights #PersonalLoan #ConsumerRights #AdvocateSetu",
+  "caption_reel": "POV: the loan agent calls at 10 pm and threatens you. 📞\n\n1️⃣ From 1 Jan 2027, RBI rules allow recovery calls and visits only 8 am to 7 pm\n2️⃣ No threats, abuse or public shaming, including on social media\n3️⃣ The agent must carry an ID card and the lender's authorisation letter\n\nकर्ज़ चुकाना ज़रूरी है, पर धमकी और बदनामी मना है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #RBI #LoanRecovery #AdvocateSetu",
+  "caption_voice_reel": "Galat termination, case mein retirement: pension milegi? Supreme Court ka faisla 🔊\n\n1️⃣ Supreme Court, B.N. Singh v. M/s Hindustan Antibiotic Ltd. (judgment of 8 December 2026)\n2️⃣ An employee was dismissed twice on the same charge; the Labour Court held the termination illegal, and the High Court replaced reinstatement with compensation\n3️⃣ The Supreme Court held that retirement during the litigation does not bar notional reinstatement with continuity of service and retiral benefits, including pension\n4️⃣ Accepting the compensation did not waive the pension claim, as there was no conscious waiver; ₹25 lakh was retained towards back wages\n\nकेस के दौरान रिटायरमेंट से पेंशन का हक़ खत्म नहीं होता: सुप्रीम कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #EmployeeRights #Pension #LabourLaw #AdvocateSetu",
+  "caption_linkedin": "Loan recovery: RBI's new conduct rules take effect on 1 January 2027.\n\nThe Reserve Bank of India issued Amendment Directions on 'Conduct of Regulated Entities in Recovery of Loans and Engagement of Recovery Agents' on 6 August 2026. Key points for borrowers and lenders:\n\n• Scope: commercial banks, small finance banks, co-operative banks, NBFCs and housing finance companies, among others.\n• Recovery calls and visits are generally allowed only between 8 am and 7 pm, unless the borrower has asked for contact at another time.\n• Abusive or threatening language, anonymous calls, intimidation, public humiliation and posting a borrower's personal details on social media are not permitted.\n• Borrowers must be told the agency's details at least one day before the first in-person visit; agents must carry an ID card, an authorisation letter and the notice.\n• Recovery calls are recorded and retained, and the lender remains responsible for its outsourced agents.\n• Grievances go first to the lender's grievance redressal officer; unresolved complaints against banks and covered NBFCs can be taken to the RBI Ombudsman at cms.rbi.org.in, free of cost.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#RBI #BorrowerRights #LoanRecovery #Banking #LegalAwareness #AdvocateSetu",
+  "post_x": "Loan agent calling at 10 pm? 📞 New RBI rules from 1 Jan 2027:\n⏰ Calls/visits only 8am–7pm\n🚫 No threats, abuse or social media shaming\n🪪 Agent must carry ID + authorisation letter\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#RBI #BorrowerRights"
+}
