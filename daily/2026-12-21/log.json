@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "palette": {"story": "mint", "voice_reel": "electric"},
+  "instagram_carousel": {"media_id": "18667317412031211"},
+  "instagram_story_post": {"media_id": "18389279641240762", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "17977625442198183", "duration_s": 26.8},
+  "instagram_story_reel": {"media_id": "18141857681499303", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18076964919356822", "lang": "hi", "topic": "SC Shyam Lal College v. Amar Nath Gupta (Dec 2026): retirement benefits not a bounty; 6% interest on pension withheld 6+ years upheld as compensation, not compassion; interest claimable relying on Constitution where rules are silent", "duration_s": 44.0, "thumb_offset_ms": 6179, "voices": "hm_omega,hf_alpha"},
+  "instagram_story_voice_reel": {"media_id": "18148069063615893", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7540624080618643456"},
+  "facebook": "skipped: no Facebook Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data paused twice (Free plan allows 1 account; 3 connected)",
+  "blog": "blog/nominee-vs-legal-heir-succession-certificate-india.md"
+}
