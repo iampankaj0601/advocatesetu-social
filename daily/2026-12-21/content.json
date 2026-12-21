@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "theme": "Succession certificate & nominee vs legal heir, wills & succession (Indian Succession Act 1925 Part X: s.370-374 succession certificate for a deceased person's debts and securities; s.371 District Judge where the deceased ordinarily resided at death; s.372 signed & verified petition; s.373 notice, hearing of objections, summary decision; s.374 certificate specifies the debts and securities; SC Shakti Yezdani v. Jayanand Jayant Salgaonkar, 14 Dec 2023: nominee of shares/securities gets no absolute title, nomination does not override succession laws)",
+  "banner": {
+    "kicker": "Wills & succession",
+    "headline": "Being the nominee doesn't make you the owner of inherited shares",
+    "highlight": "the owner",
+    "hindi": "नॉमिनी होने से आप विरासत के शेयरों के मालिक नहीं बन जाते",
+    "points": [
+      "Supreme Court 2023: nomination doesn't override succession",
+      "Heirs are decided by succession law",
+      "Succession certificate: from the District Judge"
+    ],
+    "cta": "Know inheritance basics"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Ananya",
+        "skin": "medium",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true
+      },
+      "B": {
+        "name": "Joseph",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "Nobody tells you",
+    "hook": "Nobody tells you: a nominee isn't the owner",
+    "hook_highlight": "isn't the owner",
+    "hook_hi": "नॉमिनी अपने-आप मालिक नहीं होता",
+    "hook_emoji": "📜",
+    "hook_expr": "thinking",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Papa passed away. The bank wants a succession certificate.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🏦"
+      },
+      {
+        "who": "B",
+        "text": "And his shares? Who was the nominee?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "My brother. He says that makes all the shares his!",
+        "expr": "shocked",
+        "react": "shocked",
+        "emoji": "😮"
+      },
+      {
+        "who": "B",
+        "text": "Nominee isn't owner. Let's see what the law says.",
+        "expr": "happy",
+        "react": "thinking",
+        "emoji": "📖"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Supreme Court 2023: a nominee of shares gets no absolute title",
+        "highlight": "no absolute title",
+        "hi": "SC 2023: शेयरों का नॉमिनी पूरा मालिक नहीं"
+      },
+      {
+        "text": "Succession law, not nomination, decides who inherits",
+        "highlight": "Succession law",
+        "hi": "वारिस उत्तराधिकार कानून से तय होते हैं"
+      },
+      {
+        "text": "Succession certificate for debts and securities: from the District Judge",
+        "highlight": "District Judge",
+        "hi": "उत्तराधिकार प्रमाणपत्र: ज़िला जज से"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "So the nominee holds it for the heirs!",
+      "emoji": "💡"
+    },
+    "cta": "Know inheritance basics before disputes start",
+    "cta_highlight": "inheritance basics",
+    "cta_hi": "विवाद से पहले विरासत की बुनियादी बातें जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Ramesh",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#FB5607",
+        "glasses": true
+      },
+      "B": {
+        "name": "Sunita",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#06D6A0",
+        "bindi": true,
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "पेंशन में देरी? सुप्रीम कोर्ट: ब्याज मुआवज़ा है",
+    "title_highlight": "ब्याज मुआवज़ा",
+    "source": "Supreme Court · Shyam Lal College v. Amar Nath Gupta (2026)",
+    "hook_emoji": "👴",
+    "script": [
+      {
+        "who": "A",
+        "say": "सुनीता जी, पेंशन सालों देर से मिले, तो क्या ब्याज भी मिलता है?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "सुप्रीम कोर्ट ने अभी दोहराया, रिटायरमेंट के फ़ायदे कोई ख़ैरात नहीं हैं।",
+        "react": "happy",
+        "card": {
+          "text": "रिटायरमेंट के फ़ायदे कोई ख़ैरात नहीं",
+          "highlight": "ख़ैरात नहीं"
+        }
+      },
+      {
+        "who": "B",
+        "say": "इस केस में एक कर्मचारी दो हज़ार सोलह में रिटायर हुए, पर छह साल से ज़्यादा पेंशन नहीं मिली।",
+        "react": "worried",
+        "card": {
+          "text": "छह साल से ज़्यादा पेंशन रुकी रही",
+          "highlight": "छह साल"
+        }
+      },
+      {
+        "who": "A",
+        "say": "छह साल! फिर क्या हुआ?",
+        "expr": "shocked",
+        "react": "thinking",
+        "emoji": "😮"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने छह प्रतिशत सालाना ब्याज बरकरार रखा, और कहा, ब्याज दया नहीं, मुआवज़ा है।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "6% सालाना ब्याज: दया नहीं, मुआवज़ा",
+          "highlight": "मुआवज़ा"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "और अगर नियमों में ब्याज का प्रावधान न हो, तब भी संविधान के आधार पर ब्याज माँगा जा सकता है।",
+        "react": "happy",
+        "card": {
+          "text": "नियम न हों, तब भी संविधान के आधार पर ब्याज",
+          "highlight": "संविधान"
+        }
+      },
+      {
+        "who": "A",
+        "say": "रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु को फॉलो करें। यह सिर्फ़ जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Pensioners: know your rights",
+    "cta_highlight": "know your rights"
+  },
+  "caption_instagram": "Nominee = owner? Not always. 📜 Here's what Indian law says about inheritance.\n\n⚖️ Supreme Court, Shakti Yezdani v. Jayanand Jayant Salgaonkar (2023): a nominee of shares/securities does not get absolute title. Nomination does not override succession laws\n👨‍👩‍👧 Who inherits is decided by the will, or by the succession law that applies to the family\n📜 A succession certificate covers a deceased person's debts and securities, and is granted by the District Judge where the person ordinarily lived at the time of death\n📢 The court issues notice, hears objections, and the certificate lists the specific debts and securities it covers\n\nनॉमिनी होने से आप विरासत के शेयरों के मालिक नहीं बन जाते; वारिस उत्तराधिकार कानून से तय होते हैं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #Inheritance #SuccessionCertificate #Nominee #PropertyRights #FamilyLaw #AdvocateSetu",
+  "caption_reel": "POV: your brother says being the nominee makes Papa's shares all his. 📜\n\n1️⃣ Supreme Court 2023: a nominee of shares gets no absolute title\n2️⃣ Succession law, not nomination, decides who inherits\n3️⃣ A succession certificate for debts and securities comes from the District Judge\n\nनॉमिनी अपने-आप मालिक नहीं होता।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #Inheritance #Nominee #AdvocateSetu",
+  "caption_voice_reel": "पेंशन सालों देर से मिले, तो क्या ब्याज भी मिलता है? 🔊\n\n1️⃣ Supreme Court, Shyam Lal College v. Amar Nath Gupta (December 2026)\n2️⃣ The employee retired on 31 October 2016 and was kept out of his pension for over six years\n3️⃣ The Court upheld 6% annual interest from 1 November 2016: interest is \"not out of compassion but as compensation\"\n4️⃣ Retirement benefits are not a bounty; where rules or instructions don't provide for interest, it can be claimed relying on the Constitution\n\nपेंशन कोई ख़ैरात नहीं; देरी पर ब्याज मुआवज़ा है: सुप्रीम कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #Pension #SeniorCitizens #EmployeeRights #AdvocateSetu",
+  "caption_linkedin": "Nomination is not inheritance.\n\nA common assumption in Indian families is that the nominee on a shareholding becomes its owner. The law says otherwise:\n\n• In Shakti Yezdani v. Jayanand Jayant Salgaonkar (14 December 2023), the Supreme Court held that a nominee under the Companies Act and Depositories Act does not acquire absolute title. Nomination does not override succession laws; there is no \"third mode of succession\".\n• Who inherits is determined by the will, or by the applicable succession law.\n• Under Part X of the Indian Succession Act, 1925, a succession certificate for a deceased person's debts and securities is granted by the District Judge within whose jurisdiction the deceased ordinarily resided at the time of death (s.371), after notice and hearing of objections (s.373). The certificate specifies the debts and securities it covers (s.374).\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#Inheritance #SuccessionLaw #EstatePlanning #LegalAwareness #AdvocateSetu",
+  "post_x": "Nominee = owner? Not always. 📜\n⚖️ SC 2023: nominee of shares gets no absolute title\n👨‍👩‍👧 Succession law decides heirs\n📜 Succession certificate: from the District Judge\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#Inheritance #KnowYourRights"
+}
