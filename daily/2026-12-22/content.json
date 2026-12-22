@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-22",
+  "theme": "Unclaimed bank deposits: find them on RBI's UDGAM portal and claim from your bank (RBI DEA Fund FAQ: deposits not operated / amounts unclaimed for 10+ years transferred to RBI's Depositor Education and Awareness Fund with accrued interest; customer or legal heirs can still claim from their bank, with interest for interest-bearing accounts; UDGAM udgam.rbi.org.in: register with name + mobile, search across multiple banks, claim only from the respective bank; RBI circular 1 Jan 2024: no charge to reactivate an inoperative account, KYC at any branch)",
+  "banner": {
+    "kicker": "Banking awareness",
+    "headline": "Forgotten money in an old bank account? You can still claim it",
+    "highlight": "still claim it",
+    "hindi": "पुराने बैंक खाते का भूला पैसा आज भी वापस मिल सकता है",
+    "points": [
+      "Search unclaimed deposits on RBI's UDGAM portal",
+      "Claim from your bank, even after 10 years",
+      "Legal heirs can claim too"
+    ],
+    "cta": "Know your banking rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Arjun",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#8338EC"
+      },
+      "B": {
+        "name": "Nani",
+        "skin": "medium",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#FFBE0B",
+        "glasses": true,
+        "bindi": true,
+        "earrings": true
+      }
+    },
+    "kicker": "Did you know?",
+    "hook": "When Nani finds a 15-year-old bank passbook",
+    "hook_highlight": "15-year-old",
+    "hook_hi": "15 साल पुरानी पासबुक, पैसा कहाँ गया?",
+    "hook_emoji": "📒",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Arjun, look! My old savings account. Money is still shown here.",
+        "expr": "happy",
+        "react": "shocked",
+        "emoji": "📒"
+      },
+      {
+        "who": "A",
+        "text": "Nani, after so many years, isn't that money gone?",
+        "expr": "worried",
+        "react": "worried",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "My neighbour said the bank keeps it forever. Is that true?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "Let me check what RBI says.",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what RBI says",
+    "facts": [
+      {
+        "text": "Unclaimed for 10+ years? It moves to RBI's DEA Fund",
+        "highlight": "10+ years",
+        "hi": "10+ साल बिना लेन-देन: RBI के DEA फंड में"
+      },
+      {
+        "text": "You or legal heirs can still claim it from the bank",
+        "highlight": "still claim it",
+        "hi": "आप या वारिस बैंक से पैसा ले सकते हैं"
+      },
+      {
+        "text": "Search across banks on RBI's UDGAM portal",
+        "highlight": "UDGAM portal",
+        "hi": "RBI के UDGAM पोर्टल पर खोजें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Nani, let's visit the bank tomorrow!",
+      "emoji": "🙌"
+    },
+    "cta": "Check old accounts in your family",
+    "cta_highlight": "old accounts",
+    "cta_hi": "परिवार के पुराने खाते ज़रूर जाँचें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Vikram",
+        "gender": "male",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#06D6A0",
+        "beard": true
+      },
+      "B": {
+        "name": "Neha",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "No name on your birth certificate? No deadline to add it",
+    "title_highlight": "No deadline",
+    "source": "Kerala High Court · Prashanth v. State of Kerala (2026)",
+    "hook_emoji": "📄",
+    "script": [
+      {
+        "who": "A",
+        "say": "Neha, my birth was registered without my name. The office says the deadline is over. True?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "The Kerala High Court just decided a case like that.",
+        "react": "thinking",
+        "card": {
+          "text": "Kerala High Court: Prashanth v. State of Kerala",
+          "highlight": "Kerala High Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "A forty-two year old man's birth was registered in nineteen eighty-four, without his name.",
+        "react": "shocked",
+        "card": {
+          "text": "Birth registered in 1984, but no name",
+          "highlight": "no name"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Just like me! So what did the court say?",
+        "expr": "shocked",
+        "react": "happy",
+        "emoji": "😮"
+      },
+      {
+        "who": "B",
+        "say": "The court said a person can add their own name at any time. A time limit would violate Article fourteen.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Add your own name any time: no time limit",
+          "highlight": "no time limit"
+        }
+      },
+      {
+        "who": "B",
+        "say": "And delay alone is no reason to reject. The registrar was told to issue a corrected certificate in fifteen days.",
+        "react": "happy",
+        "card": {
+          "text": "Delay alone is no reason to reject",
+          "highlight": "no reason to reject"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Good to know! Follow AdvocateSetu for daily legal awareness. General awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Your name is part of your identity",
+    "cta_highlight": "your identity"
+  },
+  "caption_instagram": "Found an old passbook at home? That money may still be yours. 📒\n\n🏦 Deposits not operated, or amounts unclaimed, for 10 years or more are moved by banks to RBI's Depositor Education and Awareness (DEA) Fund\n✅ The money isn't lost: the depositor, or legal heirs of a deceased depositor, can still claim it from the bank\n💰 Interest-bearing deposits are repaid along with interest\n🔍 Search unclaimed deposits across multiple banks on RBI's UDGAM portal (udgam.rbi.org.in), but the claim is made with the respective bank\n🔓 RBI: banks can't charge you to reactivate an inoperative account\n\nपुराने बैंक खाते का भूला पैसा आज भी वापस मिल सकता है; UDGAM पोर्टल पर खोजें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #UnclaimedDeposits #UDGAM #RBI #BankingTips #MoneyMatters #AdvocateSetu",
+  "caption_reel": "POV: Nani finds a 15-year-old passbook and thinks the money is gone. 📒\n\n1️⃣ Unclaimed for 10+ years? It moves to RBI's DEA Fund\n2️⃣ You or legal heirs can still claim it from the bank\n3️⃣ Search across banks on RBI's UDGAM portal\n\nपरिवार के पुराने बैंक खाते ज़रूर जाँचें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #UnclaimedDeposits #RBI #AdvocateSetu",
+  "caption_voice_reel": "Birth registered without your name, and told the deadline is over? 🔊\n\n1️⃣ Kerala High Court, Prashanth v. State of Kerala (December 2026)\n2️⃣ A 42-year-old man's birth was registered in 1984 without his name; his request was refused as time-barred\n3️⃣ The Court held a person can seek to add their own name in the birth register at any time; a time limit for that would be arbitrary and violate Article 14\n4️⃣ Delay alone can't be a reason to reject; the registrar was told to issue a corrected birth certificate within 15 days\n\nअपना नाम जन्म रजिस्टर में जुड़वाने की कोई समय-सीमा नहीं: केरल हाई कोर्ट।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #BirthCertificate #KeralaHighCourt #IdentityRights #AdvocateSetu",
+  "caption_linkedin": "Unclaimed bank deposits are not lost money.\n\nMany families have old savings accounts, fixed deposits or a deceased relative's account that nobody has operated for years. Key points from the Reserve Bank of India's framework:\n\n• Deposit balances not operated, or amounts unclaimed, for 10 years or more are transferred by banks to RBI's Depositor Education and Awareness (DEA) Fund, along with accrued interest.\n• The depositor, or legal heirs in the case of a deceased depositor, can still claim the amount from the bank; interest-bearing deposits are repaid with interest. The bank then claims a refund from the DEA Fund.\n• RBI's UDGAM portal (udgam.rbi.org.in) lets registered users search unclaimed deposits across multiple banks in one place. Claims are made with the respective bank.\n• Under RBI's revised instructions of 1 January 2024, banks may not levy charges for reactivating an inoperative account.\n\nA useful year-end task: check old passbooks and accounts in your family.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#UnclaimedDeposits #RBI #PersonalFinance #LegalAwareness #AdvocateSetu",
+  "post_x": "Old passbook at home? 📒\n🏦 10+ yrs unclaimed → RBI's DEA Fund, not lost\n✅ You or legal heirs can still claim from the bank\n🔍 Search on RBI's UDGAM portal\n\nAwareness, not legal advice.\nhttps://advocatesetu.com\n#UnclaimedDeposits #KnowYourRights"
+}
