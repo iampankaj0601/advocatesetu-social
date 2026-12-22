@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "palette": {"story": "punch", "voice_reel": "sunset"},
+  "instagram_carousel": {"media_id": "17985513423139689"},
+  "instagram_story_post": {"media_id": "18139675225839608", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18083307098762634", "duration_s": 27.0},
+  "instagram_story_reel": {"media_id": "18461828863133589", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18096250679217826", "lang": "en", "topic": "Kerala HC Prashanth v. State of Kerala (Dec 2026): a person can seek to add their own name to the birth register at any time; time limit arbitrary, violates Art. 14; delay no ground to reject; corrected certificate in 15 days", "duration_s": 43.4, "thumb_offset_ms": 7600, "voices": "hm_omega,hf_alpha"},
+  "instagram_story_voice_reel": {"media_id": "18092926865290399", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7540989537959870464"},
+  "facebook": "skipped: no Facebook Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data paused twice (Free plan allows 1 account; 3 connected)",
+  "blog": "blog/unclaimed-bank-deposits-udgam-portal-how-to-claim-india.md"
+}
