@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-23",
+  "theme": "Women, police questioning and arrest: protections under the BNSS 2023 (s.179(1) proviso: a woman, a male under 15 or above 60, a mentally/physically disabled person or a person with acute illness can't be required to attend anywhere other than where they reside; may attend the station if willing; s.43(1) proviso: woman's submission to custody on oral intimation presumed, police officer shall not touch her unless circumstances require or the officer is female; s.43(5): save in exceptional circumstances no woman arrested after sunset and before sunrise; then a woman police officer, by written report, obtains prior permission of the Magistrate of the first class)",
+  "banner": {
+    "kicker": "Women's rights",
+    "headline": "Police calling a woman to the station? Know these protections",
+    "highlight": "these protections",
+    "hindi": "पुलिस पूछताछ: महिलाओं के अधिकार जानें",
+    "points": [
+      "Women witnesses questioned at home",
+      "No night arrest, save exceptional cases",
+      "Night arrest needs Magistrate's permission"
+    ],
+    "cta": "Know your rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Lakshmi",
+        "skin": "deep",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "bindi": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Sandeep",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      }
+    },
+    "kicker": "Did you know?",
+    "hook": "When police call a woman to the station at night",
+    "hook_highlight": "at night",
+    "hook_hi": "रात में पुलिस थाने बुलाए तो?",
+    "hook_emoji": "📞",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "A police officer called. They want me at the station tonight as a witness.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "📞"
+      },
+      {
+        "who": "B",
+        "text": "Tonight? You only saw the scooter theft outside our shop!",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😮"
+      },
+      {
+        "who": "A",
+        "text": "Do women witnesses always have to go to the station?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Let's check what the new criminal law says.",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "A woman witness can't be required to go to the station; asked at home",
+        "highlight": "asked at home",
+        "hi": "महिला गवाह को थाने बुलाना ज़रूरी नहीं, पूछताछ घर पर"
+      },
+      {
+        "text": "No woman arrested after sunset, before sunrise, save exceptional cases",
+        "highlight": "after sunset",
+        "hi": "सूर्यास्त के बाद गिरफ़्तारी नहीं, असाधारण मामले छोड़कर"
+      },
+      {
+        "text": "Night arrest needs a woman officer and Magistrate's prior permission",
+        "highlight": "prior permission",
+        "hi": "रात की गिरफ़्तारी: मजिस्ट्रेट की पूर्व अनुमति ज़रूरी"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Good to know my rights as a witness!",
+      "emoji": "🙌"
+    },
+    "cta": "Know your rights when police call",
+    "cta_highlight": "Know your rights",
+    "cta_hi": "पुलिस बुलाए तो अपने अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Meenal",
+        "gender": "female",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "brown",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "Rohit",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "glasses": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Divorce case: either spouse can seek interim maintenance",
+    "title_highlight": "either spouse",
+    "source": "Allahabad High Court · Renu Yadav v. Dharmendra Yadav (2026)",
+    "hook_emoji": "⚖️",
+    "script": [
+      {
+        "who": "A",
+        "say": "रोहित भैया, हस्बैंड ने डिवोर्स फाइल किया है। क्या मैं केस के दौरान मेंटेनेंस माँग सकती हूँ?",
+        "show": "Rohit bhaiya, husband ne divorce file kiya hai. Kya main case ke dauraan maintenance maang sakti hoon?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "इलाहाबाद हाई कोर्ट ने अभी ऐसा ही केस डिसाइड किया।",
+        "show": "Allahabad High Court ne abhi aisa hi case decide kiya.",
+        "react": "thinking",
+        "card": {
+          "text": "Allahabad HC: Renu Yadav v. Dharmendra Yadav",
+          "highlight": "Allahabad HC"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "फैमिली कोर्ट ने कहा था, सेक्शन चौबीस में सिर्फ़ केस फाइल करने वाला ही माँग सकता है।",
+        "show": "Family court ne kaha tha, Section 24 mein sirf case file karne wala hi maang sakta hai.",
+        "react": "shocked",
+        "card": {
+          "text": "Family court: sirf case file karne wala maang sakta hai",
+          "highlight": "sirf case file karne wala"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो क्या वो सही था?",
+        "show": "Toh kya woh sahi tha?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "नहीं। हाई कोर्ट ने कहा, पति हो या पत्नी, जिसकी अपनी इनकम काफ़ी नहीं, वो इंटरिम मेंटेनेंस माँग सकता है, केस चाहे किसी ने फाइल किया हो।",
+        "show": "Nahi. Pati ho ya patni, jiski apni income kaafi nahi, woh interim maintenance maang sakta hai, case chahe kisi ne file kiya ho.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Pati ya patni: koi bhi interim maintenance maang sakta hai",
+          "highlight": "koi bhi"
+        }
+      },
+      {
+        "who": "B",
+        "say": "फैमिली कोर्ट का ऑर्डर रद्द हुआ, छह हफ़्ते में दोबारा फ़ैसला करने को कहा गया।",
+        "show": "Family court ka order radd hua, 6 hafte mein dobara faisla karne ko kaha gaya.",
+        "react": "happy",
+        "card": {
+          "text": "Order radd, 6 hafte mein dobara faisla",
+          "highlight": "6 hafte"
+        }
+      },
+      {
+        "who": "A",
+        "say": "बहुत काम की बात! रोज़ लीगल अवेयरनेस के लिए एडवोकेट सेतु फॉलो करें। सिर्फ़ जानकारी, लीगल एडवाइस नहीं।",
+        "show": "Bahut kaam ki baat! Roz legal awareness ke liye AdvocateSetu follow karein. Sirf jaankari, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights during a case",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Police want a woman at the station, at night? Know these protections first. 📞\n\n🏠 A woman can't be required to attend anywhere other than where she lives when police want to question her as a witness (BNSS s.179). The same applies to men under 15 or above 60, persons with a disability and persons with acute illness. She may go to the station if she is willing.\n🌙 Save in exceptional circumstances, no woman is arrested after sunset and before sunrise (BNSS s.43(5))\n📝 In such an exceptional case, a woman police officer must obtain the prior permission of a first-class Magistrate through a written report\n🙅 While arresting a woman, a male officer shall not touch her unless circumstances require it; her submission on being told orally is presumed (BNSS s.43(1))\n\nमहिला गवाह से पूछताछ उसके घर पर; रात में गिरफ़्तारी सिर्फ़ असाधारण हालात में, मजिस्ट्रेट की अनुमति से।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #WomensRights #BNSS #PoliceRights #WomenSafety #NewCriminalLaws #AdvocateSetu",
+  "caption_reel": "POV: Police call you to the station tonight as a witness. 📞\n\n1️⃣ A woman witness can't be required to go to the station; she's questioned where she lives\n2️⃣ No woman is arrested after sunset or before sunrise, save exceptional cases\n3️⃣ Such a night arrest needs a woman officer and a Magistrate's prior permission\n\nपुलिस बुलाए तो अपने अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #WomensRights #BNSS #AdvocateSetu",
+  "caption_voice_reel": "Husband ne divorce file kiya, kya wife case ke dauraan maintenance maang sakti hai? 🔊\n\n1️⃣ Allahabad High Court, Renu Yadav v. Dharmendra Yadav (December 2026)\n2️⃣ A Family Court had rejected the wife's Section 24 Hindu Marriage Act application only because she was the respondent in the husband's divorce case\n3️⃣ The High Court held that either spouse can seek interim maintenance and litigation expenses under Section 24, whoever filed the main case; 'petitioner' and 'respondent' refer to the parties to the Section 24 application\n4️⃣ The Family Court's order was quashed and it was asked to decide the application afresh within six weeks\n\nतलाक केस में पति या पत्नी, कोई भी अंतरिम भरण-पोषण माँग सकता है, केस किसी ने भी दायर किया हो।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #AllahabadHighCourt #Maintenance #FamilyLaw #AdvocateSetu",
+  "caption_linkedin": "Women, police questioning and arrest: protections every family should know.\n\nThe Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) carries specific safeguards for women:\n\n• Witnesses at home: under Section 179, a woman cannot be required to attend any place other than where she resides when police seek to examine her as a witness. The same protection covers males under 15 or above 60, persons with a mental or physical disability and persons with acute illness. She may attend the police station if she is willing.\n• No arrest at night, save in exceptional circumstances: Section 43(5) says no woman shall be arrested after sunset and before sunrise, except in exceptional circumstances.\n• Prior permission: in such a case, a woman police officer must make a written report and obtain the prior permission of the first-class Magistrate within whose jurisdiction the offence was committed or the arrest is to be made.\n• Dignity during arrest: under the proviso to Section 43(1), a woman's submission to custody on an oral intimation is presumed, and a police officer shall not touch her for the arrest unless circumstances require it or the officer is female.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#WomensRights #BNSS #CriminalLaw #LegalAwareness #AdvocateSetu",
+  "post_x": "Police call a woman to the station at night? 📞\n🏠 Women witnesses: questioned where they live (BNSS s.179)\n🌙 No arrest after sunset/before sunrise, save exceptional cases with Magistrate's nod\n\nNot legal advice.\nhttps://advocatesetu.com\n#WomensRights #KnowYourRights"
+}
