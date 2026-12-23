@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "palette": "electric",
+  "voice_palette": "mint",
+  "instagram_carousel": {"media_id": "18586316104077184"},
+  "instagram_story_post": {"media_id": "18002121888025859", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18125192129060013"},
+  "instagram_story_reel": {"media_id": "18275416306307612", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18121888996818742", "lang": "mix", "topic": "Allahabad HC Renu Yadav v. Dharmendra Yadav (2026): either spouse can seek interim maintenance under s.24 HMA, whoever filed the divorce", "thumb_offset_ms": 7508, "duration_s": 46.0},
+  "instagram_story_voice_reel": {"media_id": "18183004819449436", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7541350465217671168", "account": "145473164"},
+  "facebook": "skipped: no facebook_organic Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data failed twice (reads paused: Free plan allows 1 account, 3 connected)",
+  "blog": "blog/woman-witness-police-station-night-arrest-rules-bnss-india.md"
+}
