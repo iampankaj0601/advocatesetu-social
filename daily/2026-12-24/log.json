@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "palette": "sunset",
+  "voice_palette": "punch",
+  "instagram_carousel": {"media_id": "18116201804224327"},
+  "instagram_story_post": {"media_id": "18121438658017424", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "17910046443352325"},
+  "instagram_story_reel": {"media_id": "18134200615885390", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18102490664671025", "lang": "hi", "topic": "SC Nem Chand Ghiya v. DCIT (15 Dec 2026): written request for VC personal hearing in faceless assessment (s.144B) can't be ignored for not clicking the portal button; assessment quashed, fresh order after hearing", "thumb_offset_ms": 9292, "duration_s": 43.7},
+  "instagram_story_voice_reel": {"media_id": "18124157957066494", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7541712839619731456", "account": "145473164"},
+  "facebook": "skipped: no facebook_organic Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data failed twice (reads paused: Free plan allows 1 account, 3 connected)",
+  "blog": "blog/gold-hallmark-huid-check-bis-care-app-india.md"
+}
