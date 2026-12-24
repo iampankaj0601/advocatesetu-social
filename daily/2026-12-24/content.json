@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-24",
+  "theme": "Buying gold jewellery: check the BIS hallmark and HUID, consumer rights (3-mark hallmark from 1 Jul 2021: BIS logo, purity, 6-digit alphanumeric HUID; sale of hallmarked gold without HUID prohibited from 31 Mar 2023; BIS CARE app 'Verify HUID' (free, Android/iOS) shows purity, article type, jeweller's name & registration number, hallmarking centre; purity short → compensation of twice the shortfall for the weight sold plus testing charges (BIS Rules 2018 r.49); test at any BIS-recognised A&H centre; bill lists item, net weight, carat/fineness, hallmarking charge; old 4-mark hallmarks remain valid)",
+  "banner": {
+    "kicker": "Consumer rights",
+    "headline": "Buying gold this season? Check the hallmark and HUID first",
+    "highlight": "hallmark and HUID",
+    "hindi": "सोना खरीदने से पहले हॉलमार्क और HUID जाँचें",
+    "points": [
+      "Look for BIS logo, purity, 6-digit HUID",
+      "Verify HUID free on BIS CARE app",
+      "Short purity? Twice the difference as compensation"
+    ],
+    "cta": "Know your rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Nasreen",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "earrings": true
+      },
+      "B": {
+        "name": "Harish",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#FFBE0B",
+        "glasses": true,
+        "beard": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When the jeweller says 'pure gold' but shows no hallmark",
+    "hook_highlight": "no hallmark",
+    "hook_hi": "ज्वेलर बोले 'शुद्ध सोना', पर हॉलमार्क नहीं?",
+    "hook_emoji": "💍",
+    "hook_expr": "thinking",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Uncle, I'm buying gold earrings for my sister's wedding next week.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "💍"
+      },
+      {
+        "who": "B",
+        "text": "Lovely! Did you check the hallmark stamped on them?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🔍"
+      },
+      {
+        "who": "A",
+        "text": "The shop just said '22 carat, trust us'. What should I look for?",
+        "expr": "worried",
+        "react": "worried",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Let's see what the BIS rules say before you pay.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "Hallmark has 3 marks: BIS logo, purity and a 6-digit HUID",
+        "highlight": "6-digit HUID",
+        "hi": "हॉलमार्क में 3 निशान: BIS लोगो, शुद्धता, 6 अंकों का HUID"
+      },
+      {
+        "text": "Verify the HUID free on the BIS CARE app before buying",
+        "highlight": "BIS CARE app",
+        "hi": "BIS CARE ऐप पर HUID मुफ़्त में जाँचें"
+      },
+      {
+        "text": "Purity found short? Compensation is twice the difference plus testing charges",
+        "highlight": "twice the difference",
+        "hi": "शुद्धता कम निकली? अंतर का दोगुना मुआवज़ा"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Checking the HUID before I pay!",
+      "emoji": "✅"
+    },
+    "cta": "Check the hallmark before you buy",
+    "cta_highlight": "Check the hallmark",
+    "cta_hi": "सोना खरीदने से पहले हॉलमार्क जाँचें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Vikram",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      },
+      "B": {
+        "name": "Ananya",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#FB5607",
+        "glasses": true,
+        "earrings": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Tax hearing request can't be ignored over a portal button",
+    "title_highlight": "can't be ignored",
+    "source": "Supreme Court · Nem Chand Ghiya v. DCIT (2026)",
+    "hook_emoji": "💻",
+    "script": [
+      {
+        "who": "A",
+        "say": "अनन्या, फेसलेस टैक्स असेसमेंट में मैंने लिखकर सुनवाई माँगी, पर पोर्टल का बटन नहीं दबाया। अब?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "सुप्रीम कोर्ट ने पंद्रह दिसंबर को ऐसे ही केस पर फ़ैसला दिया।",
+        "react": "thinking",
+        "card": {
+          "text": "सुप्रीम कोर्ट: नेम चंद घिया बनाम DCIT, 15 दिसंबर 2026",
+          "highlight": "सुप्रीम कोर्ट"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "आय में बदलाव का प्रस्ताव हो, तो टैक्सपेयर वीडियो से पर्सनल हियरिंग माँग सकता है।",
+        "react": "happy",
+        "card": {
+          "text": "आय में बदलाव का प्रस्ताव हो, तो वीडियो हियरिंग का हक़",
+          "highlight": "वीडियो हियरिंग"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर पोर्टल पर तो उसका बटन है।",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, बटन सिर्फ़ सुविधा है। लिखित अर्ज़ी नज़रअंदाज़ नहीं की जा सकती।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "बटन सिर्फ़ सुविधा, लिखित अर्ज़ी भी मान्य",
+          "highlight": "लिखित अर्ज़ी"
+        }
+      },
+      {
+        "who": "B",
+        "say": "असेसमेंट ऑर्डर रद्द हुआ, सुनवाई के बाद नया ऑर्डर पास होगा।",
+        "react": "happy",
+        "card": {
+          "text": "ऑर्डर रद्द, सुनवाई के बाद नया ऑर्डर",
+          "highlight": "ऑर्डर रद्द"
+        }
+      },
+      {
+        "who": "A",
+        "say": "काम की बात! रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु फॉलो करें। सिर्फ़ जानकारी, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a taxpayer",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Buying gold for the wedding season? Check these 3 things before you pay. 💍\n\n🔖 A BIS hallmark has 3 marks: the BIS logo, the purity grade and a 6-digit alphanumeric HUID (Hallmark Unique Identification)\n🚫 Since 31 March 2023, hallmarked gold jewellery can't be sold without a HUID\n📱 Enter the HUID in the free BIS CARE app ('Verify HUID') to see the purity, article type, the jeweller's name and registration number, and the hallmarking centre\n⚖️ If hallmarked jewellery is found less pure than marked, the buyer is entitled to compensation of twice the difference for the weight sold, plus testing charges (BIS Rules, 2018)\n🧾 Take a proper bill listing each item, net weight, carat/fineness and the hallmarking charge\n\nसोना खरीदने से पहले हॉलमार्क और HUID ज़रूर जाँचें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #GoldHallmark #HUID #BIS #JagoGrahakJago #AdvocateSetu",
+  "caption_reel": "POV: The jeweller says 'pure gold, trust us' but there's no hallmark. 💍\n\n1️⃣ A hallmark has 3 marks: BIS logo, purity and a 6-digit HUID\n2️⃣ Verify the HUID free on the BIS CARE app before buying\n3️⃣ Purity found short? Compensation is twice the difference plus testing charges\n\nसोना खरीदने से पहले हॉलमार्क जाँचें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #GoldHallmark #AdvocateSetu",
+  "caption_voice_reel": "फेसलेस टैक्स असेसमेंट में लिखकर सुनवाई माँगी, पर पोर्टल का बटन नहीं दबाया? 🔊\n\n1️⃣ Supreme Court, Nem Chand Ghiya v. Deputy Commissioner of Income Tax (judgment of 15 December 2026)\n2️⃣ In faceless assessment under Section 144B of the Income Tax Act, 1961, where a variation in income is proposed, the taxpayer can request a personal hearing by video conferencing\n3️⃣ The Court held that a written request can't be disregarded only because it wasn't made by clicking the portal's 'Seek Video Conferencing' button; the button is a convenience, not the only way\n4️⃣ The assessment order was quashed and the National Faceless e-Assessment Centre was directed to pass a fresh order after a personal hearing; no view was expressed on the merits\n\nकोर्ट ने कहा: कोई सॉफ़्टवेयर या प्रक्रिया किसी के क़ानूनी हक़ पर आख़िरी फ़ैसला नहीं कर सकती।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #IncomeTax #FacelessAssessment #Taxpayers #AdvocateSetu",
+  "caption_linkedin": "Buying gold jewellery? A quick consumer-rights checklist on BIS hallmarking.\n\n• The 3-mark hallmark: since 1 July 2021, hallmarked gold carries the BIS logo, the purity grade and a six-digit alphanumeric Hallmark Unique Identification (HUID), traceable to each article.\n• No HUID, no sale: since 31 March 2023, selling hallmarked gold jewellery or artefacts without a HUID is prohibited. Jewellery hallmarked under the older 4-mark system remains valid.\n• Verify before you pay: the free BIS CARE app (Android and iOS) has a 'Verify HUID' feature that shows the purity, article type, the jeweller's name and registration number, and the assaying and hallmarking centre.\n• If purity is short: a buyer of hallmarked jewellery found to be less pure than marked is entitled to compensation of twice the difference for the weight sold, plus testing charges (BIS Rules, 2018). Consumers can get jewellery tested at any BIS-recognised assaying and hallmarking centre.\n• Keep the bill: it should list each item, net weight, carat and fineness, and the hallmarking charge.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #GoldHallmarking #BIS #LegalAwareness #AdvocateSetu",
+  "post_x": "Buying gold? 💍\n🔖 Hallmark = BIS logo + purity + 6-digit HUID\n📱 Verify HUID free on the BIS CARE app\n⚖️ Purity short? Twice the difference + testing charges as compensation\n\nNot legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #KnowYourRights"
+}
