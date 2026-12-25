@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-25",
+  "palette": "mint",
+  "voice_palette": "electric",
+  "instagram_carousel": {"media_id": "17928355929225617"},
+  "instagram_story_post": {"media_id": "17922999252254059", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18095064266249437"},
+  "instagram_story_reel": {"media_id": "18422321074085328", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18207923347379706", "lang": "en", "topic": "SC A & Ors. v. B (17 Dec 2026, 2026 INSC 1393): s.125 CrPC maintenance; husband's loan/tax liabilities can't take precedence over maintaining wife & minor children; non-disclosure of income → adverse inference; ₹9,500 → ₹18,000 from 2018, ₹25,000 from 1 Jan 2027", "thumb_offset_ms": 6967, "duration_s": 44.8},
+  "instagram_story_voice_reel": {"media_id": "18130331735475135", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7542075466741104640", "account": "145473164"},
+  "facebook": "skipped: no facebook_organic Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data failed twice (reads paused: Free plan allows 1 account, 3 connected)",
+  "blog": "blog/charged-above-mrp-complaint-1915-legal-metrology-rules-india.md"
+}
