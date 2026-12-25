@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-25",
+  "theme": "Charged above MRP? Your rights on packaged goods, consumer rights (Legal Metrology (Packaged Commodities) Rules 2011: r.2(m) retail sale price = maximum price inclusive of all taxes; r.18(2) no retailer/wholesaler/manufacturer may sell packaged goods above the retail sale price; r.18(5) MRP can't be obliterated, smudged or altered; r.6(1) package must show maker/packer/importer, net quantity, month & year of manufacture, best before/use by where relevant, MRP, r.6(2) consumer care details; State Legal Metrology departments enforce; complain NCH 1915 / NCH app / Umang; SC Federation of Hotel & Restaurant Associations v. UoI, 12 Dec 2017: MRP rule doesn't apply to food/drinks served in hotels & restaurants)",
+  "banner": {
+    "kicker": "Consumer rights",
+    "headline": "Party shopping? No shop can charge you more than the MRP",
+    "highlight": "more than the MRP",
+    "hindi": "कोई दुकान MRP से ज़्यादा नहीं ले सकती",
+    "points": [
+      "MRP already includes all taxes",
+      "No 'cooling charge' above MRP on packaged goods",
+      "Overcharged? Complain on helpline 1915"
+    ],
+    "cta": "Know your rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Farhan",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "beard": true
+      },
+      "B": {
+        "name": "Meera",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "earrings": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When the shop adds a 'cooling charge' on your cold drinks",
+    "hook_highlight": "'cooling charge'",
+    "hook_hi": "ठंडी बोतल पर MRP से ज़्यादा पैसे?",
+    "hook_emoji": "🥤",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Meera, ₹10 extra per bottle for the party drinks. He says it's for cooling!",
+        "expr": "shocked",
+        "react": "shocked",
+        "emoji": "😳"
+      },
+      {
+        "who": "B",
+        "text": "Wait, what does the MRP on the bottle say?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🔍"
+      },
+      {
+        "who": "A",
+        "text": "₹40. He also said GST is extra on top.",
+        "expr": "worried",
+        "react": "worried",
+        "emoji": "🧾"
+      },
+      {
+        "who": "B",
+        "text": "Let's check what the MRP rules actually say.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "MRP is the maximum price, inclusive of all taxes",
+        "highlight": "inclusive of all taxes",
+        "hi": "MRP में सारे टैक्स पहले से शामिल हैं"
+      },
+      {
+        "text": "No retailer can sell packaged goods above MRP or alter it",
+        "highlight": "above MRP",
+        "hi": "पैक्ड सामान MRP से ऊपर नहीं बिक सकता"
+      },
+      {
+        "text": "Overcharged? Complain on National Consumer Helpline 1915",
+        "highlight": "1915",
+        "hi": "ज़्यादा वसूला? हेल्पलाइन 1915 पर शिकायत करें"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Paying only the MRP, thank you!",
+      "emoji": "✅"
+    },
+    "cta": "Check the MRP before you pay",
+    "cta_highlight": "Check the MRP",
+    "cta_hi": "पैसे देने से पहले MRP देखें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Pooja",
+        "gender": "female",
+        "skin": "tan",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "bindi": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Arjun",
+        "gender": "male",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#FFBE0B",
+        "glasses": true
+      }
+    },
+    "kicker": "Supreme Court judgment",
+    "title": "Home loan EMIs can't come before maintaining wife and children",
+    "title_highlight": "can't come before",
+    "source": "Supreme Court · A & Ors. v. B (2026)",
+    "hook_emoji": "⚖️",
+    "script": [
+      {
+        "who": "A",
+        "say": "Arjun, did you know the Supreme Court just spoke on maintenance for wives and children?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "Yes! On December seventeen, in a maintenance case under Section one twenty-five CrPC.",
+        "react": "thinking",
+        "card": {
+          "text": "Supreme Court · A & Ors. v. B · 17 Dec 2026",
+          "highlight": "Supreme Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "A",
+        "say": "What was the issue?",
+        "expr": "thinking",
+        "react": "happy"
+      },
+      {
+        "who": "B",
+        "say": "The husband cited his home loan and taxes. The Court said these can't come before maintaining his wife and children.",
+        "react": "shocked",
+        "card": {
+          "text": "Loan EMIs can't come before maintaining wife and kids",
+          "highlight": "can't come before"
+        }
+      },
+      {
+        "who": "B",
+        "say": "And if a husband doesn't disclose his exact income, the court may draw an adverse inference.",
+        "react": "thinking",
+        "card": {
+          "text": "Income not disclosed? Court may draw adverse inference",
+          "highlight": "adverse inference"
+        }
+      },
+      {
+        "who": "A",
+        "say": "So what happened in the end?",
+        "expr": "thinking",
+        "react": "happy"
+      },
+      {
+        "who": "B",
+        "say": "Maintenance went up from nine thousand five hundred to twenty-five thousand rupees a month.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "₹9,500 up to ₹25,000 a month from 1 Jan 2027",
+          "highlight": "₹25,000"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Follow AdvocateSetu for daily legal awareness. General awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights in maintenance cases",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Stocking up for the New Year party? No shop can charge you more than the MRP on packaged goods. 🥤\n\n🏷️ MRP (retail sale price) is the maximum price, inclusive of all taxes, so 'GST extra' on top of MRP isn't allowed\n🚫 No retailer, wholesaler or manufacturer can sell packaged goods above the MRP, so a 'cooling charge' on a packaged cold drink is not on\n✏️ The printed MRP can't be smudged, altered or covered up\n📦 Packages must show the maker/packer, net quantity, month and year of manufacture, best before date where relevant, MRP and consumer care details\n📞 Overcharged? Complain to the National Consumer Helpline 1915 (also NCH app, WhatsApp, Umang) or your State Legal Metrology department\nℹ️ Note: the Supreme Court has held that the MRP rule doesn't apply to food and drinks served in hotels and restaurants (2017)\n\nपैक्ड सामान पर MRP से ज़्यादा पैसे कोई नहीं ले सकता।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #MRP #JagoGrahakJago #LegalMetrology #NewYearShopping #AdvocateSetu",
+  "caption_reel": "POV: The shop adds a 'cooling charge' on top of the MRP. 🥤\n\n1️⃣ MRP is the maximum price, inclusive of all taxes\n2️⃣ No retailer can sell packaged goods above MRP or alter it\n3️⃣ Overcharged? Complain on National Consumer Helpline 1915\n\nपैसे देने से पहले MRP देखें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #MRP #AdvocateSetu",
+  "caption_voice_reel": "Did you know a home loan can't come before maintaining your wife and children? 🔊\n\n1️⃣ Supreme Court, A & Ors. v. B (judgment of 17 December 2026), a maintenance case under Section 125 CrPC\n2️⃣ The husband cited his house loan and taxes; the Court held such liabilities cannot take precedence over the obligation to maintain the wife and minor children\n3️⃣ If a husband doesn't disclose his exact income, the court may draw an adverse inference\n4️⃣ Maintenance was raised from ₹9,500 to ₹18,000 a month from 2018, and to ₹25,000 a month from 1 January 2027; arrears to be paid in 12 monthly instalments\n\nलोन की किस्तें पत्नी और बच्चों के भरण-पोषण से पहले नहीं आ सकतीं।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#SupremeCourt #LegalNews #KnowYourRights #Maintenance #FamilyLaw #WomensRights #AdvocateSetu",
+  "caption_linkedin": "Charged above MRP? A quick consumer-rights note for the festive shopping season.\n\n• MRP includes all taxes: under the Legal Metrology (Packaged Commodities) Rules, 2011, the retail sale price is the maximum price at which a packaged commodity may be sold to the consumer, inclusive of all taxes.\n• No sale above MRP: no retail dealer, wholesaler, manufacturer, packer or importer may sell packaged goods above the retail sale price, and the printed MRP cannot be obliterated, smudged or altered.\n• Read the label: every package must declare the maker/packer/importer, net quantity, month and year of manufacture, a best before/use by date where relevant, the MRP and consumer care details.\n• Where to complain: the National Consumer Helpline (1915, NCH app, WhatsApp, Umang) handles grievances at the pre-litigation stage; State Legal Metrology departments enforce the Rules.\n• One exception to know: the Supreme Court held in 2017 that the MRP rule does not apply to food and drinks served in hotels and restaurants.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #MRP #LegalMetrology #LegalAwareness #AdvocateSetu",
+  "post_x": "Charged above MRP? 🥤\n🏷️ MRP includes all taxes\n🚫 No shop can sell packaged goods above MRP or alter it\n📞 Complain: National Consumer Helpline 1915\n\nNot legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #KnowYourRights"
+}
