@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "palette": "punch",
+  "voice_palette": "sunset",
+  "instagram_carousel": {"media_id": "18082485959726086"},
+  "instagram_story_post": {"media_id": "18199917097398944", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18118744946523097"},
+  "instagram_story_reel": {"media_id": "18091684721708879", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "17963725161270796", "lang": "mix", "topic": "Delhi HC Chander Shekhar v. State (NCT of Delhi), 2026:DHC:11724-DB (reported 23 Dec 2026): grounds of arrest can't be a standard format, must be personal & self-explanatory; oral explanation/FIR knowledge can't cure defective written grounds; Art. 22(1) violated, remand set aside, release ordered, re-arrest only by due process", "thumb_offset_ms": 7549, "duration_s": 42.5},
+  "instagram_story_voice_reel": {"media_id": "18226119280350662", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7542438353858908161", "account": "145473164"},
+  "facebook": "skipped: no facebook_organic Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data failed twice (reads paused: Free plan allows 1 account, 3 connected)",
+  "blog": "blog/drunk-driving-fine-india-section-185-motor-vehicles-act.md"
+}
