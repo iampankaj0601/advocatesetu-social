@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-26",
+  "theme": "Drinking and driving on New Year's Eve, road safety / police rights (Motor Vehicles Act 1988 s.185 as amended 2019: offence to drive or attempt to drive with alcohol exceeding 30 mg per 100 ml of blood detected by breath analyser or other test incl. laboratory test, or under the influence of a drug to the extent of being incapable of exercising proper control; first offence imprisonment up to 6 months or fine ₹10,000 or both; second/subsequent offence imprisonment up to 2 years or fine ₹15,000 or both)",
+  "banner": {
+    "kicker": "Road safety law",
+    "headline": "New Year's Eve: drinking and driving can mean jail or a ₹10,000 fine",
+    "highlight": "₹10,000 fine",
+    "hindi": "शराब पीकर गाड़ी चलाना अपराध है",
+    "points": [
+      "Limit: 30 mg alcohol per 100 ml blood",
+      "Repeat offence: up to 2 years' jail",
+      "Driving under the influence of drugs too"
+    ],
+    "cta": "Don't drink and drive"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Ananya",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "auburn",
+        "outfit": "#FB5607",
+        "glasses": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Sameer",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When your friend says 'just two drinks, I can drive'",
+    "hook_highlight": "just two drinks",
+    "hook_hi": "'बस दो ड्रिंक्स, मैं चला लूँगा'?",
+    "hook_emoji": "🍻",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Party's over! Just two drinks, I'm totally fine to drive home.",
+        "expr": "happy",
+        "react": "worried",
+        "emoji": "🚗"
+      },
+      {
+        "who": "A",
+        "text": "Are you sure? There are breath analyser checks everywhere tonight.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Come on, what's the worst that can happen?",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "🤷"
+      },
+      {
+        "who": "A",
+        "text": "Let's check what the law actually says.",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Limit: 30 mg alcohol per 100 ml blood, checked by breath analyser",
+        "highlight": "30 mg",
+        "hi": "सीमा: 100 ml खून में 30 mg अल्कोहल"
+      },
+      {
+        "text": "First offence: up to 6 months' jail or ₹10,000 fine, or both",
+        "highlight": "₹10,000",
+        "hi": "पहली बार: 6 महीने तक जेल या ₹10,000 जुर्माना"
+      },
+      {
+        "text": "Repeat offence: up to 2 years' jail or ₹15,000 fine, or both",
+        "highlight": "₹15,000",
+        "hi": "दोबारा: 2 साल तक जेल या ₹15,000 जुर्माना"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Cab booked. We all get home safe!",
+      "emoji": "🚕"
+    },
+    "cta": "Plan your ride before the party",
+    "cta_highlight": "Plan your ride",
+    "cta_hi": "पार्टी से पहले घर लौटने का इंतज़ाम करें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Harish",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "grey",
+        "outfit": "#FF006E",
+        "beard": true
+      },
+      "B": {
+        "name": "Lata",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "bindi": true,
+        "earrings": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Grounds of arrest can't be a standard form, says Delhi HC",
+    "title_highlight": "can't be a standard form",
+    "source": "Delhi High Court · Chander Shekhar v. State (2026)",
+    "hook_emoji": "⚖️",
+    "script": [
+      {
+        "who": "A",
+        "say": "लता दीदी, क्या पुलिस अरेस्ट करते वक़्त सिर्फ़ एक छपा हुआ फॉर्म थमा सकती है?",
+        "show": "Lata didi, kya police arrest karte waqt sirf ek chhapa hua form thama sakti hai?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "दिल्ली हाई कोर्ट ने अभी इसी पर फ़ैसला दिया।",
+        "show": "Delhi High Court ne abhi isi par faisla diya.",
+        "react": "thinking",
+        "card": {
+          "text": "Delhi HC · Chander Shekhar v. State · Dec 2026",
+          "highlight": "Delhi HC"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, ग्राउंड्स ऑफ़ अरेस्ट स्टैंडर्ड फॉर्मेट में नहीं हो सकते। उनमें उसी व्यक्ति से जुड़ी बातें साफ़ लिखी होनी चाहिए।",
+        "show": "Court ne kaha, grounds of arrest standard format mein nahi ho sakte. Unmein usi vyakti se judi baatein saaf likhi honi chahiye.",
+        "react": "shocked",
+        "card": {
+          "text": "Grounds of arrest: standard format nahi, personal hone chahiye",
+          "highlight": "standard format nahi"
+        }
+      },
+      {
+        "who": "A",
+        "say": "और अगर पुलिस ज़ुबानी समझा दे तो?",
+        "show": "Aur agar police zubaani samjha de toh?",
+        "expr": "thinking",
+        "react": "happy",
+        "emoji": "🗣️"
+      },
+      {
+        "who": "B",
+        "say": "ज़ुबानी समझाना, सही लिखित ग्राउंड्स की जगह नहीं ले सकता।",
+        "show": "Zubaani samjhana, sahi likhit grounds ki jagah nahi le sakta.",
+        "react": "thinking",
+        "card": {
+          "text": "Zubaani explanation likhit grounds ki jagah nahi le sakta",
+          "highlight": "likhit grounds"
+        }
+      },
+      {
+        "who": "B",
+        "say": "इस केस में आर्टिकल बाईस का उल्लंघन माना गया। रिमांड ऑर्डर रद्द हुआ और रिहाई का आदेश दिया गया।",
+        "show": "Is case mein Article 22 ka ullanghan maana gaya. Remand order radd hua aur rihaai ka aadesh diya gaya.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Article 22 violation: remand order radd, rihaai ka aadesh",
+          "highlight": "Article 22"
+        }
+      },
+      {
+        "who": "A",
+        "say": "बहुत काम की बात! रोज़ लीगल अवेयरनेस के लिए एडवोकेट सेतु फॉलो करें। सिर्फ़ जानकारी, लीगल एडवाइस नहीं।",
+        "show": "Bahut kaam ki baat! Roz legal awareness ke liye AdvocateSetu follow karein. Sirf jaankari, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights on arrest",
+    "cta_highlight": "Know your rights"
+  },
+  "caption_instagram": "Planning to drive after the New Year party? Here's what the law says about drinking and driving. 🍻🚗\n\n🧪 It's an offence to drive (or even attempt to drive) with more than 30 mg of alcohol per 100 ml of blood, detected by a breath analyser or another test, including a lab test\n💊 Driving under the influence of a drug, so you can't control the vehicle properly, is also an offence\n⚖️ First offence: imprisonment up to 6 months, or a ₹10,000 fine, or both\n🔁 Second or subsequent offence: imprisonment up to 2 years, or a ₹15,000 fine, or both\n🚕 Plan a cab, a sober driver or a stay-over before the party starts\n\nशराब पीकर गाड़ी न चलाएँ, पार्टी से पहले घर लौटने का इंतज़ाम करें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #DontDrinkAndDrive #RoadSafety #NewYearsEve #MotorVehiclesAct #DrunkDriving #AdvocateSetu",
+  "caption_reel": "POV: Your friend says 'just two drinks, I can drive'. 🍻\n\n1️⃣ Limit: 30 mg alcohol per 100 ml blood (breath analyser)\n2️⃣ First offence: up to 6 months' jail or ₹10,000 fine, or both\n3️⃣ Repeat offence: up to 2 years' jail or ₹15,000 fine, or both\n\nपार्टी से पहले घर लौटने का इंतज़ाम करें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #DontDrinkAndDrive #RoadSafety #AdvocateSetu",
+  "caption_voice_reel": "Kya police arrest karte waqt sirf ek chhapa hua form thama sakti hai? 🔊\n\n1️⃣ Delhi High Court, Chander Shekhar v. State (NCT of Delhi), Division Bench judgment reported 23 December 2026\n2️⃣ Grounds of arrest can't be in a standard format: they must be specific to the arrested person and self-explanatory (reasons for arrest may be more general)\n3️⃣ An oral explanation, or knowing about the FIR, can't cure defective written grounds\n4️⃣ The Court found a violation of Article 22(1), set aside the remand order and ordered release, while clarifying police may re-arrest if warranted after following due process\n\nगिरफ़्तारी के आधार उसी व्यक्ति से जुड़े और लिखित होने चाहिए।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#DelhiHighCourt #LegalNews #KnowYourRights #Article22 #ArrestRights #IndianLaw #AdvocateSetu",
+  "caption_linkedin": "Ahead of New Year's Eve, a quick reminder on the law on drinking and driving.\n\n• The limit: under Section 185 of the Motor Vehicles Act, 1988, it is an offence to drive or attempt to drive with alcohol exceeding 30 mg per 100 ml of blood, detected by a breath analyser or another test, including a laboratory test.\n• Drugs count too: driving under the influence of a drug to the extent of being incapable of exercising proper control over the vehicle is also an offence.\n• First offence: imprisonment up to six months, or a fine of ₹10,000, or both.\n• Second or subsequent offence: imprisonment up to two years, or a fine of ₹15,000, or both.\n\nThe simplest step: plan a cab, a sober driver or a stay-over before the celebrations begin.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#RoadSafety #DontDrinkAndDrive #MotorVehiclesAct #LegalAwareness #AdvocateSetu",
+  "post_x": "New Year's Eve plans? 🍻🚗\n🧪 Limit: 30 mg alcohol/100 ml blood\n⚖️ 1st offence: up to 6 months' jail or ₹10,000 fine, or both\n🔁 Repeat: up to 2 yrs or ₹15,000\n🚕 Plan your ride\n\nNot legal advice.\nhttps://advocatesetu.com\n#RoadSafety #KnowYourRights"
+}
