@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-27",
+  "theme": "Missed the ITR due date? Belated return deadline 31 December 2026, tax basics (Income-tax Act 1961 s.139(4): belated return for FY 2025-26 / AY 2026-27 by 31 Dec 2026 or before assessment is completed, whichever earlier; s.234F late fee ₹5,000, max ₹1,000 if total income ≤ ₹5 lakh; interest on unpaid tax may apply; certain losses e.g. business & capital losses can't be carried forward in a late return; after 31 Dec only an updated return (ITR-U, s.139(8A)) with additional tax, which can't claim or increase a refund)",
+  "banner": {
+    "kicker": "Tax deadline",
+    "headline": "Missed your ITR deadline? File a belated return by 31 December",
+    "highlight": "31 December",
+    "hindi": "बिलेटेड ITR भरने की आख़िरी तारीख: 31 दिसंबर",
+    "points": [
+      "Late fee ₹5,000 (₹1,000 if income ≤ ₹5 lakh)",
+      "Interest on unpaid tax may also apply",
+      "After that: updated return, no refund claims"
+    ],
+    "cta": "Don't miss 31 December"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Rohan",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "glasses": true
+      },
+      "B": {
+        "name": "Meenal",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "brown",
+        "outfit": "#06D6A0",
+        "earrings": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When you realise you never filed your income tax return",
+    "hook_highlight": "never filed",
+    "hook_hi": "इनकम टैक्स रिटर्न भरना ही भूल गए?",
+    "hook_emoji": "😱",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Wait, you still haven't filed your income tax return this year?",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😳"
+      },
+      {
+        "who": "A",
+        "text": "I missed the due date months ago. Is it too late now?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Not yet, but the year is almost over.",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "⏳"
+      },
+      {
+        "who": "A",
+        "text": "And my refund is still pending! Let's check the rules.",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "A belated return for FY 2025-26 can be filed till 31 December 2026",
+        "highlight": "31 December 2026",
+        "hi": "बिलेटेड रिटर्न: 31 दिसंबर 2026 तक"
+      },
+      {
+        "text": "Late fee ₹5,000, capped at ₹1,000 if income is up to ₹5 lakh",
+        "highlight": "₹5,000",
+        "hi": "लेट फ़ीस ₹5,000, आय ₹5 लाख तक तो ₹1,000"
+      },
+      {
+        "text": "After that, an updated return (ITR-U) can't claim a refund",
+        "highlight": "can't claim a refund",
+        "hi": "उसके बाद ITR-U में रिफ़ंड नहीं मिलता"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Filing my belated return today!",
+      "emoji": "✅"
+    },
+    "cta": "Check your deadlines before they pass",
+    "cta_highlight": "Check your deadlines",
+    "cta_hi": "तारीख निकलने से पहले जाँच लें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Kamla",
+        "gender": "female",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#FF006E",
+        "bindi": true,
+        "glasses": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Imran",
+        "gender": "male",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Elderly mother can stay home, son must move out",
+    "title_highlight": "son must move out",
+    "source": "Madras High Court · Division Bench (Dec 2026)",
+    "hook_emoji": "🏠",
+    "script": [
+      {
+        "who": "A",
+        "say": "इमरान, क्या बुज़ुर्ग माँ को सताने वाले बेटे को घर छोड़ना पड़ सकता है?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "मद्रास हाई कोर्ट ने अभी ऐसे एक केस में फ़ैसला दिया।",
+        "react": "thinking",
+        "card": {
+          "text": "मद्रास हाई कोर्ट · दिसंबर 2026",
+          "highlight": "मद्रास हाई कोर्ट"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "बयासी साल की माँ की शिकायत पर, कोर्ट ने बेटे को घर ख़ाली करने का आदेश सही माना।",
+        "react": "shocked",
+        "card": {
+          "text": "बेटे को घर ख़ाली करने का आदेश बरकरार",
+          "highlight": "आदेश बरकरार"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर अगर बेटा कहे, खाना और छत तो दे रहा हूँ?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, सिर्फ़ खाना और छत काफ़ी नहीं। बुज़ुर्गों को सम्मान और सुरक्षा भी चाहिए।",
+        "react": "happy",
+        "card": {
+          "text": "सिर्फ़ खाना-छत काफ़ी नहीं, सम्मान और सुरक्षा भी",
+          "highlight": "सम्मान और सुरक्षा"
+        }
+      },
+      {
+        "who": "B",
+        "say": "माँ उस घर में पूरी ज़िंदगी रह सकती हैं।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "माँ उसी घर में पूरी ज़िंदगी रह सकती हैं",
+          "highlight": "उसी घर में"
+        }
+      },
+      {
+        "who": "A",
+        "say": "रोज़ कानूनी जानकारी के लिए एडवोकेट सेतु फॉलो करें। सिर्फ़ जानकारी, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know senior citizens' rights",
+    "cta_highlight": "senior citizens' rights"
+  },
+  "caption_instagram": "Never filed your income tax return this year? There's still a short window. 📅💸\n\n📝 A belated return for FY 2025-26 (AY 2026-27) can be filed till 31 December 2026, or before the assessment is completed, whichever is earlier\n💰 Late filing fee: ₹5,000, but not more than ₹1,000 if your total income is up to ₹5 lakh\n📈 Interest on any unpaid tax may also apply\n📉 Some losses, like business and capital losses, can't be carried forward in a late return\n🔁 After 31 December, only an updated return (ITR-U) is possible, with additional tax, and it can't be used to claim or increase a refund\n\nबिलेटेड ITR भरने की आख़िरी तारीख 31 दिसंबर है, देर न करें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #IncomeTax #ITR #BelatedReturn #TaxDeadline #ITRFiling #AdvocateSetu",
+  "caption_reel": "POV: You realise you never filed your income tax return. 😱\n\n1️⃣ Belated return for FY 2025-26: till 31 December 2026\n2️⃣ Late fee ₹5,000 (max ₹1,000 if income is up to ₹5 lakh)\n3️⃣ After that, an updated return (ITR-U) can't claim a refund\n\nबिलेटेड ITR की आख़िरी तारीख: 31 दिसंबर।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IncomeTax #ITR #AdvocateSetu",
+  "caption_voice_reel": "क्या बुज़ुर्ग माँ को परेशान करने वाले बेटे को घर छोड़ना पड़ सकता है? 🔊\n\n1️⃣ Madras High Court, Division Bench, order of 9 December 2026, under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007\n2️⃣ The Court upheld an eviction order against a son, on an 82-year-old mother's complaint, and dismissed his appeal\n3️⃣ Senior citizens' right goes beyond food and shelter: dignity, security and adequate care; offering food and shelter alone can't defeat their claim\n4️⃣ The mother may live in the house for the rest of her life; authorities were directed to carry out the eviction order\n\nबुज़ुर्गों का हक़ सिर्फ़ खाना-छत नहीं, सम्मान और सुरक्षा भी है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#MadrasHighCourt #LegalNews #KnowYourRights #SeniorCitizens #ParentsRights #IndianLaw #AdvocateSetu",
+  "caption_linkedin": "A year-end reminder for anyone who has not yet filed an income tax return for FY 2025-26 (AY 2026-27).\n\n• Belated return: under Section 139(4) of the Income-tax Act, 1961, a belated return can be filed till 31 December 2026, or before the assessment is completed, whichever is earlier.\n• Late fee: Section 234F levies a fee of ₹5,000, capped at ₹1,000 where total income does not exceed ₹5 lakh. Interest on unpaid tax may also apply.\n• Losses: certain losses, such as business and capital losses, cannot be carried forward in a return filed late.\n• After the deadline: only an updated return (ITR-U) remains, with additional tax, and it cannot be used to claim or increase a refund.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#IncomeTax #ITR #TaxDeadline #LegalAwareness #AdvocateSetu",
+  "post_x": "Haven't filed your ITR for FY 2025-26? 📅\n📝 Belated return: till 31 Dec 2026\n💰 Late fee ₹5,000 (max ₹1,000 if income ≤ ₹5 lakh)\n🔁 After that, ITR-U can't claim a refund\n\nNot legal advice.\nhttps://advocatesetu.com\n#IncomeTax #KnowYourRights"
+}
