@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "palette": "sunset",
+  "voice_palette": "punch",
+  "instagram_carousel": {"media_id": "18191216272425274"},
+  "instagram_story_post": {"media_id": "18119479738848250", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18125886557591497"},
+  "instagram_story_reel": {"media_id": "18133952737841540", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18084930239400486", "lang": "en", "topic": "Allahabad HC, Mohammed Rizwan @ Lallan v. State of U.P. (Dec 2026): every place of arrest/detention incl. makeshift thanas must have CCTV; detention unlawful, Art. 21; Rs 25,000/day compensation", "thumb_offset_ms": 7069, "duration_s": 43.9},
+  "instagram_story_voice_reel": {"media_id": "18506040448118375", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7543161529618079744", "account": "145473164"},
+  "facebook": {"skipped": "no facebook_organic Page connected in Windsor"},
+  "x": {"skipped": "no Typefully social set for @advocatesetu"},
+  "comment_replies": 0,
+  "comment_replies_note": "Windsor get_data failed twice: reads paused, Free plan allows 1 account but 3 connected (instagram 1, linkedin_organic 2)",
+  "blog": "blog/loudspeaker-time-limit-night-noise-rules-new-year-party-india.md"
+}
