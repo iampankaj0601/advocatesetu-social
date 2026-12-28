@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-28",
+  "theme": "Loud New Year parties: noise rules for loudspeakers, neighbours' rights (Noise Pollution (Regulation and Control) Rules 2000: r.5(1) loudspeaker/public address system only with written permission of the authority; r.5(2) not used at night 10 pm–6 am except closed premises like auditoria, conference rooms, community or banquet halls; r.5(3) State may allow 10 pm–12 midnight on cultural/religious festive occasions, max 15 days a calendar year; Schedule: residential 55 dB(A) day / 45 dB(A) night, day 6 am–10 pm; silence zone 100 m around hospitals, schools, courts 50/40; r.7 complaint to the authority (incl. District Magistrate / Police Commissioner) if noise exceeds the standard by 10 dB(A) or more)",
+  "banner": {
+    "kicker": "New Year noise rules",
+    "headline": "Party loudspeakers must go quiet after 10 pm, says the law",
+    "highlight": "after 10 pm",
+    "hindi": "10 बजे के बाद लाउडस्पीकर बंद",
+    "points": [
+      "Written permission needed first",
+      "Till midnight: max 15 festive days",
+      "Homes: 55 dB day, 45 dB night"
+    ],
+    "cta": "Celebrate, but know the limits"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Farah",
+        "skin": "tan",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "earrings": true
+      },
+      "B": {
+        "name": "Dev",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#3A86FF",
+        "beard": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "When your neighbour's New Year party DJ starts at midnight",
+    "hook_highlight": "starts at midnight",
+    "hook_hi": "आधी रात को DJ शुरू?",
+    "hook_emoji": "🔊",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Big terrace party on New Year's Eve! DJ till 3 am, you're invited!",
+        "expr": "happy",
+        "react": "worried",
+        "emoji": "🎉"
+      },
+      {
+        "who": "A",
+        "text": "Till 3 am? My grandmother sleeps right next door.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "text": "Relax, it's New Year. Surely there are no limits on one night?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤷"
+      },
+      {
+        "who": "A",
+        "text": "Actually there are noise rules. Let's check them first.",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "📱"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Loudspeakers need written permission and must stop from 10 pm to 6 am",
+        "highlight": "10 pm to 6 am",
+        "hi": "रात 10 से सुबह 6 तक बंद"
+      },
+      {
+        "text": "States may allow till midnight, max 15 festive days a year",
+        "highlight": "max 15 days",
+        "hi": "आधी रात तक छूट: साल में 15 दिन"
+      },
+      {
+        "text": "Residential noise limit: 55 dB by day, 45 dB at night",
+        "highlight": "45 dB at night",
+        "hi": "दिन में 55, रात में 45 डेसिबल"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Party early, music down by ten!",
+      "emoji": "🎶"
+    },
+    "cta": "Celebrate loud, but within the law",
+    "cta_highlight": "within the law",
+    "cta_hi": "जश्न मनाइए, पर नियमों के साथ"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Rakesh",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "bald",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "glasses": true,
+        "beard": true
+      },
+      "B": {
+        "name": "Nisha",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "auburn",
+        "outfit": "#8338EC",
+        "earrings": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Even makeshift police stations must have CCTV",
+    "title_highlight": "must have CCTV",
+    "source": "Allahabad High Court · Mohammed Rizwan @ Lallan v. State of U.P. (2026)",
+    "hook_emoji": "📹",
+    "script": [
+      {
+        "who": "A",
+        "say": "Nisha, did you know even a makeshift police station must have CCTV cameras?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "Yes! The Allahabad High Court said this in December 2026.",
+        "react": "thinking",
+        "card": {
+          "text": "Allahabad High Court · December 2026",
+          "highlight": "Allahabad High Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "Any place where a person can be arrested or detained must be under CCTV coverage.",
+        "react": "shocked",
+        "card": {
+          "text": "Every place of arrest or detention needs CCTV",
+          "highlight": "needs CCTV"
+        }
+      },
+      {
+        "who": "A",
+        "say": "But what if the police say it was only a temporary thana?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "The court rejected that. It held the man's detention unlawful, a violation of Article twenty-one.",
+        "react": "shocked",
+        "card": {
+          "text": "Detention held unlawful, Article 21 violated",
+          "highlight": "unlawful"
+        }
+      },
+      {
+        "who": "B",
+        "say": "It ordered his release, and twenty-five thousand rupees compensation for every day he was held.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "₹25,000 compensation for each day of detention",
+          "highlight": "₹25,000"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights in custody",
+    "cta_highlight": "your rights"
+  },
+  "caption_instagram": "Planning a loud New Year's Eve party? The noise rules don't take the night off. 🔊🎉\n\n📢 Loudspeakers and public address systems need written permission from the authority\n🌙 They can't be used at night, 10 pm to 6 am, except in closed premises like banquet or community halls\n🎆 A State may allow loudspeakers till 12 midnight on cultural or religious festive occasions, but only up to 15 days in a calendar year\n🏠 Residential areas: noise limit 55 dB by day and 45 dB at night (day = 6 am to 10 pm)\n🏥 Silence zones, 100 m around hospitals, schools and courts: 50 dB by day, 40 dB at night\n📞 If noise exceeds the limit by 10 dB or more, you can complain to the designated authority, such as the police\n\nरात 10 बजे के बाद लाउडस्पीकर बंद रखना नियम है, जश्न मनाइए पर पड़ोसियों का भी ध्यान रखिए।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #NewYearsEve #NoisePollution #NewYear2027 #Neighbours #CitizenRights #AdvocateSetu",
+  "caption_reel": "POV: Your neighbour's New Year party DJ starts at midnight. 🔊\n\n1️⃣ Loudspeakers need written permission and must stop 10 pm to 6 am\n2️⃣ States may allow till midnight on festive occasions, max 15 days a year\n3️⃣ Residential limit: 55 dB by day, 45 dB at night\n\nरात 10 बजे के बाद लाउडस्पीकर बंद, यही नियम है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #NewYearsEve #NoisePollution #AdvocateSetu",
+  "caption_voice_reel": "Did you know even a makeshift police station must have CCTV cameras? 🔊\n\n1️⃣ Allahabad High Court, Division Bench, Mohammed Rizwan @ Lallan v. State of U.P. (December 2026)\n2️⃣ Every place where a person can be arrested or detained must be under CCTV coverage, so that no citizen is detained unlawfully; a 'makeshift thana' is no excuse\n3️⃣ With no CCTV record, the Court held the detention unlawful from the start, a violation of Article 21, and ordered release\n4️⃣ Compensation of ₹25,000 per day of detention was ordered; the State may recover it from the salaries of the erring officers\n\nहिरासत की हर जगह पर CCTV ज़रूरी है, यही हाई कोर्ट ने कहा।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#AllahabadHighCourt #LegalNews #KnowYourRights #PoliceCustody #CCTV #Article21 #AdvocateSetu",
+  "caption_linkedin": "As New Year's Eve approaches, a quick reminder that celebrations are subject to the Noise Pollution (Regulation and Control) Rules, 2000.\n\n• Permission: a loudspeaker or public address system can be used only after obtaining written permission from the authority.\n• Night hours: they cannot be used between 10 pm and 6 am, except in closed premises such as auditoria, conference rooms, community halls and banquet halls.\n• Festive relaxation: a State Government may permit use between 10 pm and 12 midnight on cultural or religious festive occasions, for not more than 15 days in a calendar year.\n• Limits: ambient noise standards for residential areas are 55 dB(A) by day and 45 dB(A) at night; silence zones around hospitals, educational institutions and courts are 50 and 40 dB(A).\n• Complaints: where noise exceeds the applicable standard by 10 dB(A) or more, a complaint can be made to the designated authority.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#NoisePollution #NewYearsEve #LegalAwareness #CitizenRights #AdvocateSetu",
+  "post_x": "Loud New Year party planned? 🔊\n📢 Loudspeakers need written permission\n🌙 Off from 10 pm to 6 am (State may allow till midnight, max 15 days/yr)\n🏠 Homes: 55 dB day, 45 dB night\n\nNot legal advice.\nhttps://advocatesetu.com\n#NewYearsEve #KnowYourRights"
+}
