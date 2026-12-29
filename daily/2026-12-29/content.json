@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-29",
+  "theme": "Protect your Aadhaar: lock biometrics, check authentication history, share masked Aadhaar (UIDAI FAQs: fingerprint, iris and face can be locked via UIDAI website/myAadhaar or mAadhaar, registered mobile number essential; while locked, biometric authentication fails (error 330); unlock temporarily or disable locking any time; authentication history shows last 6 months, 50 records at a time, select date range for more; masked Aadhaar hides first 8 digits, only last 4 visible; UIDAI helpline 1947, 24x7 IVRS, grievance on myaadhaar.uidai.gov.in; money lost to fraud → 1930 / cybercrime.gov.in)",
+  "banner": {
+    "kicker": "Aadhaar safety",
+    "headline": "You can lock your Aadhaar fingerprints, iris and face online",
+    "highlight": "lock your Aadhaar",
+    "hindi": "आधार बायोमेट्रिक ऑनलाइन लॉक करें",
+    "points": [
+      "Needs your registered mobile number",
+      "Check 6-month authentication history",
+      "Share masked Aadhaar only"
+    ],
+    "cta": "Lock it. Check it."
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Harish",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#FFBE0B",
+        "glasses": true
+      },
+      "B": {
+        "name": "Ananya",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#FF006E",
+        "earrings": true
+      }
+    },
+    "kicker": "Nobody tells you",
+    "hook": "Nobody tells you your Aadhaar fingerprints can be locked",
+    "hook_highlight": "can be locked",
+    "hook_hi": "आधार फिंगरप्रिंट लॉक हो सकते हैं",
+    "hook_emoji": "🔒",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Papa, why give a full Aadhaar photocopy to every shop?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🧐"
+      },
+      {
+        "who": "A",
+        "text": "Everyone asks. What harm can a photocopy do?",
+        "expr": "thinking",
+        "react": "worried",
+        "emoji": "🤷"
+      },
+      {
+        "who": "B",
+        "text": "Aadhaar has safety settings most people never use.",
+        "expr": "worried",
+        "react": "shocked",
+        "emoji": "📱"
+      },
+      {
+        "who": "A",
+        "text": "Show me right now!",
+        "expr": "shocked",
+        "react": "happy",
+        "emoji": "😮"
+      }
+    ],
+    "reveal": "Here's what UIDAI says",
+    "facts": [
+      {
+        "text": "Lock fingerprint, iris and face on UIDAI website or mAadhaar app",
+        "highlight": "fingerprint, iris and face",
+        "hi": "फिंगरप्रिंट, आइरिस और फेस लॉक करें"
+      },
+      {
+        "text": "Check your Aadhaar authentication history for the last 6 months",
+        "highlight": "last 6 months",
+        "hi": "पिछले 6 महीने की हिस्ट्री देखें"
+      },
+      {
+        "text": "Share masked Aadhaar: only the last 4 digits show",
+        "highlight": "last 4 digits",
+        "hi": "मास्क्ड आधार: सिर्फ़ आखिरी 4 अंक"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Biometrics locked, full photocopies stopped!",
+      "emoji": "🔐"
+    },
+    "cta": "Protect your Aadhaar from misuse",
+    "cta_highlight": "Protect your Aadhaar",
+    "cta_hi": "अपने आधार को सुरक्षित रखें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Gita",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "bindi": true,
+        "earrings": true
+      },
+      "B": {
+        "name": "Imran",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#3A86FF",
+        "beard": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Heart attack at work can be an employment accident",
+    "title_highlight": "employment accident",
+    "source": "Himachal Pradesh High Court · Union of India v. Dil Bahadur (2026)",
+    "hook_emoji": "💼",
+    "script": [
+      {
+        "who": "A",
+        "say": "इमरान, काम करते हुए हार्ट अटैक आए, तो क्या कंपनसेशन मिल सकता है?",
+        "show": "Imran, kaam karte hue heart attack aaye, toh kya compensation mil sakta hai?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "हिमाचल प्रदेश हाई कोर्ट ने अठारह दिसंबर को ऐसे केस का फ़ैसला दिया।",
+        "show": "Himachal Pradesh High Court ne 18 December ko aise hi case mein faisla diya.",
+        "react": "thinking",
+        "card": {
+          "text": "Himachal Pradesh High Court · 18 Dec 2026",
+          "highlight": "High Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "ऊँचाई पर भारी काम करते हुए एक मज़दूर को हार्ट अटैक आया। कोर्ट ने कहा, काम से ट्रिगर हुआ अटैक एम्प्लॉयमेंट एक्सीडेंट हो सकता है।",
+        "show": "Kaam ne heart attack trigger kiya, toh yeh employment accident ho sakta hai.",
+        "react": "shocked",
+        "card": {
+          "text": "Work-triggered heart attack can be an employment accident",
+          "highlight": "employment accident"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर वो तो कैज़ुअल लेबरर थीं, परमानेंट नहीं।",
+        "show": "Par woh toh casual labourer thi, permanent nahi.",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने यह दलील नहीं मानी, एक्ट लागू हुआ।",
+        "show": "Court ne yeh daleel nahi maani, Act laagu hua.",
+        "react": "shocked",
+        "card": {
+          "text": "'Casual labourer' argument rejected, Act applied",
+          "highlight": "rejected"
+        }
+      },
+      {
+        "who": "B",
+        "say": "परिवार को छह लाख चौवालीस हज़ार रुपये, बारह परसेंट ब्याज के साथ, मिलने का आदेश बरकरार रहा।",
+        "show": "Family ko ₹6.44 lakh, 12% interest ke saath, dene ka order barkaraar raha.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "₹6.44 lakh compensation + 12% interest upheld",
+          "highlight": "₹6.44 lakh"
+        }
+      },
+      {
+        "who": "A",
+        "say": "डेली लीगल अवेयरनेस के लिए एडवोकेट सेतु फ़ॉलो करें। यह जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "show": "Follow AdvocateSetu for daily legal awareness. General awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights at work",
+    "cta_highlight": "rights at work"
+  },
+  "caption_instagram": "Your Aadhaar fingerprints can be locked, and most people never do it. 🔒\n\n👆 Lock your fingerprint, iris and face biometrics on the UIDAI website (myAadhaar) or the mAadhaar app; a registered mobile number is essential\n🚫 While locked, nobody can authenticate with your biometrics; you can unlock temporarily or disable the lock any time\n📜 Check your Aadhaar authentication history for the last 6 months (50 records at a time, pick a date range for more)\n🙈 Share a masked Aadhaar: the first 8 digits are hidden, only the last 4 show\n📞 UIDAI helpline 1947 (24x7 IVRS); money lost to fraud? Call 1930 or report on cybercrime.gov.in\n\nअपने आधार बायोमेट्रिक लॉक करें और हर जगह पूरी फोटोकॉपी देने से बचें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #Aadhaar #CyberSafety #DigitalIndia #FraudAlert #UIDAI #AdvocateSetu",
+  "caption_reel": "POV: You find out your Aadhaar fingerprints can be locked. 🔒\n\n1️⃣ Lock fingerprint, iris and face on the UIDAI website or mAadhaar app\n2️⃣ Check your authentication history for the last 6 months\n3️⃣ Share masked Aadhaar: only the last 4 digits show\n\nआधार बायोमेट्रिक लॉक करें, सुरक्षित रहें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #Aadhaar #CyberSafety #AdvocateSetu",
+  "caption_voice_reel": "Kaam karte hue heart attack aaye, toh kya compensation mil sakta hai? 🔊\n\n1️⃣ Himachal Pradesh High Court, Union of India v. Dil Bahadur (decided 18 December 2026), under the Employees' Compensation Act, 1923\n2️⃣ A labourer died of a heart attack while doing strenuous work at high altitude; the Court held that a heart attack triggered or accelerated by such work can be an employment accident\n3️⃣ The argument that a casual labourer falls outside the Act was rejected\n4️⃣ The award of ₹6.44 lakh compensation with 12% annual interest to the family was upheld\n\nकाम की वजह से हुआ हार्ट अटैक भी एम्प्लॉयमेंट एक्सीडेंट हो सकता है, यही हाई कोर्ट ने कहा।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #EmployeeRights #WorkerRights #EmployeesCompensation #AdvocateSetu",
+  "caption_linkedin": "Aadhaar is now part of almost every transaction, yet few people use the safety features UIDAI provides.\n\n• Biometric lock: fingerprint, iris and face biometrics can be locked through the UIDAI website (myAadhaar) or the mAadhaar app. A registered mobile number is essential. While locked, biometric authentication cannot be performed; the holder can unlock temporarily or disable the lock.\n• Authentication history: holders can view the authentication records of the last 6 months, 50 at a time, with a date-range filter for more.\n• Masked Aadhaar: the first 8 digits are replaced with 'xxxx-xxxx' and only the last 4 digits are visible.\n• Help: UIDAI's helpline 1947 offers a 24x7 IVRS, and grievances can be raised on myaadhaar.uidai.gov.in. For money lost to cyber fraud, call 1930 or report on cybercrime.gov.in.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#Aadhaar #CyberSecurity #DigitalIndia #LegalAwareness #AdvocateSetu",
+  "post_x": "Your Aadhaar fingerprints can be locked 🔒\n👆 Lock fingerprint, iris & face: UIDAI site or mAadhaar\n📜 Check 6-month authentication history\n🙈 Share masked Aadhaar (last 4 digits)\n📞 Helpline 1947\n\nNot legal advice.\nhttps://advocatesetu.com\n#Aadhaar #KnowYourRights"
+}
