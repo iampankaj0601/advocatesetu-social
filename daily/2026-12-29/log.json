@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "instagram_carousel": {"media_id": "18031099697928415"},
+  "instagram_story_post": {"media_id": "18110965574398715", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18036313991688271"},
+  "instagram_story_reel": {"media_id": "18051630650836535", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18007411347030913", "lang": "mix", "topic": "HP High Court, Union of India v. Dil Bahadur (18 Dec 2026): work-triggered heart attack can be an employment accident; casual labourer covered; ₹6.44 lakh + 12% interest upheld", "duration_s": 46.3, "thumb_offset_ms": 6432},
+  "instagram_story_voice_reel": {"media_id": "18117906368632876", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7543524571463782400", "account": "145473164"},
+  "facebook": "skipped: no facebook_organic Page connected in Windsor",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "palette": {"story": "mint", "voice_reel": "electric"},
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor get_data failed twice (reads paused: Free plan allows 1 account, 3 connected)",
+  "blog": "blog/aadhaar-biometric-lock-authentication-history-masked-aadhaar.md"
+}
