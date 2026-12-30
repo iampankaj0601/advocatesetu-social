@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-30",
+  "palette": "punch",
+  "voice_palette": "sunset",
+  "instagram_carousel": {"media_id": "17997660120084722"},
+  "instagram_story_post": {"media_id": "18118249070175357", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "17925154602498934"},
+  "instagram_story_reel": {"media_id": "17890475238511307", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18058413872600100", "lang": "hi", "topic": "Calcutta HC Jhantu Sarkar v. Union of India (Dec 2026): tattoo-removal scar alone not a disqualification for CAPF candidate", "duration_s": 41.5, "thumb_offset_ms": 7072},
+  "instagram_story_voice_reel": {"media_id": "18027713156956690", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7543886746686582784", "account": "145473164"},
+  "facebook": "skipped: no Facebook Page connected in Windsor.ai",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor.ai get_data paused twice (Free plan allows 1 account, 3 connected)",
+  "blog": "blog/new-electricity-connection-time-limit-meter-complaint-consumer-rights-india.md"
+}
