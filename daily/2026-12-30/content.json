@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-30",
+  "theme": "Electricity consumer rights: time limits for a new connection, wrong meter readings, EV connection, complaints (Electricity (Rights of Consumers) Rules 2020 as amended 22 Feb 2024: new connection/modification within 3 days metro, 7 days other municipal areas, 15 days rural, 30 days hilly rural; meter reading doesn't match consumption → additional check meter within 5 days, verifies consumption for at least 3 months; separate connection for EV charging; online applications; centralised 24x7 toll-free call centre; doorstep services for senior citizens; CGRF resolves grievances within max 45 days; automatic compensation for remotely monitorable delays; Nov 2026 revised draft amendment not yet in force)",
+  "banner": {
+    "kicker": "Electricity rights",
+    "headline": "New electricity connection? Your discom has a legal deadline",
+    "highlight": "legal deadline",
+    "hindi": "नया बिजली कनेक्शन तय समय में देना ज़रूरी",
+    "points": [
+      "Metro cities: within 3 days",
+      "Wrong meter reading? Check meter in 5 days",
+      "24x7 toll-free complaint call centre"
+    ],
+    "cta": "Know your power rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Meenal",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "earrings": true
+      },
+      "B": {
+        "name": "Joseph",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#06D6A0",
+        "beard": true,
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "POV: Your new flat has had no electricity for weeks",
+    "hook_highlight": "no electricity",
+    "hook_hi": "नए फ्लैट में हफ़्तों से बिजली नहीं?",
+    "hook_emoji": "🕯️",
+    "hook_expr": "worried",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Still using candles, Meenal? Didn't you apply for a connection?",
+        "react": "worried",
+        "emoji": "🕯️"
+      },
+      {
+        "who": "A",
+        "text": "Applied online weeks ago. They keep saying it takes time.",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😩"
+      },
+      {
+        "who": "B",
+        "text": "There are consumer rules with time limits for this, you know.",
+        "expr": "thinking",
+        "react": "shocked",
+        "emoji": "📜"
+      },
+      {
+        "who": "A",
+        "text": "Wait, there's a deadline? Show me!",
+        "expr": "shocked",
+        "react": "happy",
+        "emoji": "😮"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "New connection: 3 days in metros, 7 municipal, 15 rural",
+        "highlight": "3 days",
+        "hi": "मेट्रो में 3 दिन, नगर में 7, गाँव में 15"
+      },
+      {
+        "text": "Wrong meter reading? Check meter installed within 5 days",
+        "highlight": "within 5 days",
+        "hi": "गलत रीडिंग? 5 दिन में चेक मीटर"
+      },
+      {
+        "text": "Discoms must run a 24x7 toll-free call centre",
+        "highlight": "24x7 toll-free",
+        "hi": "शिकायत के लिए 24x7 टोल-फ्री नंबर"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Complaint logged, reference number saved!",
+      "emoji": "📝"
+    },
+    "cta": "Know your rights as a power consumer",
+    "cta_highlight": "power consumer",
+    "cta_hi": "बिजली उपभोक्ता के अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Karan",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FB5607"
+      },
+      "B": {
+        "name": "Lakshmi",
+        "gender": "female",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#FFBE0B",
+        "earrings": true,
+        "bindi": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Tattoo-removal scar alone can't make a CAPF candidate unfit",
+    "title_highlight": "Tattoo-removal scar",
+    "source": "Calcutta High Court · Jhantu Sarkar v. Union of India (2026)",
+    "hook_emoji": "💪",
+    "script": [
+      {
+        "who": "A",
+        "say": "दीदी, टैटू हटवाया पर निशान रह गया। क्या फ़ोर्स की भर्ती में दिक्कत होगी?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "कलकत्ता हाई कोर्ट ने अभी ऐसे ही केस में फ़ैसला दिया।",
+        "react": "thinking",
+        "card": {
+          "text": "कलकत्ता हाई कोर्ट · दिसंबर 2026",
+          "highlight": "कलकत्ता हाई कोर्ट"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "एक सी ए पी एफ उम्मीदवार को इसी निशान पर अनफ़िट कहा गया था। कोर्ट ने कहा, हटाए गए टैटू का निशान अकेले अयोग्यता नहीं है।",
+        "react": "happy",
+        "card": {
+          "text": "हटाए गए टैटू का निशान अकेले अयोग्यता नहीं",
+          "highlight": "अयोग्यता नहीं"
+        }
+      },
+      {
+        "who": "A",
+        "say": "टैटू होना ही मना है क्या?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🧐"
+      },
+      {
+        "who": "B",
+        "say": "पूरी रोक नहीं है, टैटू की जगह और साइज़ देखे जाते हैं।",
+        "react": "shocked",
+        "card": {
+          "text": "टैटू पर पूरी रोक नहीं, जगह और साइज़ देखे जाते हैं",
+          "highlight": "पूरी रोक नहीं"
+        }
+      },
+      {
+        "who": "B",
+        "say": "उसे फ़िट मानकर, चार हफ़्ते में नियुक्ति के कदम उठाने का आदेश हुआ।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "फ़िट माना गया, 4 हफ़्ते में नियुक्ति का आदेश",
+          "highlight": "4 हफ़्ते"
+        }
+      },
+      {
+        "who": "A",
+        "say": "डेली लीगल अवेयरनेस के लिए एडवोकेट सेतु फ़ॉलो करें। यह जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights in recruitment",
+    "cta_highlight": "rights in recruitment",
+    "speed": 1.05
+  },
+  "caption_instagram": "Waiting weeks for a new electricity connection? The rules set a deadline. ⚡\n\n🏙️ New connection or modification: within 3 days in metro cities, 7 days in other municipal areas, 15 days in rural areas (30 days in hilly rural areas)\n🔌 Meter reading doesn't match your use? The discom must install a check meter within 5 days of your complaint and verify consumption for at least 3 months\n🚗 You can get a separate connection for EV charging\n📞 Every discom must run a 24x7 toll-free call centre; you can apply online, and senior citizens get doorstep services\n🧾 Unresolved? The Consumer Grievance Redressal Forum must decide within 45 days\n\n(Electricity (Rights of Consumers) Rules, 2020, as amended in 2024)\n\nनया बिजली कनेक्शन तय समय में देना ज़रूरी है, अपने अधिकार जानें।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #ConsumerRights #Electricity #ElectricityBill #PowerConsumer #NewFlat #AdvocateSetu",
+  "caption_reel": "POV: Your new flat has had no electricity for weeks. 🕯️\n\n1️⃣ New connection: 3 days in metros, 7 in other municipal areas, 15 in rural areas\n2️⃣ Wrong meter reading? Check meter within 5 days of complaint\n3️⃣ Discoms must run a 24x7 toll-free call centre\n\nबिजली उपभोक्ता के अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #ConsumerRights #Electricity #AdvocateSetu",
+  "caption_voice_reel": "टैटू हटवाया, निशान रह गया, तो क्या फ़ोर्स की भर्ती में दिक्कत होगी? 🔊\n\n1️⃣ Calcutta High Court (Division Bench), Jhantu Sarkar v. Union of India, December 2026\n2️⃣ A CAPF candidate was declared medically unfit over a tattoo on his forearm and, after removal, the scar left behind\n3️⃣ The Court held that a scar left after a tattoo is removed is not, by itself, a disqualification; the guidelines have no absolute ban on tattoos, and size and placement matter\n4️⃣ The medical board findings were set aside; the candidate is to be treated as fit and steps taken to appoint him within 4 weeks\n\nहटाए गए टैटू का निशान अकेले अयोग्यता नहीं, यही हाई कोर्ट ने कहा।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #CAPF #Recruitment #Tattoo #AdvocateSetu",
+  "caption_linkedin": "Many new homeowners and tenants wait weeks for an electricity connection without knowing that the law sets time limits. The Electricity (Rights of Consumers) Rules, 2020, as amended on 22 February 2024, provide:\n\n• New connection or modification: within 3 days in metropolitan areas, 7 days in other municipal areas, 15 days in rural areas and 30 days in rural areas with hilly terrain\n• Meter disputes: if the reading does not match actual consumption, the distribution licensee must install an additional check meter within 5 days of the complaint and verify consumption for at least three months\n• EV charging: consumers can obtain a separate connection for charging electric vehicles\n• Service: online applications, a centralised 24x7 toll-free call centre, and doorstep services for senior citizens\n• Grievances: the Consumer Grievance Redressal Forum must resolve grievances within a maximum of 45 days\n\nA revised draft amendment issued in November 2026 is still a proposal; the rules above apply today.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#ConsumerRights #Electricity #PowerSector #LegalAwareness #AdvocateSetu",
+  "post_x": "New electricity connection taking weeks? ⚡\n🏙️ Rules: 3 days metro, 7 municipal, 15 rural\n🔌 Wrong meter reading → check meter within 5 days\n📞 Discoms must run a 24x7 toll-free call centre\n\nNot legal advice.\nhttps://advocatesetu.com\n#ConsumerRights #KnowYourRights"
+}
