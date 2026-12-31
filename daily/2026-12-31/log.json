@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-31",
+  "palette": "electric",
+  "voice_palette": "mint",
+  "instagram_carousel": {"media_id": "17997099365859163"},
+  "instagram_story_post": {"media_id": "18174497284480799", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18175614754466051"},
+  "instagram_story_reel": {"media_id": "18105328559421340", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18425842669093969", "lang": "en", "topic": "Delhi HC Ravi Gupta v. State (NCT of Delhi) (22 Dec 2026): District Court can grant 'total support' guardianship under RPwD Act s.14(1) proviso even without rules", "duration_s": 43.1, "thumb_offset_ms": 5929},
+  "instagram_story_voice_reel": {"media_id": "18195781318412853", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7544250110436773889", "account": "145473164"},
+  "facebook": "skipped: no Facebook Page connected in Windsor.ai",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor.ai get_data paused twice (Free plan allows 1 account, 3 connected)",
+  "pages_check": "not confirmed (sandbox proxy blocks github.io); Instagram/LinkedIn fetched the files successfully",
+  "blog": "blog/right-to-education-rte-25-percent-seats-capitation-fee-school-admission-india.md"
+}
