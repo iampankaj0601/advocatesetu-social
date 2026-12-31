@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-31",
+  "theme": "Right to Education: free schooling for children aged 6-14, 25% free seats in private schools, no capitation fee or screening (RTE Act 2009: s.3(1) every child 6-14 right to free & compulsory education in a neighbourhood school till elementary education completed; s.12(1)(c) unaided schools admit at least 25% of Class I strength from weaker sections & disadvantaged groups in the neighbourhood, free till elementary education completed; s.13(1) no capitation fee, no screening procedure; s.13(2) capitation fee fine up to 10x, screening fine up to ₹25,000 first / ₹50,000 subsequent; s.14(2) no child denied admission for lack of age proof; s.17(1) no physical punishment or mental harassment; s.32 written complaint to local authority, decide within 3 months)",
+  "banner": {
+    "kicker": "Right to Education",
+    "headline": "Free school education from 6 to 14 is your child's legal right",
+    "highlight": "legal right",
+    "hindi": "6 से 14 साल तक मुफ़्त शिक्षा हर बच्चे का अधिकार",
+    "points": [
+      "25% Class 1 seats free in private schools",
+      "No capitation fee, no screening test",
+      "No age proof? Admission still can't be denied"
+    ],
+    "cta": "Know your RTE rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Imran",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FF006E",
+        "beard": true
+      },
+      "B": {
+        "name": "Pooja",
+        "skin": "light",
+        "hair": "long",
+        "hair_color": "brown",
+        "outfit": "#3A86FF",
+        "earrings": true
+      }
+    },
+    "kicker": "Did you know?",
+    "hook": "When a school demands a donation for Class 1 admission",
+    "hook_highlight": "a donation",
+    "hook_hi": "स्कूल ने एडमिशन के लिए डोनेशन माँगा?",
+    "hook_emoji": "🏫",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "B",
+        "text": "Imran, you look tense. Did you get your daughter's admission form?",
+        "react": "worried",
+        "emoji": "📄"
+      },
+      {
+        "who": "A",
+        "text": "They want a big donation, and an interview for her too!",
+        "expr": "shocked",
+        "react": "shocked",
+        "emoji": "😳"
+      },
+      {
+        "who": "B",
+        "text": "Wait, isn't there a law on free education for kids?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "Really? Tell me what it says!",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "👀"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Private schools keep 25% of Class 1 seats free for weaker sections",
+        "highlight": "25%",
+        "hi": "कमज़ोर वर्ग के बच्चों के लिए 25% सीटें मुफ़्त"
+      },
+      {
+        "text": "No capitation fee and no screening test for admission",
+        "highlight": "No capitation fee",
+        "hi": "न कैपिटेशन फ़ीस, न एडमिशन टेस्ट"
+      },
+      {
+        "text": "No child can be denied admission for lack of age proof",
+        "highlight": "age proof",
+        "hi": "उम्र का प्रमाण न हो, फिर भी एडमिशन से मना नहीं"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Checking my state's RTE admission dates now!",
+      "emoji": "✅"
+    },
+    "cta": "Know your child's right to education",
+    "cta_highlight": "right to education",
+    "cta_hi": "बच्चे का शिक्षा का अधिकार जानें"
+  },
+  "voice_reel": {
+    "lang": "en",
+    "characters": {
+      "A": {
+        "name": "Rekha",
+        "gender": "female",
+        "skin": "medium",
+        "hair": "bun",
+        "hair_color": "grey",
+        "outfit": "#06D6A0",
+        "glasses": true,
+        "earrings": true,
+        "bindi": true
+      },
+      "B": {
+        "name": "Arjun",
+        "gender": "male",
+        "skin": "deep",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#FFBE0B"
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Courts can grant 'total support' guardianship even without rules",
+    "title_highlight": "total support",
+    "source": "Delhi High Court · Ravi Gupta v. State (NCT of Delhi) (2026)",
+    "hook_emoji": "🤝",
+    "script": [
+      {
+        "who": "A",
+        "say": "Arjun, our son has autism. Who will look after him when we are gone?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "💭"
+      },
+      {
+        "who": "B",
+        "say": "Aunty, the Delhi High Court just ruled on exactly this worry.",
+        "react": "thinking",
+        "card": {
+          "text": "Delhi High Court · December 2026",
+          "highlight": "Delhi High Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "Under section fourteen of the disability rights law, a District Court can appoint a guardian, and even give total support.",
+        "react": "happy",
+        "card": {
+          "text": "District Court can appoint a guardian under RPwD Act",
+          "highlight": "appoint a guardian"
+        }
+      },
+      {
+        "who": "B",
+        "say": "Delhi had no rules for total support. The court said that gap does not take the power away.",
+        "react": "shocked",
+        "card": {
+          "text": "No rules? Total support can still be granted",
+          "highlight": "still be granted"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Does our son still get a say?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🧐"
+      },
+      {
+        "who": "B",
+        "say": "Yes. He must be consulted as far as possible. The legal services authority will monitor the guardians and check accounts every six months.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Person still consulted; accounts checked every 6 months",
+          "highlight": "consulted"
+        }
+      },
+      {
+        "who": "A",
+        "say": "Follow AdvocateSetu for daily legal awareness. This is general awareness only, not legal advice.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know the rights of persons with disabilities",
+    "cta_highlight": "persons with disabilities",
+    "speed": 1.05
+  },
+  "caption_instagram": "School asking for a 'donation' or an interview for Class 1 admission? Know the law first. 🏫\n\n🎒 Every child aged 6 to 14 has the right to free and compulsory education in a neighbourhood school\n🪑 Private unaided schools must admit at least 25% of Class 1 strength from weaker sections and disadvantaged groups, with free education\n🚫 No capitation fee and no screening procedure for admission (fine up to 10x the fee charged; up to ₹25,000 for screening, ₹50,000 for repeat)\n📄 No child can be denied admission for lack of age proof\n🛡️ No physical punishment or mental harassment of any child\n📝 Grievance? A written complaint to the local authority must be decided within 3 months\n\n(Right of Children to Free and Compulsory Education Act, 2009)\n\n6 से 14 साल तक मुफ़्त शिक्षा हर बच्चे का अधिकार है।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #RightToEducation #RTE #SchoolAdmission #Parenting #ChildRights #AdvocateSetu",
+  "caption_reel": "POV: The school wants a donation for Class 1 admission. 🏫\n\n1️⃣ Private schools keep at least 25% of Class 1 seats free for weaker sections\n2️⃣ No capitation fee, no screening test for admission\n3️⃣ No child can be denied admission for lack of age proof\n\nबच्चे का शिक्षा का अधिकार जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #RightToEducation #SchoolAdmission #AdvocateSetu",
+  "caption_voice_reel": "\"Who will look after our son after us?\" A new Delhi High Court ruling for families of persons with disabilities. 🔊\n\n1️⃣ Delhi High Court, Ravi Gupta v. State (NCT of Delhi), December 2026\n2️⃣ Parents of an adult son with autism and intellectual disability sought guardianship; the District Court gave only limited guardianship as Delhi's rules don't provide for 'total support'\n3️⃣ The Court held that the District Court can grant 'total support' under the proviso to Section 14(1) of the RPwD Act, 2016, even without rules; the person must still be consulted as far as possible\n4️⃣ The parents' welfare trust can also act as guardian with them after amending its deed; the DLSA monitors the guardians, who file accounts every six months\n\nदिव्यांग व्यक्ति के लिए नियम न हों, तब भी कोर्ट 'टोटल सपोर्ट' गार्जियनशिप दे सकता है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #DisabilityRights #Autism #Guardianship #AdvocateSetu",
+  "caption_linkedin": "As schools open admissions for the next session, many parents are unaware of the protections under the Right of Children to Free and Compulsory Education Act, 2009:\n\n• Section 3: every child aged 6 to 14 has the right to free and compulsory education in a neighbourhood school until elementary education is completed\n• Section 12(1)(c): unaided private schools must admit at least 25% of the strength of Class I from weaker sections and disadvantaged groups in the neighbourhood and provide free education till completion\n• Section 13: no capitation fee and no screening procedure at admission; penalties extend to ten times the capitation fee, and ₹25,000 (first) / ₹50,000 (subsequent) for screening\n• Section 14(2): no child can be denied admission for lack of age proof\n• Section 17: no physical punishment or mental harassment\n• Section 32: a written complaint to the local authority is to be decided within three months\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#RightToEducation #ChildRights #Education #LegalAwareness #AdvocateSetu",
+  "post_x": "School asking a 'donation' for Class 1? 🏫\n🎒 Free education at 6–14: a legal right (RTE)\n🪑 25% Class 1 seats free in private schools for weaker sections\n🚫 No capitation fee, no screening test\n\nNot legal advice.\nhttps://advocatesetu.com\n#RightToEducation #KnowYourRights"
+}
