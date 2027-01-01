@@ -1,0 +1,203 @@
+{
+  "date": "2027-01-01",
+  "theme": "Digital driving documents: DL, RC & insurance on DigiLocker/mParivahan are valid, police checks & your rights (MoRTH: CMVR Rule 139 amended by G.S.R. 1081(E) 2 Nov 2018 allows documents in electronic form; documents in DigiLocker/mParivahan deemed legally recognised at par with originals, IT Act 2000 s.4; only DigiLocker/mParivahan copies count, carry papers if app doesn't show QR/validity; G.S.R. 584(E) 25 Sep 2020, w.e.f. 1 Oct 2020: if validated electronically, physical documents not demanded, even where offence requires seizure; date/time of inspection & officer identity recorded on portal; handheld phone while driving only for route navigation)",
+  "banner": {
+    "kicker": "Know your rights",
+    "headline": "DL and RC on DigiLocker or mParivahan are legally valid documents",
+    "highlight": "legally valid",
+    "hindi": "DigiLocker या mParivahan वाले DL, RC असली जितने मान्य",
+    "points": [
+      "Valid at par with original paper documents",
+      "Verified online? Paper copies can't be demanded",
+      "Phone only for navigation"
+    ],
+    "cta": "Go digital, drive safe"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Harpreet",
+        "skin": "medium",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#00B4D8",
+        "earrings": true
+      },
+      "B": {
+        "name": "Kabir",
+        "skin": "deep",
+        "hair": "curly",
+        "hair_color": "black",
+        "outfit": "#FF5400",
+        "glasses": true
+      }
+    },
+    "kicker": "POV",
+    "hook": "Checkpoint ahead and your RC is at home",
+    "hook_highlight": "RC is at home",
+    "hook_hi": "आगे चेकिंग है और RC घर पर रह गई?",
+    "hook_emoji": "🚦",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Kabir, checkpoint ahead! My paper RC and licence are at home!",
+        "expr": "shocked",
+        "react": "worried",
+        "emoji": "😱"
+      },
+      {
+        "who": "B",
+        "text": "Don't you have them on your phone somewhere?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "A",
+        "text": "Just photos in my gallery. Does that even count?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "📱"
+      },
+      {
+        "who": "B",
+        "text": "I read there's a rule on digital documents. Let's check!",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "👀"
+      }
+    ],
+    "reveal": "Here's what the rules say",
+    "facts": [
+      {
+        "text": "DL and RC in DigiLocker or mParivahan are valid like originals",
+        "highlight": "valid like originals",
+        "hi": "DigiLocker वाले DL, RC असली जैसे मान्य"
+      },
+      {
+        "text": "Verified online? Officers can't demand paper copies",
+        "highlight": "can't demand",
+        "hi": "ऑनलाइन वेरिफ़ाई, तो कागज़ नहीं माँग सकते"
+      },
+      {
+        "text": "Gallery photos or scans don't count as valid",
+        "highlight": "don't count",
+        "hi": "गैलरी की फ़ोटो या स्कैन मान्य नहीं"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Adding my DL and RC to DigiLocker right now!",
+      "emoji": "✅"
+    },
+    "cta": "Keep your driving documents digital and valid",
+    "cta_highlight": "digital and valid",
+    "cta_hi": "ड्राइविंग डॉक्यूमेंट्स डिजिटल और वैलिड रखें"
+  },
+  "voice_reel": {
+    "lang": "mix",
+    "characters": {
+      "A": {
+        "name": "Meena",
+        "gender": "female",
+        "skin": "tan",
+        "hair": "bun",
+        "hair_color": "black",
+        "outfit": "#8338EC",
+        "earrings": true,
+        "bindi": true
+      },
+      "B": {
+        "name": "Rohit",
+        "gender": "male",
+        "skin": "light",
+        "hair": "short",
+        "hair_color": "brown",
+        "outfit": "#FFD60A",
+        "beard": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Acquitted after dismissal? 'No work, no pay' can't block dues",
+    "title_highlight": "No work, no pay",
+    "source": "Allahabad High Court · Narottam Singh v. State of U.P. (2026)",
+    "hook_emoji": "💼",
+    "script": [
+      {
+        "who": "A",
+        "say": "रोहित, सज़ा की वजह से सरकारी नौकरी गई, फिर अपील में बरी हुए, तो सैलरी का क्या?",
+        "show": "Rohit, saza ki wajah se sarkari naukri gayi, phir appeal mein bari hue, toh salary ka kya?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "इलाहाबाद हाई कोर्ट ने बाईस दिसंबर को ऐसे ही केस में फ़ैसला दिया।",
+        "show": "Allahabad High Court ne 22 December ko aise hi case mein faisla diya.",
+        "react": "thinking",
+        "card": {
+          "text": "Allahabad High Court · 22 Dec 2026",
+          "highlight": "High Court"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "एक जेल वार्डर को सज़ा के बाद डिसमिस किया गया, फिर अपील में वो बरी हो गया।",
+        "show": "Ek jail warder ko saza ke baad dismiss kiya gaya, phir appeal mein woh bari ho gaya.",
+        "react": "shocked",
+        "card": {
+          "text": "Dismissed on conviction, later acquitted in appeal",
+          "highlight": "acquitted"
+        }
+      },
+      {
+        "who": "A",
+        "say": "पर डिपार्टमेंट ने तो 'नो वर्क, नो पे' कहकर सैलरी रोक दी होगी?",
+        "show": "Par department ne toh 'no work, no pay' keh kar salary rok di hogi?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😟"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, राज्य के अपने ऑर्डर में बरी होने पर सारे फ़ायदे देने की बात है, तो 'नो वर्क, नो पे' नहीं चलेगा।",
+        "show": "Court ne kaha, State ke apne 1979 ke order mein bari hone par saare benefits ki baat hai, toh 'no work, no pay' nahi chalega.",
+        "expr": "happy",
+        "react": "shocked",
+        "card": {
+          "text": "'No work, no pay' can't override State's own order",
+          "highlight": "No work, no pay"
+        }
+      },
+      {
+        "who": "B",
+        "say": "पेंशन में पूरी सर्विस गिनी जाएगी, और पचास परसेंट बैक वेजेज़ दो महीने में देने होंगे।",
+        "show": "Pension mein poori service gini jayegi, aur 50% back wages do mahine mein dene honge.",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "Full service for pension + 50% back wages in 2 months",
+          "highlight": "50% back wages"
+        }
+      },
+      {
+        "who": "A",
+        "say": "रोज़ की लीगल अवेयरनेस के लिए एडवोकेटसेतु को फ़ॉलो करें। ये सिर्फ़ जनरल अवेयरनेस है, लीगल एडवाइस नहीं।",
+        "show": "Roz ki legal awareness ke liye AdvocateSetu ko follow karein. Yeh sirf general awareness hai, legal advice nahi.",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your service rights",
+    "cta_highlight": "service rights",
+    "speed": 1.12
+  },
+  "caption_instagram": "RC left at home and a checkpoint ahead? Your phone may already have the answer. 🚦\n\n📱 DL, RC, insurance and other vehicle documents in DigiLocker or mParivahan are legally recognised at par with the originals\n✅ If an officer verifies your documents electronically, physical copies can't be demanded for inspection, even where an offence needs seizure\n🚫 Photos or scans in your gallery don't count; only DigiLocker or mParivahan copies\n📝 The date and time of inspection and the officer's identity are recorded on the portal\n⚠️ If the app doesn't show the QR code or current validity (insurance, PUC, tax), carry the paper documents\n📵 Handheld phone while driving: only for route navigation\n\n(Central Motor Vehicles Rules, 1989, as amended; MoRTH notifications 2018 & 2020)\n\nDigiLocker या mParivahan में रखे DL और RC असली कागज़ों जितने ही मान्य हैं।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #DigiLocker #mParivahan #DrivingLicence #RoadSafety #TrafficRules #AdvocateSetu",
+  "caption_reel": "POV: Checkpoint ahead and your RC is at home. 🚦\n\n1️⃣ DL, RC, insurance on DigiLocker or mParivahan are valid at par with originals\n2️⃣ Verified electronically? Physical documents can't be demanded\n3️⃣ Gallery photos or scans don't count\n\nड्राइविंग डॉक्यूमेंट्स डिजिटल और वैलिड रखें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #DigiLocker #DrivingLicence #AdvocateSetu",
+  "caption_voice_reel": "Sazaa par naukri gayi, appeal mein bari ho gaye, toh salary ka kya? 🔊\n\n1️⃣ Allahabad High Court, Narottam Singh v. State of U.P., judgment dated 22 December 2026 (Division Bench)\n2️⃣ A jail warder was dismissed in 1997 after conviction, without waiting for his appeal; he retired in 2014 and was acquitted in appeal in 2016\n3️⃣ The State's own 1979 Government Order promised all benefits on acquittal, so the Court held 'no work, no pay' couldn't be used to deny them\n4️⃣ Directions: pension refixed with continuity of service from 1997 till retirement, a revised PPO, and 50% back wages within two months\n\nबरी होने पर राज्य के अपने आदेश के फ़ायदे 'नो वर्क, नो पे' कहकर नहीं रोके जा सकते।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #ServiceLaw #GovernmentEmployees #Pension #AdvocateSetu",
+  "caption_linkedin": "Many drivers still worry about being stopped without their paper documents. The rules have allowed digital documents for years:\n\n• Rule 139 of the Central Motor Vehicles Rules, 1989 (amended by G.S.R. 1081(E), 2 November 2018) allows documents in electronic form; MoRTH treats DL, RC, insurance and other records in DigiLocker or mParivahan as legally recognised at par with the originals (Section 4, IT Act, 2000)\n• Only DigiLocker or mParivahan copies count, not photos or scans\n• Since 1 October 2020 (G.S.R. 584(E)), if documents are validated electronically, physical copies are not demanded for inspection, including in cases where an offence requires seizure\n• The date and time of inspection and the identity of the officer are recorded on the portal\n• Handheld devices while driving may be used only for route navigation\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#RoadSafety #DigitalIndia #DigiLocker #LegalAwareness #AdvocateSetu",
+  "post_x": "RC at home, checkpoint ahead? 🚦\n📱 DL/RC/insurance on DigiLocker or mParivahan = valid at par with originals\n✅ Verified online? Paper copies can't be demanded\n🚫 Gallery photos don't count\n\nNot legal advice.\nhttps://advocatesetu.com\n#DigiLocker #KnowYourRights"
+}
