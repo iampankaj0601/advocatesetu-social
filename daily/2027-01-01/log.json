@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "palette": "sunset",
+  "voice_palette": "punch",
+  "instagram_carousel": {"media_id": "17888932494528386"},
+  "instagram_story_post": {"media_id": "17954581095362684", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18123367955519055"},
+  "instagram_story_reel": {"media_id": "18120486473463935", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "18128039627278633", "lang": "mix", "topic": "Allahabad HC Narottam Singh v. State of U.P. (22 Dec 2026): employee dismissed on conviction, acquitted in appeal; State's own 1979 G.O. promises benefits, 'no work, no pay' can't deny them; pension refixed with continuity of service, 50% back wages in 2 months", "duration_s": 44.4, "thumb_offset_ms": 6711},
+  "instagram_story_voice_reel": {"media_id": "18424107247091764", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7544612016183926784", "account": "145473164"},
+  "facebook": "skipped: no Facebook Page connected in Windsor.ai",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor.ai get_data paused twice (Free plan allows 1 account, 3 connected)",
+  "pages_check": "not confirmed (sandbox proxy blocks github.io); Instagram/LinkedIn fetched the files successfully",
+  "blog": "blog/digilocker-mparivahan-driving-licence-rc-valid-traffic-police-india.md"
+}
