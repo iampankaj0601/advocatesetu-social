@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-02",
+  "theme": "Annual paid leave under the new labour codes, employee rights (OSH Code 2020 in force 21 Nov 2025; s.32: eligible after working 180 days or more in a calendar year (earlier 240); 1 day's leave for every 20 days worked (adolescents 1 per 15); up to 30 days carried forward; encashment of unused leave at year-end / balance above 30 days; on discharge, dismissal or quitting, wages in lieu of unused leave within 2 working days, on retirement or death within 2 months; state rules / employer policy may give more)",
+  "banner": {
+    "kicker": "Know your rights",
+    "headline": "New labour codes: paid annual leave after just 180 days of work",
+    "highlight": "180 days",
+    "hindi": "नए लेबर कोड: 180 दिन काम, तो पेड छुट्टी",
+    "points": [
+      "1 day's leave for every 20 days worked",
+      "Carry forward up to 30 days",
+      "Leaving the job? Unused leave is paid"
+    ],
+    "cta": "Know your leave rights"
+  },
+  "story": {
+    "characters": {
+      "A": {
+        "name": "Sameer",
+        "skin": "tan",
+        "hair": "short",
+        "hair_color": "black",
+        "outfit": "#06D6A0",
+        "beard": true
+      },
+      "B": {
+        "name": "Lata",
+        "skin": "light",
+        "hair": "bun",
+        "hair_color": "brown",
+        "outfit": "#EF476F",
+        "glasses": true,
+        "earrings": true
+      }
+    },
+    "kicker": "Nobody tells you",
+    "hook": "Nobody tells you unused leave can turn into money",
+    "hook_highlight": "turn into money",
+    "hook_hi": "बची हुई छुट्टियाँ बेकार नहीं जातीं",
+    "hook_emoji": "🗓️",
+    "hook_expr": "shocked",
+    "dialogue": [
+      {
+        "who": "A",
+        "text": "Lata, the year ended and I never took my leave. All wasted?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "😩"
+      },
+      {
+        "who": "B",
+        "text": "Not so fast! Leave rules changed under the new labour codes.",
+        "expr": "happy",
+        "react": "shocked",
+        "emoji": "💡"
+      },
+      {
+        "who": "A",
+        "text": "Really? But I only joined last April. Do I even qualify?",
+        "expr": "thinking",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "text": "Let's check what the OSH Code actually says.",
+        "expr": "happy",
+        "react": "happy",
+        "emoji": "👀"
+      }
+    ],
+    "reveal": "Here's what the law says",
+    "facts": [
+      {
+        "text": "Paid annual leave once you work 180 days in a year",
+        "highlight": "180 days",
+        "hi": "साल में 180 दिन काम, तो पेड छुट्टी का हक़"
+      },
+      {
+        "text": "Earn 1 day's leave for every 20 days worked",
+        "highlight": "every 20 days",
+        "hi": "हर 20 दिन काम पर 1 दिन की छुट्टी"
+      },
+      {
+        "text": "Carry forward up to 30 days; unused leave can be encashed",
+        "highlight": "30 days",
+        "hi": "30 दिन तक आगे, बची छुट्टी का पैसा"
+      }
+    ],
+    "ending": {
+      "who": "A",
+      "text": "Checking my leave balance with HR today!",
+      "emoji": "✅"
+    },
+    "cta": "Know your leave rights at work",
+    "cta_highlight": "leave rights",
+    "cta_hi": "नौकरी में अपनी छुट्टी के हक़ जानें"
+  },
+  "voice_reel": {
+    "lang": "hi",
+    "characters": {
+      "A": {
+        "name": "Farah",
+        "gender": "female",
+        "skin": "deep",
+        "hair": "long",
+        "hair_color": "black",
+        "outfit": "#FB5607",
+        "earrings": true
+      },
+      "B": {
+        "name": "Vikram",
+        "gender": "male",
+        "skin": "medium",
+        "hair": "short",
+        "hair_color": "grey",
+        "outfit": "#3A86FF",
+        "glasses": true
+      }
+    },
+    "kicker": "High Court ruling",
+    "title": "Child's passport: separated mother treated as single parent",
+    "title_highlight": "single parent",
+    "source": "Gujarat High Court · Minor's passport case (Dec 2026)",
+    "hook_emoji": "🛂",
+    "script": [
+      {
+        "who": "A",
+        "say": "विक्रम, माता-पिता अलग रहते हैं और पिता साइन नहीं करते, तो क्या बच्चे का पासपोर्ट नहीं बनेगा?",
+        "expr": "worried",
+        "react": "thinking",
+        "emoji": "🤔"
+      },
+      {
+        "who": "B",
+        "say": "गुजरात हाई कोर्ट ने दिसंबर में ऐसे ही एक मामले में फ़ैसला दिया है।",
+        "react": "thinking",
+        "card": {
+          "text": "गुजरात हाई कोर्ट · दिसंबर 2026",
+          "highlight": "गुजरात हाई कोर्ट"
+        },
+        "emoji": "⚖️"
+      },
+      {
+        "who": "B",
+        "say": "माता-पिता अलग रह रहे थे, तलाक नहीं हुआ था, और बच्चा माँ के पास रहता था।",
+        "react": "shocked",
+        "card": {
+          "text": "माता-पिता अलग, तलाक नहीं, बच्चा माँ के पास",
+          "highlight": "तलाक नहीं"
+        }
+      },
+      {
+        "who": "A",
+        "say": "तो पिता की मंज़ूरी के बिना कोर्ट ने क्या कहा?",
+        "expr": "thinking",
+        "react": "thinking"
+      },
+      {
+        "who": "B",
+        "say": "कोर्ट ने कहा, माँ की अर्ज़ी को सिंगल पेरेंट की अर्ज़ी मानो, और नया पासपोर्ट जारी करो।",
+        "expr": "happy",
+        "react": "happy",
+        "card": {
+          "text": "माँ की अर्ज़ी सिंगल पेरेंट अर्ज़ी मानी गई",
+          "highlight": "सिंगल पेरेंट"
+        }
+      },
+      {
+        "who": "B",
+        "say": "पासपोर्ट नियमों में अलग रह रहे, बिना तलाक वाले पेरेंट के लिए एनेक्सचर सी का डिक्लेरेशन है।",
+        "react": "happy",
+        "card": {
+          "text": "अलग रह रहे पेरेंट के लिए एनेक्सचर C",
+          "highlight": "एनेक्सचर C"
+        },
+        "emoji": "📄"
+      },
+      {
+        "who": "A",
+        "say": "रोज़ की कानूनी जानकारी के लिए एडवोकेट सेतु को फ़ॉलो करें। यह सिर्फ़ सामान्य जानकारी है, कानूनी सलाह नहीं।",
+        "expr": "happy",
+        "emoji": "🙏"
+      }
+    ],
+    "cta": "Know your rights as a parent",
+    "cta_highlight": "as a parent",
+    "speed": 1.12
+  },
+  "caption_instagram": "Year over and your leave still unused? Nobody tells you it doesn't just vanish. 🗓️\n\n✅ Under the new labour codes (OSH Code 2020, in force since 21 Nov 2025), a worker gets paid annual leave after working 180 days or more in a calendar year (earlier it was 240)\n📅 Leave builds up at 1 day for every 20 days worked\n🔁 Up to 30 days of unused leave can be carried forward to the next year\n💰 Unused leave can be encashed at the end of the year, and leave above the carry-forward limit can be encashed\n👋 Quit, discharged or dismissed? Wages for unused leave are paid within 2 working days (within 2 months on retirement or death)\nℹ️ Your state's rules or your employer's policy may give you more\n\nसाल में 180 दिन काम, तो पेड छुट्टी का हक़। हर 20 दिन काम पर 1 दिन की छुट्टी।\n\nSave this & share with someone who needs it.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #IndianLaw #LabourCodes #EmployeeRights #EarnedLeave #LeaveEncashment #WorkplaceRights #AdvocateSetu",
+  "caption_reel": "POV: The year ended and your leave is still unused. 🗓️\n\n1️⃣ Paid annual leave after 180 days of work in a calendar year\n2️⃣ 1 day's leave for every 20 days worked\n3️⃣ Carry forward up to 30 days; unused leave can be encashed\n\nनौकरी में अपनी छुट्टी के हक़ जानें।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#LegalAwareness #KnowYourRights #LabourCodes #EmployeeRights #AdvocateSetu",
+  "caption_voice_reel": "माता-पिता अलग, पिता साइन नहीं करते, तो बच्चे का पासपोर्ट? 🔊\n\n1️⃣ Gujarat High Court, December 2026 (2026 LiveLaw (Guj) 354): a minor living with his separated (not divorced) mother in Dubai had his passport application held up because the father's consent wasn't available\n2️⃣ The Court directed the passport authority to treat the mother's application as a single-parent application and issue the new passport\n3️⃣ The Court noted that Rule 4(A)(3)(a) of Schedule III of the Passport Rules provides for the Annexure 'C' declaration for single parents who are separated but not divorced\n4️⃣ Passport Seva also lets the custodial parent in such cases give an Annexure 'C' declaration\n\nअलग रह रहे, बिना तलाक वाले पेरेंट के लिए पासपोर्ट नियमों में Annexure C का डिक्लेरेशन है।\n\nFollow for daily legal awareness.\n\n🌐 https://advocatesetu.com (link in bio)\n\nFor general awareness only. Not legal advice.\n\n#HighCourt #LegalNews #KnowYourRights #Passport #SingleParent #ChildRights #AdvocateSetu",
+  "caption_linkedin": "The four labour codes have been in force since 21 November 2025. One change many employees still haven't noticed is annual leave with wages under Section 32 of the Occupational Safety, Health and Working Conditions Code, 2020:\n\n• Eligibility: working 180 days or more in a calendar year (earlier 240 days)\n• Accrual: 1 day of leave for every 20 days worked\n• Carry forward: up to 30 days; unused leave can be encashed at the end of the calendar year\n• On exit: wages for unused leave within 2 working days of discharge, dismissal or quitting, and within 2 months of retirement or death\n• State rules or employer policies may be more generous\n\nHR teams may want to review leave policies and payroll timelines against these provisions.\n\nFor questions about a specific matter, consultations with Bar Council-verified advocates are available online and securely on AdvocateSetu: https://advocatesetu.com\n\nFor general awareness only. Not legal advice.\n\n#LabourCodes #EmployeeRights #HR #LegalAwareness #AdvocateSetu",
+  "post_x": "Unused leave at year-end? 🗓️\nNew labour codes (OSH Code 2020):\n✅ Paid leave after 180 days' work in a year\n📅 1 day per 20 days worked\n🔁 Carry forward up to 30 days, encash unused leave\n\nNot legal advice.\nhttps://advocatesetu.com\n#LabourCodes #KnowYourRights"
+}
