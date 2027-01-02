@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-02",
+  "palette": "mint",
+  "voice_palette": "electric",
+  "instagram_carousel": {"media_id": "18087095009745395"},
+  "instagram_story_post": {"media_id": "18130532143936570", "tag_iampmishra_": false, "note": "tag @iampmishra_ rejected by Instagram (Invalid user id); reposted without tag"},
+  "instagram_reel": {"media_id": "18383285752246018"},
+  "instagram_story_reel": {"media_id": "18050003027681486", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "instagram_voice_reel": {"media_id": "17916608955307373", "lang": "hi", "topic": "Gujarat HC (Dec 2026, 2026 LiveLaw (Guj) 354): minor living with separated (not divorced) mother, father's consent unavailable; passport application to be treated as single-parent application and new passport issued; Passport Rules Sch. III r.4(A)(3)(a) Annexure C for separated-not-divorced single parents", "duration_s": 45.0, "thumb_offset_ms": 8272},
+  "instagram_story_voice_reel": {"media_id": "18148614358620480", "tag_iampmishra_": false, "note": "tag rejected; reposted without tag"},
+  "linkedin": {"urn": "urn:li:share:7544974278534774784", "account": "145473164"},
+  "facebook": "skipped: no Facebook Page connected in Windsor.ai",
+  "x": "skipped: no Typefully social set for @advocatesetu",
+  "comment_replies": 0,
+  "comment_replies_note": "skipped: Windsor.ai get_data paused twice (Free plan allows 1 account, 3 connected)",
+  "pages_check": "not confirmed (sandbox proxy blocks github.io); Instagram/LinkedIn fetched the files successfully",
+  "blog": "blog/annual-leave-encashment-new-labour-codes-180-days-india.md"
+}
